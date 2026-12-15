@@ -23,6 +23,21 @@ hasn't, finish that first; a second metro multiplies whatever is unfinished.
 > per §3–§4. This playbook still applies as written to any future region/metro
 > beyond Southern California.
 
+> **Decision record (Milai, 2026-12-15).** Grow along the **West Coast**, in this
+> order: fill in Southern California → the rest of California → Oregon and
+> Washington. Again a **widening of the single site** (one map, one dataset), not
+> per-metro deployments. Executed on branch `phase6/california-scope`: seven new
+> California regions in both schema enums and a new scope migration
+> (`20261215120000_scope_california.sql`); `scripts/new-orgs-sql.mjs` loads
+> approved new listings into the live database without touching Saved lists.
+> Listings in a new region are saved as `in_review` and the region **launches**
+> when Milai says so (roughly §3's 15+ verified orgs) — that launch commit flips
+> them to `published` and makes the §2.3 front-end changes (wording, chips, start
+> view). Write-ups come from a **weekday scheduled run** (one small batch per run,
+> all drafts `in_review`, one rolling pull request; Milai approves by replying
+> "publish" in the run's chat) working down `EXPANSION-QUEUE.md`. Oregon and Washington need one shape change first: a state
+> on each listing (§2.3's ", CA" suffix).
+
 ---
 
 ## 0 · What deciding metro #2 takes (read this part only, to decide)

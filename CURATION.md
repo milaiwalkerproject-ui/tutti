@@ -74,10 +74,10 @@ Both end at the same tables. Pick per task.
 
 ## Publish / unpublish checklist
 
-- [ ] `name`, `type`, `lat`/`lng`, `area`, `website` correct; `metro` = the org's region:
-      Greater Los Angeles / Orange County / San Diego County / Ventura County / Kern County /
-      Inland Empire (scope: Bakersfield to San Diego, coast to ~Irvine, ±50 miles;
-      Santa Barbara & Coachella out — borderline calls are Milai's).
+- [ ] `name`, `type`, `lat`/`lng`, `area`, `website` correct; `metro` = the org's region,
+      spelled exactly as in SCHEMA.md → *Regions* (scope: California, 2026-12-15 —
+      borderline calls are Milai's). A listing in a region that hasn't launched yet stays
+      `in_review`.
 - [ ] At least one ensemble.
 - [ ] Every `verified` fact has a real, public `source`; everything else is `unverified`.
 - [ ] `not_applicable` used only on professional orgs.
@@ -115,7 +115,41 @@ never leave a stale value looking fresh.
    UPDATEs for every audition and each org's `last_verified` (no truncate).
 3. Supabase dashboard → **SQL Editor** → paste → **Run**. The last line returns the
    audition count; it should match the number the file's comment states.
-Adding or removing an audition or an organization is still a Studio job (path A).
+Adding or removing an audition is still a Studio job (path A). Adding a whole new
+organization is not — see the next section.
+
+### Growing the map: new listings, a batch at a time (Milai, 2026-12-15)
+
+A weekday scheduled task in the Claude.ai project writes up a small batch of new
+organizations from `EXPANSION-QUEUE.md` — same rules as every listing here: official
+pages only, every fact verified with source and as-of date or left unverified, pin
+checked, `sources[]` filled, `lastVerified` = the day it was checked. Each run adds its
+batch to **one open pull request** (branch `listings/next`) and sends Milai a short
+summary. The pull request description lists every listing in it with its sources and
+anything that needs her call.
+
+- **Every draft is written as `in_review`** — invisible to parents wherever it ends
+  up. (Cloudflare was found on 2026-12-15 to publish *every* pushed branch, not just
+  `main`; until Milai turns that off in Cloudflare → the `tutti` Worker → Settings →
+  Build → Branch control, a draft must be safe even on the live site.)
+- **Milai approves by replying in the run's chat** — "publish" (or "merge it"), after
+  any "drop <name>". Claude then flips that pull request's **Southern California**
+  listings to `published`, merges it, and loads them into the live database (below).
+- **Listings in a region that hasn't launched** (the rest of California) stay
+  `in_review` through that merge: saved, still invisible. A region launches when Milai
+  says so (roughly 15+ verified listings): flip its listings to `published`, update the
+  region wording parents see (rail subtitle, page description, quick-location chips,
+  start view), merge, load with `--sync-status`.
+
+**Loading merged listings into the live database** (never the seed — it wipes Saved lists):
+1. `node scripts/new-orgs-sql.mjs > new-orgs.sql` — inserts every listing in `data.json`
+   that the database doesn't have yet, with its ensembles, concerts, auditions and
+   sources. Existing rows aren't touched; running it twice changes nothing.
+   `--sync-status` also copies `listing_status` from `data.json` onto listings already
+   in the database (for a region launch, or pulling a listing).
+2. Supabase → **SQL Editor** → paste → **Run** (or the next scheduled run does it through
+   the Supabase connector). The output lists what was added; the last line shows the
+   published and total counts.
 
 ---
 
