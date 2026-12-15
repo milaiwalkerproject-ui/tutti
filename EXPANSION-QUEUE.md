@@ -25,10 +25,10 @@ The July batch-3 pipeline (`UNVERIFIED-FIELDS-SOCAL.md`), activity-checked 2026-
 
 | # | Org | Type | Area — region | Site | Activity seen 2026-12-15 | Status |
 |---|---|---|---|---|---|---|
-| 1 | California Young Artists Symphony | youth | concerts in Thousand Oaks and Pasadena — region to confirm (Ventura County or Greater LA) | cyasymphony.org | homepage shows a "2026-2027 Season" and a 2026-27 guest artist roster | next |
-| 2 | Claremont Youth Symphony Orchestra | youth | Claremont — Greater Los Angeles | claremontyouthsymphony.org | official site live (founded 1983 by the Claremont Symphony Orchestra Association); no season on the homepage — check its concert and rehearsal schedule pages | next |
-| 3 | Beach Cities Symphony | community | Torrance / Redondo Beach — Greater Los Angeles | beachcitiessymphony.org | "77th Season"; next concert Nov 1, 2026 (free tickets) | next |
-| 4 | La Jolla Symphony & Chorus | community | La Jolla (UC San Diego) — San Diego County | ljsc.org | 2026-27 season, October 2026 – June 2027 | next |
+| 1 | California Young Artists Symphony | youth | rehearses at UCLA by default; concerts in Thousand Oaks and at The Huntington — Greater Los Angeles (region call for Milai, see the ledger) | cyasymphony.org | 2026–27 season: next concert March 14, 2027; mid-season auditions open in January 2027 | drafted |
+| 2 | Claremont Youth Symphony Orchestra | youth | Claremont — Greater Los Angeles | claremontyouthsymphony.org | 2026–27 calendar, tuition and handbook posted; next concert January 23, 2027 | drafted |
+| 3 | Beach Cities Symphony | community | Redondo Beach — Greater Los Angeles | beachcitiessymphony.org | "77th Season"; next concert February 7, 2027 (free tickets) | drafted |
+| 4 | La Jolla Symphony & Chorus | community | La Jolla (UC San Diego) — San Diego County | ljsc.org | 2026–27 season, October 2026 – June 2027; next concerts February 6–7, 2027 | drafted |
 | 5 | Palomar Symphony Orchestra | collegiate | San Marcos — San Diego County | palomar.edu | page says it is open to community members; no dated season seen yet | next |
 | 6 | CSUSB Symphony Orchestra | collegiate | San Bernardino — Inland Empire | csusb.edu | music majors plus select community players; no dated season seen yet | next |
 | 7 | Riverside Philharmonic | community | Riverside — Inland Empire | to find | July: active, no next-season listings yet; not re-checked | next |

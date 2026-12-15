@@ -1,4 +1,4 @@
-# Tutti — Verification Ledger (SoCal expansion · batch 2)
+# Tutti — Verification Ledger (SoCal expansion · batch 2, then the weekday runs)
 
 _Built: 2026-07-06 · reviewed by Milai same day · 25 organizations · Southern California scope (Bakersfield → San Diego, coast → ~Irvine ±50 mi; Inland Empire in, Santa Barbara & Coachella out)._
 
@@ -96,7 +96,9 @@ A field listed here renders as **"Check their site"** until you confirm it.
 
 ---
 
-## Batch-3 pipeline (found, not drafted)
+## Batch-3 pipeline (found in July; worked down by the weekday runs)
+
+*Since 2026-12-15 the live list is `EXPANSION-QUEUE.md`; what each run wrote up is logged at the end of this file.*
 
 Youth: **Laby Harmony Project** (Ventura — needs direct activity confirmation), **Claremont Youth Symphony Orchestra** (claremontyouthsymphony.org — 44th season), **California Young Artists Symphony** (cyasymphony.org — LOYO's tuition-free pre-professional sister; straddles Ventura/LA — strong candidate), **Symphonie Jeunesse** (Redlands — 17th season per Nov 2025 news, no site found), **Orange County Symphony Youth Wind Symphony** (Anaheim), **Four Seasons Youth Orchestra** (Mission Viejo — unvetted), **California Philharmonic Youth Orchestra** (location unconfirmed), **The Opus Project** (Chula Vista — SDYS's free after-school sibling), **Fortissimo Orchestra Program** (San Marcos — school-program shape).
 
@@ -111,3 +113,47 @@ Community/pro/collegiate: Beach Cities Symphony (Torrance), Thousand Oaks Philha
 - The approximation policies above (pins, age bands, season labels) don't loosen the honesty contract where it counts: **prices, tuition, and audition dates are still exact-or-unverified, never approximated.**
 - Audition statuses are date-relative to 2026-07-06 and will drift — several windows close in late July (SDYS July 30, MMYO July 31, SD Civic July 18), so publishing the approved youth records this month preserves the most value.
 - Research method: 5 parallel researchers; official-site fetches only for verified facts (search snippets never accepted); every org passed an activity check except TVYS (accepted, decision 2) — and Laby, which was removed.
+
+---
+
+## Weekday runs (from 2026-12-15)
+
+Same rules as above. One entry per run, newest last. Every draft is `in_review` until Milai replies "publish".
+
+### 2026-12-15 — 4 drafted, 0 skipped
+
+**California Young Artists Symphony** (`cyas`), **Claremont Youth Symphony Orchestra** (`claremont-yso`), **Beach Cities Symphony** (`beach-cities`), **La Jolla Symphony & Chorus** (`ljsc`). All four show a current season on their own pages. `lastVerified` and every `asOf`: 2026-12-15.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `cyas` | UCLA campus, Westwood: where it rehearses "by default" (their Apply page) | Wikipedia's coordinates for UCLA |
+| `claremont-yso` | 951 W. Foothill Blvd, Claremont (Claremont Community School of Music, where all four groups rehearse) | Placed by street number between Indian Hill Blvd and Mountain Ave. No address lookup was reachable from this run; expect it to be within about a quarter mile. Worth a look on the map. |
+| `beach-cities` | Redondo Union High School, Redondo Beach (rehearsals and concerts) | Wikipedia's coordinates for the school |
+| `ljsc` | Mandeville Auditorium / 9500 Gilman Drive, UC San Diego | The directions link on ljsc.org |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **CYAS region: Greater Los Angeles, not Ventura County.** Its mailing address is a suite number in Newbury Park and its parent group is in Thousand Oaks, but the weekly trip for a family is to UCLA. One of its two concerts is in Thousand Oaks, the other at The Huntington.
+2. **CYAS type: youth.** Its Artist Fellowships are for college music students; pre-college players can audition for Apprentice Fellowships from 13. The map's legend already reads "Youth / pre-professional", and ECYS (to 28) is listed the same way. `collegiate` is the alternative.
+3. **CYAS ages show as 13–99.** Their page gives a minimum (13 at the start of the season) and no maximum, so none was made up.
+4. **CYAS tuition row shows the stipends** ($100 / $350–$550 per cycle) as printed on the Apply page. No page says "tuition-free", so the listing doesn't either.
+5. **CYSO ages.** The site states a range only for the top group (sixth grade through college → 11–22). PSE's 8–14 is "Grades 3–8" from the music school's 2023–24 catalog, the newest official page that gives one. Da Capo and Enharmonic Strings go by experience, not age, so they carry the whole program's range (8–22) and say so.
+6. **Community orchestras at 18–99.** Neither Beach Cities nor La Jolla states an age. 18–99 follows the Claremont Symphony listing; both cards say the site gives no minimum.
+7. **Beach Cities rehearsal time** is from a page still headed "Season 76 | November 2025 – May 2026". Shown with that label, like the other stale-but-labeled figures.
+
+**Where an org's own pages disagree**
+
+- CYSO, Enharmonic Strings: the rehearsal schedule ends it at 7:15 PM; the handbook, FAQ and group page say 7:30. The listing says "from 6:30 PM".
+- CYSO, instruments needed for rolling auditions: the list changed during the fall (percussion dropped off; double bass no longer for CYSO). The listing shows only instruments on both versions and points to the page.
+- CYAS, first fall rehearsal: October 17 on one page, October 24 on another. Not used.
+- La Jolla, "Beyond the Veil" (March 13–14): the season page also lists Anna Clyne's *Masquerade*; the concert page doesn't. The listing names the two works on both.
+- Beach Cities spells its February title "A Beethoven Spectular"; the listing uses "Spectacular".
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **California Young Artists Symphony** — financial aid; the exact January 2027 date auditions open.
+- **Claremont Youth Symphony Orchestra** — concert ticket prices (January 23, June 5).
+- **Beach Cities Symphony** — dues; commitment; financial aid. Its full 77th-season schedule is a picture this run couldn't read, so only February 7 is listed.
+- **La Jolla Symphony & Chorus** — rehearsal night and place (the members' page is behind a password); dues; financial aid; audition dates; ticket prices.

@@ -1,7 +1,7 @@
 {
   "version": "3.2.0",
   "metro": "Southern California",
-  "generatedAt": "2026-10-10",
+  "generatedAt": "2026-12-15",
   "organizations": [
     {
       "id": "yola",
@@ -4622,6 +4622,707 @@
       ],
       "lastVerified": "2026-07-06",
       "listingStatus": "published",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "cyas",
+      "name": "California Young Artists Symphony",
+      "type": "youth",
+      "lat": 34.0722,
+      "lng": -118.4427,
+      "area": "Westwood (UCLA)",
+      "metro": "Greater Los Angeles",
+      "website": "https://cyasymphony.org/",
+      "applyUrl": "https://cyasymphony.org/auditions/",
+      "blurb": "A pre-professional orchestra started in 2021, where college music students play alongside pre-college players from age 13. Players audition for fellowships that pay a stipend. It gives two main concerts a season and is run by Lyceum Oaks, home of the Lyceum Oaks Youth Orchestra.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season",
+        "source": "https://cyasymphony.org/",
+        "asOf": "2026-12-15"
+      },
+      "ages": [
+        13,
+        99
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion"
+      ],
+      "rehearsal": {
+        "status": "verified",
+        "value": "Typically Saturday mornings, 9:30 AM–12:30 PM, at UCLA by default (the place can change with the concert venue)",
+        "source": "https://cyasymphony.org/apply/",
+        "asOf": "2026-12-15"
+      },
+      "commitment": {
+        "status": "verified",
+        "value": "Two main concerts a season, one in the fall and one in the spring, with 4 to 5 Saturday rehearsals for each",
+        "source": "https://cyasymphony.org/apply/",
+        "asOf": "2026-12-15"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "verified",
+        "value": "Members are paid a stipend for each concert cycle: $100 for pre-college players (Apprentice Fellowships), $350–$550 for Artist Fellowships",
+        "source": "https://cyasymphony.org/apply/",
+        "asOf": "2026-12-15"
+      },
+      "goodFit": "Good fit if your teen already plays at a high level, is thinking about music school, and can get to UCLA for Saturday-morning rehearsals.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "California Young Artists Symphony",
+          "level": "Pre-professional",
+          "ages": [
+            13,
+            99
+          ],
+          "desc": "One full orchestra. Artist Fellowships are for college-level music students (or those who finished within the past year); pre-college players audition for Apprentice Fellowships from age 13. The site gives a minimum age but no maximum."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-03-14",
+          "title": "Debussy, Mozart and Bartók",
+          "venue": "Rothenberg Hall at The Huntington",
+          "program": "Bartók Concerto for Orchestra; Debussy Prélude à l'après-midi d'un faune; Mozart Flute Concerto in D major (Sohee Park, flute). Radu Paponiu conducts. 6:00 PM.",
+          "from": {
+            "status": "verified",
+            "value": 39,
+            "source": "https://cyasymphony.org/concerts/",
+            "asOf": "2026-12-15"
+          },
+          "source": "https://cyasymphony.org/concerts/"
+        }
+      ],
+      "auditions": [
+        {
+          "level": "Pre-professional",
+          "instruments": "Mid-season openings: violin, cello, double bass, bassoon, trumpet",
+          "window": {
+            "status": "verified",
+            "value": "Mid-season auditions open in January 2027",
+            "source": "https://cyasymphony.org/auditions/",
+            "asOf": "2026-12-15"
+          },
+          "status": "upcoming",
+          "ages": [
+            13,
+            99
+          ],
+          "note": "Players must live in California. Pre-college players must be at least 13 when the season starts and taking private lessons on their instrument.",
+          "source": "https://cyasymphony.org/auditions/"
+        },
+        {
+          "level": "Pre-professional",
+          "instruments": "Main fall round (their site lists which seats are open)",
+          "window": {
+            "status": "verified",
+            "value": "2026–27 round: applications and videos were due September 26, 2026; live auditions October 3, 2026",
+            "source": "https://cyasymphony.org/apply/",
+            "asOf": "2026-12-15"
+          },
+          "status": "upcoming",
+          "closesOn": "2026-09-26",
+          "ages": [
+            13,
+            99
+          ],
+          "note": "Two steps: a video first, then a live audition.",
+          "source": "https://cyasymphony.org/apply/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://cyasymphony.org/",
+          "label": "CYAS home (2026–27 season, concerts, founded fall 2021)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://cyasymphony.org/about-us/",
+          "label": "About (who the members are; run by Lyceum Oaks / Conejo Oaks Symphony Inc.)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://cyasymphony.org/auditions/",
+          "label": "Available positions (auditions closed; mid-season opens January 2027)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://cyasymphony.org/apply/",
+          "label": "Apply (2026–27 rules: ages, fellowships, stipends, rehearsals, dates)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://cyasymphony.org/concerts/",
+          "label": "2026–27 concerts and ticket prices",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://cyasymphony.org/artist-roster/",
+          "label": "2026–27 roster (instrument sections)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://cyasymphony.org/contact/",
+          "label": "Contact (mailing address in Newbury Park)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://cyasymphony.org/donate/",
+          "label": "Donate (checked for tuition wording; none)",
+          "retrievedAt": "2026-12-15"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "claremont-yso",
+      "name": "Claremont Youth Symphony Orchestra",
+      "type": "youth",
+      "lat": 34.107,
+      "lng": -117.7275,
+      "area": "Claremont",
+      "metro": "Greater Los Angeles",
+      "website": "https://www.claremontyouthsymphony.org/",
+      "applyUrl": "https://www.claremontyouthsymphony.org/auditions.html",
+      "blurb": "Four groups under one roof, from a first string orchestra to a full orchestra of about 60 students, with three concerts a season. It was founded in 1983, when state budget cuts were shrinking school music, and runs through the Claremont Community School of Music. It's separate from the Claremont Young Musicians Orchestra, which is also on Tutti.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season",
+        "source": "https://www.claremontyouthsymphony.org/schedules.html",
+        "asOf": "2026-12-15"
+      },
+      "ages": [
+        8,
+        22
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion",
+        "Harp"
+      ],
+      "rehearsal": {
+        "status": "verified",
+        "value": "Weekly at Claremont Community School of Music, 951 W. Foothill Blvd: Da Capo Strings Wednesdays 5:30–6:15 PM, Enharmonic Strings Wednesdays from 6:30 PM, Prelude Symphonic Ensemble Tuesdays 6:00–7:00 PM, CYSO Tuesdays 7:15–8:30 PM",
+        "source": "https://www.claremontyouthsymphony.org/rehearsal-schedule.html",
+        "asOf": "2026-12-15"
+      },
+      "commitment": {
+        "status": "verified",
+        "value": "Every rehearsal and concert on the calendar, September to early June; more than four absences in the year can mean missing the concert or leaving the group. Everyone auditions again each year.",
+        "source": "https://www.claremontyouthsymphony.org/uploads/1/2/2/2/12226869/cyso_orchestras_2026-27_handbook_c.pdf",
+        "asOf": "2026-12-15"
+      },
+      "financialAid": {
+        "status": "verified",
+        "value": true,
+        "source": "https://www.claremontyouthsymphony.org/tuition.html",
+        "asOf": "2026-12-15"
+      },
+      "tuition": {
+        "status": "verified",
+        "value": "$79–$89 a month, September 2026 – May 2027 (Da Capo Strings $79; Enharmonic Strings and Prelude Symphonic Ensemble $84; CYSO $89)",
+        "source": "https://www.claremontyouthsymphony.org/tuition.html",
+        "asOf": "2026-12-15"
+      },
+      "goodFit": "Good fit if you want one Claremont program your child can grow through, from beginning strings to full orchestra, with monthly tuition and need-based scholarships.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Da Capo Strings (DCS)",
+          "level": "Beginner",
+          "ages": [
+            8,
+            22
+          ],
+          "desc": "First string orchestra, for violin, viola, cello and bass players with about six months to two years of experience. The site goes by experience, not age, so this shows the whole program's range."
+        },
+        {
+          "name": "Enharmonic Strings (ES)",
+          "level": "Intermediate",
+          "ages": [
+            8,
+            22
+          ],
+          "desc": "Strings-only group of just over 30 players who are secure in first position and starting to explore higher ones. The site goes by experience, not age, so this shows the whole program's range."
+        },
+        {
+          "name": "Prelude Symphonic Ensemble (PSE)",
+          "level": "Intermediate",
+          "ages": [
+            8,
+            14
+          ],
+          "desc": "Full orchestra of about 60 students with at least one year of experience; prepares players for CYSO."
+        },
+        {
+          "name": "Claremont Youth Symphony Orchestra (CYSO)",
+          "level": "Advanced",
+          "ages": [
+            11,
+            22
+          ],
+          "desc": "The top full orchestra: about 60 students, sixth grade through college, with at least three years of experience, playing advanced repertoire."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-01-23",
+          "title": "Winter Concert",
+          "venue": "Bridges Hall of Music (Little Bridges), Claremont",
+          "program": "Da Capo Strings and Prelude Symphonic Ensemble at 2:00 PM; Enharmonic Strings and CYSO at 4:00 PM.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://www.claremontyouthsymphony.org/concert-schedule.html"
+        },
+        {
+          "date": "2027-06-05",
+          "title": "Spring Concert",
+          "venue": "Bridges Hall of Music (Little Bridges), Claremont",
+          "program": "All four groups, between noon and 6:00 PM; exact start times to be announced.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://www.claremontyouthsymphony.org/concert-schedule.html"
+        }
+      ],
+      "auditions": [
+        {
+          "level": "Intermediate",
+          "instruments": "Instruments they need now: French horn, trombone, tuba, viola, piano, double bass (not for CYSO), violin (the two string groups only), cello (Da Capo Strings only)",
+          "window": {
+            "status": "verified",
+            "value": "Rolling auditions by appointment during the 2026–27 season, for the instruments they need",
+            "source": "https://www.claremontyouthsymphony.org/auditions.html",
+            "asOf": "2026-12-15"
+          },
+          "status": "rolling",
+          "ages": [
+            8,
+            22
+          ],
+          "note": "The list of instruments changes, so check their auditions page first. There's a $25 audition fee.",
+          "source": "https://www.claremontyouthsymphony.org/auditions.html"
+        },
+        {
+          "level": "Intermediate",
+          "instruments": "Main yearly round, all four groups (strings, winds, brass, percussion, harp, piano)",
+          "window": {
+            "status": "verified",
+            "value": "2026–27 round: audition fee due by August 20, 2026; auditions August 25, 2026",
+            "source": "https://www.claremontyouthsymphony.org/frequently-asked-questions.html",
+            "asOf": "2026-12-15"
+          },
+          "status": "upcoming",
+          "closesOn": "2026-08-20",
+          "ages": [
+            8,
+            22
+          ],
+          "note": "New and returning players all audition every year. Students who miss the fee deadline don't get a time slot.",
+          "source": "https://www.claremontyouthsymphony.org/frequently-asked-questions.html"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.claremontyouthsymphony.org/",
+          "label": "CYSO home (founded 1983; runs through Claremont Community School of Music)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/about-us.html",
+          "label": "About us (history, group sizes, grades and experience)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/auditions.html",
+          "label": "Auditions (August 2026 round; rolling auditions by instrument)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/audition-requirements.html",
+          "label": "Audition requirements",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/tuition.html",
+          "label": "2026–27 tuition and scholarships",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/schedules.html",
+          "label": "Schedules (2026–27 calendar link, rehearsal location)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/rehearsal-schedule.html",
+          "label": "Rehearsal schedule",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/concert-schedule.html",
+          "label": "Concert schedule",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/uploads/1/2/2/2/12226869/cyso_orchestras_schedule_2026-2027_rev1022.pdf",
+          "label": "2026–27 calendar (PDF)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/uploads/1/2/2/2/12226869/cyso_orchestras_2026-27_handbook_c.pdf",
+          "label": "2026–27 handbook (PDF: attendance, tuition, groups)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/frequently-asked-questions.html",
+          "label": "Frequently asked questions",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/ensembles.html",
+          "label": "Ensembles",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/cyso.html",
+          "label": "CYSO group page",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/pse.html",
+          "label": "PSE group page",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/es.html",
+          "label": "ES group page",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/dcs.html",
+          "label": "DCS group page",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontyouthsymphony.org/contact-us.html",
+          "label": "Contact (951 W. Foothill Blvd)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.claremontmusic.org/2023-24%20Academic%20Year%20Catalog.pdf",
+          "label": "Claremont Community School of Music 2023–24 catalog (PSE grades 3–8; used only for the age range)",
+          "retrievedAt": "2026-12-15"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "beach-cities",
+      "name": "Beach Cities Symphony",
+      "type": "community",
+      "lat": 33.8461,
+      "lng": -118.384,
+      "area": "Redondo Beach",
+      "metro": "Greater Los Angeles",
+      "website": "https://www.beachcitiessymphony.org/",
+      "applyUrl": "https://www.beachcitiessymphony.org/current-pages/orchestra-musicians/",
+      "blurb": "A South Bay community orchestra founded in 1949, with nearly 100 players, professional and non-professional, giving free concerts at Redondo Union High School. Prize-winning young soloists get a chance to perform with the orchestra.",
+      "season": {
+        "status": "verified",
+        "value": "77th season",
+        "source": "https://www.beachcitiessymphony.org/",
+        "asOf": "2026-12-15"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion"
+      ],
+      "rehearsal": {
+        "status": "verified",
+        "value": "Wednesdays 7:30–10:00 PM in the Redondo Union High School band room (as posted for the 2025–26 season)",
+        "source": "https://www.beachcitiessymphony.org/current-pages/orchestra-musicians/",
+        "asOf": "2026-12-15"
+      },
+      "commitment": {
+        "status": "unverified",
+        "source": "https://www.beachcitiessymphony.org/current-pages/orchestra-musicians/"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified",
+        "source": "https://www.beachcitiessymphony.org/current-pages/orchestra-musicians/"
+      },
+      "goodFit": "Good fit if you're an adult string player looking for a weekly evening orchestra in the South Bay, or a family that wants free concerts with free parking.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Beach Cities Symphony",
+          "level": "Intermediate",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "One orchestra of professional and non-professional musicians, led by music director Arlette Cárdenes. The site doesn't give a minimum age, so ask them if your teen is interested."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-02-07",
+          "title": "A Beethoven Spectacular",
+          "venue": "Redondo Union High School Auditorium, Redondo Beach",
+          "program": "Beethoven Violin Concerto in D major (Andrés Cárdenes, violin), Fidelio Overture and Symphony No. 8. 5:00 PM; pre-concert talk at 4:15 PM.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.beachcitiessymphony.org/",
+            "asOf": "2026-12-15"
+          },
+          "source": "https://www.beachcitiessymphony.org/"
+        }
+      ],
+      "auditions": [
+        {
+          "level": "Intermediate",
+          "instruments": "Strings",
+          "window": {
+            "status": "verified",
+            "value": "String players are always welcome",
+            "source": "https://www.beachcitiessymphony.org/current-pages/orchestra-musicians/",
+            "asOf": "2026-12-15"
+          },
+          "status": "rolling",
+          "ages": [
+            18,
+            99
+          ],
+          "note": "Some other positions have waiting lists. Email the orchestra to ask about joining.",
+          "source": "https://www.beachcitiessymphony.org/current-pages/orchestra-musicians/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.beachcitiessymphony.org/",
+          "label": "Beach Cities Symphony home (77th season; February 7, 2027 concert; free tickets)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.beachcitiessymphony.org/current-pages/orchestra-musicians/",
+          "label": "Orchestra musicians (joining, rehearsals)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.beachcitiessymphony.org/current-pages/about/",
+          "label": "About (founded 1949; who plays)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.beachcitiessymphony.org/wp-content/uploads/2025/05/MAY_2025_BCSO_FinalConcertProgram.pdf",
+          "label": "May 2025 concert program (PDF: who performs; rehearses in the school's band room)",
+          "retrievedAt": "2026-12-15"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "ljsc",
+      "name": "La Jolla Symphony & Chorus",
+      "type": "community",
+      "lat": 32.8778,
+      "lng": -117.2393,
+      "area": "La Jolla (UC San Diego)",
+      "metro": "San Diego County",
+      "website": "https://www.ljsc.org/",
+      "applyUrl": "https://www.ljsc.org/join-our-orchestra/",
+      "blurb": "A volunteer orchestra and chorus affiliated with UC San Diego, grown from an orchestra started in 1954. Most orchestra players are community members with all kinds of jobs, plus some UC San Diego students. Friday-evening dress rehearsals before concert weekends are free, and families with children are especially welcome.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season",
+        "source": "https://www.ljsc.org/concerts/",
+        "asOf": "2026-12-15"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion",
+        "Harp"
+      ],
+      "rehearsal": {
+        "status": "unverified",
+        "source": "https://www.ljsc.org/join-our-orchestra/"
+      },
+      "commitment": {
+        "status": "verified",
+        "value": "Volunteer members; six pairs of concerts a year",
+        "source": "https://www.ljsc.org/about/",
+        "asOf": "2026-12-15"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified",
+        "source": "https://www.ljsc.org/join-our-orchestra/"
+      },
+      "goodFit": "Good fit if you're a strong adult or college player who wants to take on big symphonic works as a volunteer, or a family that wants to hear a full orchestra for free at a dress rehearsal.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "La Jolla Symphony",
+          "level": "Advanced",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "Volunteer orchestra led by music director Sameer Patel: 10–20% UC San Diego students, the rest community members. The organization also has a chorus, led by Arian Khaefi. The site doesn't give a minimum age."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-02-06",
+          "title": "Eternal Memory",
+          "venue": "Mandeville Auditorium, UC San Diego",
+          "program": "Biber Battalia; Haihui Zhang And Yet, a Beautiful World; Shostakovich Symphony No. 11. 7:30 PM. Repeats Sun Feb 7 at 2:00 PM.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://www.ljsc.org/concerts/eternal-memory/"
+        },
+        {
+          "date": "2027-03-13",
+          "title": "Beyond the Veil",
+          "venue": "Mandeville Auditorium, UC San Diego",
+          "program": "Rachmaninoff Isle of the Dead; Mozart Requiem, with vocal soloists and the chorus. 7:30 PM. Repeats Sun Mar 14 at 2:00 PM.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://www.ljsc.org/concerts/beyond-the-veil/"
+        },
+        {
+          "date": "2027-05-01",
+          "title": "Prism",
+          "venue": "Mandeville Auditorium, UC San Diego",
+          "program": "Stravinsky Feux d'artifice; Webern Im Sommerwind; Saariaho Aile du songe (Claire Chase, flute); Grace-Evangeline Mason Ablaze the Moon; Strauss Der Rosenkavalier Suite. 7:30 PM. Repeats Sun May 2 at 2:00 PM.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://www.ljsc.org/concerts/prism/"
+        },
+        {
+          "date": "2027-06-05",
+          "title": "A Sea Symphony",
+          "venue": "Mandeville Auditorium, UC San Diego",
+          "program": "Vaughan Williams A Sea Symphony, with the chorus. 7:30 PM. Repeats Sun Jun 6 at 2:00 PM.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://www.ljsc.org/concerts/a-sea-symphony/"
+        }
+      ],
+      "auditions": [
+        {
+          "level": "Advanced",
+          "instruments": "Strings, harp, percussion; woodwind and brass players audition for the substitute list",
+          "window": {
+            "status": "unverified",
+            "source": "https://www.ljsc.org/join-our-orchestra/"
+          },
+          "status": "rolling",
+          "ages": [
+            18,
+            99
+          ],
+          "note": "Prepare a solo (such as a concerto or sonata movement) and the excerpts posted for your instrument, then email the orchestra manager to apply.",
+          "source": "https://www.ljsc.org/join-our-orchestra/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ljsc.org/concerts/",
+          "label": "2026–27 season",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.ljsc.org/join-our-orchestra/",
+          "label": "Join our orchestra (who plays, how to audition)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.ljsc.org/about/",
+          "label": "About (history, UC San Diego affiliation, six pairs of concerts)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.ljsc.org/concerts/eternal-memory/",
+          "label": "Eternal Memory (dates, program)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.ljsc.org/concerts/beyond-the-veil/",
+          "label": "Beyond the Veil (dates, program)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.ljsc.org/concerts/prism/",
+          "label": "Prism (dates, program)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.ljsc.org/concerts/a-sea-symphony/",
+          "label": "A Sea Symphony (dates, program)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.ljsc.org/concerts/free-dress-rehearsals/",
+          "label": "Free dress rehearsals",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.ljsc.org/concerts/student-discounts/",
+          "label": "Student discounts",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.ljsc.org/about/ensemble-members/",
+          "label": "Ensemble members (no rehearsal times posted)",
+          "retrievedAt": "2026-12-15"
+        },
+        {
+          "url": "https://www.ljsc.org/orchestra-portal/",
+          "label": "Orchestra portal (password-protected; nothing readable)",
+          "retrievedAt": "2026-12-15"
+        }
+      ],
+      "lastVerified": "2026-12-15",
+      "listingStatus": "in_review",
       "provenanceType": "curated"
     }
   ]
