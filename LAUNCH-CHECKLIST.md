@@ -273,6 +273,15 @@ database:
 
 Order matters; each step says what success looks like.
 
+> **Status (2026-12-15): steps 2–4 done.** Supabase had paused the free
+> database for inactivity; Claude restored it, then (with Milai's yes) merged
+> Phase 5 together with the database keep-awake (`worker.js`, see BACKEND.md),
+> added the two date columns, and loaded the 20 dates. The migration is
+> recorded as `20261010120000`, so `npx supabase db push` has nothing left to
+> apply, and the public API now matches `data.json` field-for-field. Still
+> Milai's: step 1 (send a test email to the report inbox) and step 5 (phone
+> check).
+
 1. ⚑ **Step 7 above** (report inbox forwarding) — test email arrives.
 2. ⚑ **Merge** `phase5/trust-and-sharing` on GitHub (open the pull request →
    **Merge**). Cloudflare redeploys by itself in a minute or two.
