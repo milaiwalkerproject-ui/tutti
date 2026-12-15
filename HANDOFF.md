@@ -54,7 +54,7 @@ Not a ticketing platform and not a competitor to any single orchestra's site —
 | Map | Leaflet 1.9.4 (cdnjs); **Stadia** "Alidade Smooth" tiles with the key, Carto fallback | Note-head `L.divIcon` pins. |
 | Search | Matches a known listing area first, then OpenStreetMap **Nominatim** (best-effort, rate-limited) | New orgs get coordinates once, at curation time. |
 | Accounts | Supabase Auth — Google (Apple ready to switch on) | Powers Saved only. |
-| Hosting | **Cloudflare** static assets (`wrangler.jsonc`) — deploys on every push to `main` | `_redirects`: `/` and `/o/*` serve the app. |
+| Hosting | **Cloudflare** static assets (`wrangler.jsonc`) — deploys on every push to `main` | `_redirects`: `/` and `/o/*` serve the app. `worker.js` only runs the database keep-awake (BACKEND.md). |
 | Fonts | Fraunces (display), Mulish (body) via Google Fonts | |
 | State | In memory + Supabase | **No `localStorage`/`sessionStorage`.** |
 

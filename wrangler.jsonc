@@ -1,15 +1,29 @@
 // Cloudflare deploy config. The connected Cloudflare project runs
 // `npx wrangler deploy` on every push to main; this file tells it Tutti is a
-// STATIC site served from the repo root (no build step, no server code).
+// STATIC site served from the repo root (no build step), plus one small
+// script, worker.js, whose only job is the database keep-awake below.
 // The _redirects file maps the domain root to the app. Files listed in
 // .assetsignore are not uploaded.
 {
   "name": "tutti",
+  "main": "worker.js",
   "compatibility_date": "2026-07-06",
   "assets": {
     "directory": ".",
+    "binding": "ASSETS",
     // "none" keeps exact paths: the _redirects rewrite serves the app AT the
     // domain root instead of bouncing visitors to /tutti-orchestra-finder.
     "html_handling": "none"
+  },
+  // Keep-awake: a one-row read of the public listings every 6 hours (at :17),
+  // so Supabase never sees a quiet week and pauses the free project.
+  "triggers": {
+    "crons": ["17 */6 * * *"]
+  },
+  // PUBLIC values, the same two as config.js (the browser already gets them).
+  // If the Supabase project or its anon key ever changes, change both files.
+  "vars": {
+    "SUPABASE_URL": "https://nylnqmpbijalgzkudhgo.supabase.co",
+    "SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im55bG5xbXBiaWphbGd6a3VkaGdvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODMzMTQxNjAsImV4cCI6MjA5ODg5MDE2MH0.WrH7Tugj7EMLZ0cnrr6i1cIKNQFacn6bii9JsQ4c2XA"
   }
 }

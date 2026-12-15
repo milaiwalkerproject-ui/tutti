@@ -9,3 +9,6 @@ scripts/
 .env.example
 wrangler.jsonc
 tutti-project-instructions.md
+
+# The keep-awake script runs on Cloudflare; it is not a public file.
+worker.js

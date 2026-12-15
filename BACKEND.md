@@ -144,3 +144,21 @@ and their children are hidden from `anon`; bad verifiable rows and non-LA rows a
 
 Costs: Supabase free tier and Cloudflare/Netlify free tier cover one-metro scale; the Apple
 Developer membership you already have covers Sign in with Apple.
+
+### Keeping the free database awake
+
+Supabase pauses a **free** project after about a week with too few requests. While it's
+paused the map still works (it falls back to `/data.json`), but Google sign-in and Saved
+lists don't. This happened once: the hosted project was found paused on 2026-12-14 and
+resumed that day.
+
+`worker.js` prevents it. Cloudflare runs it every 6 hours (`triggers.crons` in
+`wrangler.jsonc`); it reads one published listing id through the public `org_listings`
+API with the public anon key — nothing private, no writes. It deploys with the site on
+every push to `main`; nothing else to set up. Its runs show in Cloudflare → Workers &
+Pages → **tutti** → Logs. If the Supabase project or anon key ever changes, update the
+`vars` in `wrangler.jsonc` together with `config.js`.
+
+On Supabase's paid plan projects never pause (and get daily backups), so the keep-awake
+can be deleted then: remove `main`, `triggers` and `vars` from `wrangler.jsonc` and
+delete `worker.js`.
