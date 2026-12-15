@@ -50,7 +50,7 @@ Not a ticketing platform and not a competitor to any single orchestra's site —
 | App | One file, `tutti-orchestra-finder.html` — vanilla JS, no framework, no build step | Also renders as a Claude artifact (falls back to the embedded dataset). |
 | Config | `config.js` (public values only: Supabase URL + anon key, Stadia key, report inbox) | Loaded as `/config.js` so it resolves on `/o/<id>` share addresses. |
 | Data | **Supabase** Postgres — RLS (published-only), honesty CHECKs, `org_listings` read view | Load order: API → `/data.json` → embedded copy. |
-| Source of truth | `data.json` → `node scripts/sync-data.mjs` regenerates `supabase/seed.sql` and the embedded copy | `--check` fails on any drift. Live refresh: `scripts/audition-updates-sql.mjs`. |
+| Source of truth | `data.json` → `node scripts/sync-data.mjs` regenerates `supabase/seed.sql` and the embedded copy | `--check` fails on any drift. Live database: `scripts/new-orgs-sql.mjs` adds approved new listings; `scripts/audition-updates-sql.mjs` refreshes auditions. Never run the seed on the live database. |
 | Map | Leaflet 1.9.4 (cdnjs); **Stadia** "Alidade Smooth" tiles with the key, Carto fallback | Note-head `L.divIcon` pins. |
 | Search | Matches a known listing area first, then OpenStreetMap **Nominatim** (best-effort, rate-limited) | New orgs get coordinates once, at curation time. |
 | Accounts | Supabase Auth — Google (Apple ready to switch on) | Powers Saved only. |
@@ -134,7 +134,7 @@ Top-to-bottom: head (link-preview tags, `/config.js`, supabase-js) → `<style>`
 
 - **A fact is shown as a value only when it's `verified`** — value + cited `source` + `asOf`. Anything else renders **"Check their site"**. The database refuses a verified fact without source/as-of and an unverified fact with a value.
 - **Time-sensitive claims expire by themselves.** Audition badges come from confirmed dates; past concerts vanish. Never render a hand-set status as current.
-- **Only published listings reach parents** (RLS, and the view filters too). **Scope** is a closed list of six Southern California regions (DB CHECK).
+- **Only published listings reach parents** (RLS, and the view filters too). **Scope** is a closed list of thirteen California regions (DB CHECK); the six Southern California ones are live, the rest stay `in_review` until Milai launches them (SCHEMA.md → *Regions*).
 - **Never invent or self-report ratings.** `reviews` stays `null`.
 - **Curated only.** No public submission form; suggestions arrive by email and a person checks them.
 - **Refresh:** two seasonal sweeps a year (late Feb, early June) plus a re-check for every report (CURATION.md).
@@ -143,14 +143,14 @@ Top-to-bottom: head (link-preview tags, `/config.js`, supabase-js) → `<style>`
 
 ## 8. Product decisions — made, and still open
 
-**Made** (details in the phase plans): curated sourcing with Milai's approval (Phase 2); Southern California scope, six regions (2026-07-06); Stadia tiles, free at launch, dedicated report inbox (Phase 4); families first, dates decide, seasonal sweeps, share links, Auditioner link rules (Phase 5).
+**Made** (details in the phase plans): curated sourcing with Milai's approval (Phase 2); Southern California scope, six regions (2026-07-06); Stadia tiles, free at launch, dedicated report inbox (Phase 4); families first, dates decide, seasonal sweeps, share links, Auditioner link rules (Phase 5); West Coast growth — fill in Southern California, then the rest of California, then Oregon and Washington, written up by a weekday scheduled run into one pull request that Milai merges to approve (2026-12-15, `EXPANSION-QUEUE.md`).
 
 **Still open (Milai's call):**
 1. When and how professional auditions hand over to Auditioner (waits on Auditioner's feed).
 2. Becoming findable on Google — one generated page per orchestra (Phase 5 task 5.6).
 3. "Confirmed by the organization" badge and the email loop with orgs.
 4. Sustainability beyond "free" — revisit only with real usage (there is no analytics, by design).
-5. A second region beyond Southern California (`EXPANSION-PLAYBOOK.md`).
+5. When each new California region launches (≈15+ verified listings), and the state field Oregon and Washington need (`EXPANSION-PLAYBOOK.md`, `EXPANSION-QUEUE.md`).
 
 ---
 

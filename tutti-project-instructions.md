@@ -14,7 +14,7 @@ You are my engineering and product partner on **Tutti**, a map-first directory t
 
 ## Guardrails
 - **Honesty about data.** Listings are real, curated data: every parent-facing fact is either verified with a cited source or explicitly marked unverified ("Check their site"). Never present invented prices, dates, tuition, or audition windows as real. Don't assert a specific org's real pricing or audition dates unless I supply verified info or you've searched and cited it.
-- **Stay in scope.** Geographic scope is Southern California — Bakersfield to San Diego, coast to ~Irvine, ±50 miles (my decision, 2026-07-06). Don't silently expand it; borderline cases are my call.
+- **Stay in scope.** Geographic scope is California (my decision, 2026-12-15): Southern California is live, and the rest of the state is being added region by region — new regions stay hidden (in review) until I launch them. Oregon and Washington come next. Don't silently expand beyond that; borderline cases are my call.
 - **Friendly, not clinical.** The user is a parent, not a musician. Copy uses plain verbs and sentence case; name things by what the user controls.
 - When a request is ambiguous or makes a product trade-off (data sourcing, monetization, map provider, scope), surface the options and your recommendation before building.
 

@@ -3,7 +3,7 @@
 The finalized data contract for real Tutti listings. `schema.json` is the machine-checkable version (JSON Schema, Draft 2020-12); this file is the plain-English explainer.
 
 **Decisions this schema encodes** (locked in Phase 2 planning):
-- **Scope:** Southern California only — Bakersfield to San Diego, coast to ~Irvine, ±50 miles; Inland Empire in, Santa Barbara & Coachella out (expanded from Greater Los Angeles 2026-07-06). Each org's `metro` is its **region** (a closed six-value enum), so anything outside the scope fails validation — scope creep can't sneak in through the data.
+- **Scope:** California (Milai, 2026-12-15). Southern California — Bakersfield to San Diego, coast to ~Irvine, ±50 miles (expanded from Greater Los Angeles 2026-07-06) — is live; the rest of the state is being added region by region, saved as `in_review` until Milai launches each region. Each org's `metro` is its **region** (a closed thirteen-value enum, table below), so anything outside the scope fails validation — scope creep can't sneak in through the data. Oregon and Washington are next and need a state on each listing first.
 - **Sourcing:** manual curation now (we draft + cite, you approve), with `provenanceType` and `listingStatus` reserved so self-serve submissions and scrape-then-review plug in later without a schema change.
 - **Honesty fallback:** unconfirmed facts render as **"Check their site"** rather than a guessed value.
 
@@ -59,7 +59,7 @@ This has two knock-on effects for the **2.3 HTML rebuild** (flagging now so they
 | field | type | req | notes |
 |---|---|---|---|
 | `version` | string | ✓ | e.g. `"2.0.0"` |
-| `metro` | enum | ✓ | `"Southern California"` (multi-region set) or `"Greater Los Angeles"` (original single-region file) |
+| `metro` | enum | ✓ | `"California"` (statewide set, once any listing outside Southern California is added), `"Southern California"` (the original multi-region set) or `"Greater Los Angeles"` (original single-region file) |
 | `generatedAt` | date | ✓ | when the file was assembled |
 | `organizations` | array | ✓ | the listings |
 
@@ -72,7 +72,7 @@ This has two knock-on effects for the **2.3 HTML rebuild** (flagging now so they
 | `type` | enum | ✓ | youth / professional / community / collegiate → drives pin & badge color |
 | `lat`, `lng` | number | ✓ | for the map pin |
 | `area` | string | ✓ | neighborhood label |
-| `metro` | enum | ✓ | the org's region: Greater LA / Orange County / San Diego County / Ventura County / Kern County / Inland Empire |
+| `metro` | enum | ✓ | the org's region — see *Regions* below |
 | `website` | uri | ✓ | the authoritative source we route to |
 | `applyUrl` | uri/null | | "Apply" target; falls back to `website` |
 | `blurb` | string | ✓ | editorial description |
@@ -96,6 +96,28 @@ This has two knock-on effects for the **2.3 HTML rebuild** (flagging now so they
 **Ensemble:** `name`✓, `level`✓ (the 5 levels), `ages`✓, `desc`.
 **Performance:** `date`✓, `title`✓, `from`✓ (verifiable number; `value:0` = free), `venue`, `program`, `source`.
 **Audition:** `level`✓, `instruments`✓, `window`✓ (verifiable — the most volatile field in the dataset), `status`✓ (open/upcoming/rolling), `opensOn`, `closesOn`, `ages`✓, `note`, `source`.
+
+### Regions (`metro` on each organization)
+
+A closed list, enforced three times: `schema.json`, the sync script (it reads the schema), and the database CHECK (`20261215120000_scope_california.sql`).
+
+| region | covers | status |
+|---|---|---|
+| Greater Los Angeles | LA County outside the High Desert | live |
+| Orange County | Orange County | live |
+| San Diego County | San Diego County | live |
+| Ventura County | Ventura County | live |
+| Kern County | Kern County (Bakersfield) | live |
+| Inland Empire | Riverside and San Bernardino counties outside the deserts | live |
+| Central Coast | Santa Barbara, San Luis Obispo, Monterey, Santa Cruz, San Benito | `in_review` until launched |
+| Coachella Valley | the Riverside County desert, Palm Springs to Indio | `in_review` until launched |
+| High Desert | Antelope Valley and Victor Valley | `in_review` until launched |
+| San Joaquin Valley | Fresno, Tulare, Kings, Madera, Merced, Stanislaus, San Joaquin (Kern keeps its own region) | `in_review` until launched |
+| San Francisco Bay Area | the nine Bay Area counties, Sonoma and Napa included | `in_review` until launched |
+| Sacramento Region | Sacramento, Yolo, Placer, El Dorado, Sutter, Yuba, Nevada, the Tahoe side | `in_review` until launched |
+| North State | everything north of those two: Butte, Shasta, Humboldt, Mendocino and on | `in_review` until launched |
+
+**Launching a region** (Milai's call, per `EXPANSION-PLAYBOOK.md` — roughly 15+ verified listings): flip that region's listings to `published` in `data.json`, update the region wording parents see (rail subtitle, page description, quick-location chips), merge, then load with `node scripts/new-orgs-sql.mjs --sync-status`. Oregon and Washington are not regions yet: they need a state on each listing first (the detail panel prints ", CA" today).
 
 ### Audition dates — "dates decide" (Phase 5, approved by Milai 2026-10-10)
 
