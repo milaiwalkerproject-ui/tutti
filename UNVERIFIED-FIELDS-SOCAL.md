@@ -135,8 +135,8 @@ Same rules as above. One entry per run, newest last. Every draft is `in_review` 
 
 **Judgment calls (Milai can flip any of these)**
 
-1. **CYAS region: Greater Los Angeles, not Ventura County.** Its mailing address is a suite number in Newbury Park and its parent group is in Thousand Oaks, but families would be driving to rehearsals at UCLA. One of its two concerts is in Thousand Oaks, the other at The Huntington.
-2. **CYAS type: youth.** Its Artist Fellowships are for college music students; pre-college players can audition for Apprentice Fellowships from 13. The map's legend already reads "Youth / pre-professional", and ECYS (to 28) is listed the same way. `collegiate` is the alternative.
+1. **CYAS pin: UCLA for now, Greater Los Angeles — settled by Milai, 2026-12-15.** The rehearsal place moves around; UCLA is what their page calls the default, and the card says the place depends on the concert venue. (Its mailing address is a suite number in Newbury Park, Ventura County.)
+2. **CYAS type: collegiate, not youth.** Milai, 2026-12-15: it isn't a youth orchestra. Its players are college and graduate students, and "youth orchestra" reads as a children's orchestra. She left the exact label open; collegiate is the closest of the four types (Claude's pick, hers to flip). Pre-college players can still audition from 13, so the card says both. It is Tutti's first collegiate listing: the app has the badge and the slate pin, but no Collegiate filter button or legend color yet. Both go in when it's published.
 3. **CYAS ages show as 13–99.** Their page gives a minimum (13 at the start of the season) and no maximum, so none was made up.
 4. **CYAS tuition row shows the stipends** ($100 / $350–$550 per cycle) as printed on the Apply page. No page says "tuition-free", so the listing doesn't either.
 5. **CYSO ages.** The site states a range only for the top group (sixth grade through college → 11–22). PSE's 8–14 is "Grades 3–8" from the music school's 2023–24 catalog, the newest official page that gives one. Da Capo and Enharmonic Strings go by experience, not age, so they carry the whole program's range (8–22) and say so.

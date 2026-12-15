@@ -4627,14 +4627,14 @@
     {
       "id": "cyas",
       "name": "California Young Artists Symphony",
-      "type": "youth",
+      "type": "collegiate",
       "lat": 34.0722,
       "lng": -118.4427,
       "area": "Westwood (UCLA)",
       "metro": "Greater Los Angeles",
       "website": "https://cyasymphony.org/",
       "applyUrl": "https://cyasymphony.org/auditions/",
-      "blurb": "A pre-professional orchestra started in 2021, where college music students play alongside pre-college players from age 13. Players audition for fellowships that pay a stipend. It gives two main concerts a season and is run by Lyceum Oaks, home of the Lyceum Oaks Youth Orchestra.",
+      "blurb": "A pre-professional orchestra of graduate and undergraduate music students, started in 2021, that also takes pre-college players from age 13. It isn't a children's orchestra: players audition for fellowships that pay a stipend, and give two main concerts a season. It is run by Lyceum Oaks, home of the Lyceum Oaks Youth Orchestra.",
       "season": {
         "status": "verified",
         "value": "2026–27 season",
@@ -4653,7 +4653,7 @@
       ],
       "rehearsal": {
         "status": "verified",
-        "value": "Typically Saturday mornings, 9:30 AM–12:30 PM, at UCLA by default (the place can change with the concert venue)",
+        "value": "Typically Saturday mornings, 9:30 AM–12:30 PM. The place depends on the concert venue: in or near Los Angeles, at UCLA by default",
         "source": "https://cyasymphony.org/apply/",
         "asOf": "2026-12-15"
       },
@@ -4672,7 +4672,7 @@
         "source": "https://cyasymphony.org/apply/",
         "asOf": "2026-12-15"
       },
-      "goodFit": "Good fit if your teen already plays at a high level, is thinking about music school, and can get to UCLA for Saturday-morning rehearsals.",
+      "goodFit": "Good fit if you're studying music in college or grad school, or you're an advanced teen ready to play alongside college students, and you can get to Saturday-morning rehearsals around Los Angeles.",
       "reviews": null,
       "ensembles": [
         {
