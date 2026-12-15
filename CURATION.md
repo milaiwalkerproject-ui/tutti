@@ -128,13 +128,18 @@ batch to **one open pull request** (branch `listings/next`) and sends Milai a sh
 summary. The pull request description lists every listing in it with its sources and
 anything that needs her call.
 
-- **Southern California listings** are written as `published`: **merging the pull
-  request is Milai's approval**, and they go live once loaded (below). To keep one
-  out, tell Claude before merging; it comes out in the next run.
-- **Listings in a region that hasn't launched** (the rest of California) are written
-  as `in_review`: merging saves them, still invisible to parents. A region launches
-  when Milai says so (roughly 15+ verified listings): flip its listings to `published`,
-  update the region wording parents see, merge, load with `--sync-status`.
+- **Every draft is written as `in_review`** — invisible to parents wherever it ends
+  up. (Cloudflare was found on 2026-12-15 to publish *every* pushed branch, not just
+  `main`; until Milai turns that off in Cloudflare → the `tutti` Worker → Settings →
+  Build → Branch control, a draft must be safe even on the live site.)
+- **Milai approves by replying in the run's chat** — "publish" (or "merge it"), after
+  any "drop <name>". Claude then flips that pull request's **Southern California**
+  listings to `published`, merges it, and loads them into the live database (below).
+- **Listings in a region that hasn't launched** (the rest of California) stay
+  `in_review` through that merge: saved, still invisible. A region launches when Milai
+  says so (roughly 15+ verified listings): flip its listings to `published`, update the
+  region wording parents see (rail subtitle, page description, quick-location chips,
+  start view), merge, load with `--sync-status`.
 
 **Loading merged listings into the live database** (never the seed — it wipes Saved lists):
 1. `node scripts/new-orgs-sql.mjs > new-orgs.sql` — inserts every listing in `data.json`

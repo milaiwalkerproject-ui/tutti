@@ -34,8 +34,8 @@ hasn't, finish that first; a second metro multiplies whatever is unfinished.
 > when Milai says so (roughly §3's 15+ verified orgs) — that launch commit flips
 > them to `published` and makes the §2.3 front-end changes (wording, chips, start
 > view). Write-ups come from a **weekday scheduled run** (one small batch per run,
-> one rolling pull request that Milai merges to approve) working down
-> `EXPANSION-QUEUE.md`. Oregon and Washington need one shape change first: a state
+> all drafts `in_review`, one rolling pull request; Milai approves by replying
+> "publish" in the run's chat) working down `EXPANSION-QUEUE.md`. Oregon and Washington need one shape change first: a state
 > on each listing (§2.3's ", CA" suffix).
 
 ---

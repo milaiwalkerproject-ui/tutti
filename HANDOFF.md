@@ -143,7 +143,7 @@ Top-to-bottom: head (link-preview tags, `/config.js`, supabase-js) → `<style>`
 
 ## 8. Product decisions — made, and still open
 
-**Made** (details in the phase plans): curated sourcing with Milai's approval (Phase 2); Southern California scope, six regions (2026-07-06); Stadia tiles, free at launch, dedicated report inbox (Phase 4); families first, dates decide, seasonal sweeps, share links, Auditioner link rules (Phase 5); West Coast growth — fill in Southern California, then the rest of California, then Oregon and Washington, written up by a weekday scheduled run into one pull request that Milai merges to approve (2026-12-15, `EXPANSION-QUEUE.md`).
+**Made** (details in the phase plans): curated sourcing with Milai's approval (Phase 2); Southern California scope, six regions (2026-07-06); Stadia tiles, free at launch, dedicated report inbox (Phase 4); families first, dates decide, seasonal sweeps, share links, Auditioner link rules (Phase 5); West Coast growth — fill in Southern California, then the rest of California, then Oregon and Washington, written up by a weekday scheduled run as hidden drafts in one pull request, published when Milai replies "publish" (2026-12-15, `EXPANSION-QUEUE.md`, CURATION.md).
 
 **Still open (Milai's call):**
 1. When and how professional auditions hand over to Auditioner (waits on Auditioner's feed).

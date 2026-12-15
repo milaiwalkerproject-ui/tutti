@@ -6,10 +6,11 @@ California, then the rest of California, then Oregon and Washington). Read with
 
 **How it runs.** A scheduled task in Milai's Claude.ai project runs once each weekday.
 It takes the next **four** rows marked `next`, top to bottom (youth orgs first —
-families first), checks each is still running, writes it up per `CURATION.md`, adds the
-batch to the one open pull request (branch `listings/next`), and updates this file in
-that same pull request. Nothing reaches parents until Milai merges. She can reorder,
-add or strike rows at any time — edit this file or tell Claude.
+families first), checks each is still running, writes it up per `CURATION.md` as an
+`in_review` draft, adds the batch to the one open pull request (branch
+`listings/next`), and updates this file in that same pull request. Nothing reaches
+parents until Milai replies "publish" in a run's chat (CURATION.md → *Growing the
+map*). She can reorder, add or strike rows at any time — edit this file or tell Claude.
 
 **Statuses:** `next` · `hold` (needs Milai's call — reason given) · `drafted` (in the
 open pull request) · `live` · `dropped` (reason given). The activity notes below are
@@ -18,7 +19,7 @@ pages when it is written up.
 
 ---
 
-## Stage 1 — Southern California (live regions: merging publishes)
+## Stage 1 — Southern California (live regions: published when Milai says "publish")
 
 The July batch-3 pipeline (`UNVERIFIED-FIELDS-SOCAL.md`), activity-checked 2026-12-15.
 
