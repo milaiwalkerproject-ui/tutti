@@ -25,10 +25,10 @@ The July batch-3 pipeline (`UNVERIFIED-FIELDS-SOCAL.md`), activity-checked 2026-
 
 | # | Org | Type | Area — region | Site | Activity seen 2026-12-15 | Status |
 |---|---|---|---|---|---|---|
-| 1 | California Young Artists Symphony | collegiate (was youth; Milai, 2026-12-15: not a youth orchestra) | UCLA for now, the rehearsal place moves around; concerts in Thousand Oaks and at The Huntington — Greater Los Angeles | cyasymphony.org | 2026–27 season: next concert March 14, 2027; mid-season auditions open in January 2027 | drafted (PR #4) |
-| 2 | Claremont Youth Symphony Orchestra | youth | Claremont — Greater Los Angeles | claremontyouthsymphony.org | 2026–27 calendar, tuition and handbook posted; next concert January 23, 2027 | drafted (PR #4) |
-| 3 | Beach Cities Symphony | community | Redondo Beach — Greater Los Angeles | beachcitiessymphony.org | "77th Season"; next concert February 7, 2027 (free tickets) | drafted (PR #4) |
-| 4 | La Jolla Symphony & Chorus | community | La Jolla (UC San Diego) — San Diego County | ljsc.org | 2026–27 season, October 2026 – June 2027; next concerts February 6–7, 2027 | drafted (PR #4) |
+| 1 | California Young Artists Symphony | collegiate (was youth; Milai, 2026-12-15: not a youth orchestra) | UCLA for now, the rehearsal place moves around; concerts in Thousand Oaks and at The Huntington — Greater Los Angeles | cyasymphony.org | 2026–27 season: next concert March 14, 2027; mid-season auditions open in January 2027 | live (2026-12-15, PR #4) |
+| 2 | Claremont Youth Symphony Orchestra | youth | Claremont — Greater Los Angeles | claremontyouthsymphony.org | 2026–27 calendar, tuition and handbook posted; next concert January 23, 2027 | live (2026-12-15, PR #4) |
+| 3 | Beach Cities Symphony | community | Redondo Beach — Greater Los Angeles | beachcitiessymphony.org | "77th Season"; next concert February 7, 2027 (free tickets) | live (2026-12-15, PR #4) |
+| 4 | La Jolla Symphony & Chorus | community | La Jolla (UC San Diego) — San Diego County | ljsc.org | 2026–27 season, October 2026 – June 2027; next concerts February 6–7, 2027 | live (2026-12-15, PR #4) |
 | 5 | Palomar Symphony Orchestra | collegiate | San Marcos — San Diego County | palomar.edu | page says it is open to community members; no dated season seen yet | next |
 | 6 | CSUSB Symphony Orchestra | collegiate | San Bernardino — Inland Empire | csusb.edu | music majors plus select community players; no dated season seen yet | next |
 | 7 | Riverside Philharmonic | community | Riverside — Inland Empire | to find | July: active, no next-season listings yet; not re-checked | next |

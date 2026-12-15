@@ -120,7 +120,7 @@ Community/pro/collegiate: Beach Cities Symphony (Torrance), Thousand Oaks Philha
 
 Same rules as above. One entry per run, newest last. Every draft is `in_review` until Milai replies "publish".
 
-### 2026-12-15 — 4 drafted, 0 skipped
+### 2026-12-15 — 4 drafted, 0 skipped · all 4 published the same day (Milai: "publish")
 
 **California Young Artists Symphony** (`cyas`), **Claremont Youth Symphony Orchestra** (`claremont-yso`), **Beach Cities Symphony** (`beach-cities`), **La Jolla Symphony & Chorus** (`ljsc`). All four show a current season on their own pages. `lastVerified` and every `asOf`: 2026-12-15.
 
@@ -136,7 +136,7 @@ Same rules as above. One entry per run, newest last. Every draft is `in_review` 
 **Judgment calls (Milai can flip any of these)**
 
 1. **CYAS pin: UCLA for now, Greater Los Angeles — settled by Milai, 2026-12-15.** The rehearsal place moves around; UCLA is what their page calls the default, and the card says the place depends on the concert venue. (Its mailing address is a suite number in Newbury Park, Ventura County.)
-2. **CYAS type: collegiate, not youth.** Milai, 2026-12-15: it isn't a youth orchestra. Its players are college and graduate students, and "youth orchestra" reads as a children's orchestra. She left the exact label open; collegiate is the closest of the four types (Claude's pick, hers to flip). Pre-college players can still audition from 13, so the card says both. It is Tutti's first collegiate listing: the app has the badge and the slate pin, but no Collegiate filter button or legend color yet. Both go in when it's published.
+2. **CYAS type: collegiate, not youth.** Milai, 2026-12-15: it isn't a youth orchestra. Its players are college and graduate students, and "youth orchestra" reads as a children's orchestra. She left the exact label open; collegiate is the closest of the four types (Claude's pick, hers to flip). Pre-college players can still audition from 13, so the card says both. It is Tutti's first collegiate listing, so the Collegiate filter button and legend color (the existing slate) went in with it.
 3. **CYAS ages show as 13–99.** Their page gives a minimum (13 at the start of the season) and no maximum, so none was made up.
 4. **CYAS tuition row shows the stipends** ($100 / $350–$550 per cycle) as printed on the Apply page. No page says "tuition-free", so the listing doesn't either.
 5. **CYSO ages.** The site states a range only for the top group (sixth grade through college → 11–22). PSE's 8–14 is "Grades 3–8" from the music school's 2023–24 catalog, the newest official page that gives one. Da Capo and Enharmonic Strings go by experience, not age, so they carry the whole program's range (8–22) and say so.

@@ -192,6 +192,7 @@
   .chip[data-type="youth"].is-on{background:var(--brass);border-color:var(--brass)}
   .chip[data-type="professional"].is-on{background:var(--garnet);border-color:var(--garnet)}
   .chip[data-type="community"].is-on{background:var(--teal);border-color:var(--teal)}
+  .chip[data-type="collegiate"].is-on{background:var(--slate);border-color:var(--slate)}
   .chip--toggle.is-on{background:var(--teal);border-color:var(--teal);color:#fff}
   .chip--toggle .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--teal);margin-right:6px;vertical-align:middle}
   .chip--toggle.is-on .dot{background:#fff}
@@ -554,6 +555,8 @@
     /* bottom-left, so it never sits under the "How we check" notice on the right */
     .map-toggle{position:absolute;bottom:14px;left:12px;z-index:460}
     .cmp-tray.is-up ~ .map-toggle{bottom:74px}   /* stay above the compare tray */
+    .legend{bottom:62px}                         /* clear of the View list button, so every color shows */
+    body.tray-up .legend{bottom:122px}
     .cmp-tray{right:0}
     #view-explore.show-map .cmp-tray{bottom:0}
     .factgrid{grid-template-columns:1fr}
@@ -665,6 +668,7 @@
           <button class="chip" data-type="youth" aria-pressed="false">Youth</button>
           <button class="chip" data-type="professional" aria-pressed="false">Professional</button>
           <button class="chip" data-type="community" aria-pressed="false">Community</button>
+          <button class="chip" data-type="collegiate" aria-pressed="false">Collegiate</button>
         </div>
         <div class="controls">
           <div class="ctl">
@@ -710,6 +714,7 @@
           <div class="legend__row"><span class="legend__dot" style="background:var(--brass)"></span>Youth / pre-professional</div>
           <div class="legend__row"><span class="legend__dot" style="background:var(--garnet)"></span>Professional</div>
           <div class="legend__row"><span class="legend__dot" style="background:var(--teal)"></span>Community</div>
+          <div class="legend__row"><span class="legend__dot" style="background:var(--slate)"></span>Collegiate</div>
         </div>
       </div>
 
@@ -5701,7 +5706,7 @@
         }
       ],
       "lastVerified": "2026-12-15",
-      "listingStatus": "in_review",
+      "listingStatus": "published",
       "provenanceType": "curated"
     },
     {
@@ -5948,7 +5953,7 @@
         }
       ],
       "lastVerified": "2026-12-15",
-      "listingStatus": "in_review",
+      "listingStatus": "published",
       "provenanceType": "curated"
     },
     {
@@ -6065,7 +6070,7 @@
         }
       ],
       "lastVerified": "2026-12-15",
-      "listingStatus": "in_review",
+      "listingStatus": "published",
       "provenanceType": "curated"
     },
     {
@@ -6243,7 +6248,7 @@
         }
       ],
       "lastVerified": "2026-12-15",
-      "listingStatus": "in_review",
+      "listingStatus": "published",
       "provenanceType": "curated"
     }
   ]
