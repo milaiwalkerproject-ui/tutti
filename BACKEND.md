@@ -70,6 +70,11 @@ Serve the front-end from the project folder (any static server works):
 python3 -m http.server 3000      # then open http://127.0.0.1:3000/tutti-orchestra-finder.html
 ```
 
+Serve from the **project folder itself** (since Phase 5 the page loads `/config.js` and
+`/data.json` from the site root). The simple local server has no `/o/<id>` rewrite, so locally
+a share link looks like `…/tutti-orchestra-finder.html#o=pyso` — same behaviour, different
+address. On the real site it's `tutti-orchestra.com/o/pyso`.
+
 You should see the map render from the API. To confirm the API directly:
 
 ```bash
@@ -139,3 +144,21 @@ and their children are hidden from `anon`; bad verifiable rows and non-LA rows a
 
 Costs: Supabase free tier and Cloudflare/Netlify free tier cover one-metro scale; the Apple
 Developer membership you already have covers Sign in with Apple.
+
+### Keeping the free database awake
+
+Supabase pauses a **free** project after about a week with too few requests. While it's
+paused the map still works (it falls back to `/data.json`), but Google sign-in and Saved
+lists don't. This happened once: the hosted project was found paused on 2026-12-14 and
+resumed that day.
+
+`worker.js` prevents it. Cloudflare runs it every 6 hours (`triggers.crons` in
+`wrangler.jsonc`); it reads one published listing id through the public `org_listings`
+API with the public anon key — nothing private, no writes. It deploys with the site on
+every push to `main`; nothing else to set up. Its runs show in Cloudflare → Workers &
+Pages → **tutti** → Logs. If the Supabase project or anon key ever changes, update the
+`vars` in `wrangler.jsonc` together with `config.js`.
+
+On Supabase's paid plan projects never pause (and get daily backups), so the keep-awake
+can be deleted then: remove `main`, `triggers` and `vars` from `wrangler.jsonc` and
+delete `worker.js`.
