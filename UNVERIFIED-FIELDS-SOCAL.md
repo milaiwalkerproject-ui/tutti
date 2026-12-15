@@ -135,7 +135,7 @@ Same rules as above. One entry per run, newest last. Every draft is `in_review` 
 
 **Judgment calls (Milai can flip any of these)**
 
-1. **CYAS region: Greater Los Angeles, not Ventura County.** Its mailing address is a suite number in Newbury Park and its parent group is in Thousand Oaks, but the weekly trip for a family is to UCLA. One of its two concerts is in Thousand Oaks, the other at The Huntington.
+1. **CYAS region: Greater Los Angeles, not Ventura County.** Its mailing address is a suite number in Newbury Park and its parent group is in Thousand Oaks, but families would be driving to rehearsals at UCLA. One of its two concerts is in Thousand Oaks, the other at The Huntington.
 2. **CYAS type: youth.** Its Artist Fellowships are for college music students; pre-college players can audition for Apprentice Fellowships from 13. The map's legend already reads "Youth / pre-professional", and ECYS (to 28) is listed the same way. `collegiate` is the alternative.
 3. **CYAS ages show as 13–99.** Their page gives a minimum (13 at the start of the season) and no maximum, so none was made up.
 4. **CYAS tuition row shows the stipends** ($100 / $350–$550 per cycle) as printed on the Apply page. No page says "tuition-free", so the listing doesn't either.
