@@ -12,7 +12,8 @@ families first), checks each is still running, writes it up per `CURATION.md` as
 parents until Milai replies "publish" in a run's chat (CURATION.md → *Growing the
 map*). She can reorder, add or strike rows at any time — edit this file or tell Claude.
 
-**Statuses:** `next` · `hold` (needs Milai's call — reason given) · `drafted` (in the
+**Statuses:** `next` · `next (check activity)` (no dated proof of a 2026–27 season seen yet,
+so look for that first) · `hold` (needs Milai's call — reason given) · `drafted` (in the
 open pull request) · `live` · `dropped` (reason given). The activity notes below are
 leads, not listing facts: every fact in a listing is re-verified from the org's own
 pages when it is written up.
@@ -22,7 +23,9 @@ pages when it is written up.
 ## Stage 1 — Southern California (live regions: published when Milai says "publish")
 
 The July batch-3 pipeline (`UNVERIFIED-FIELDS-SOCAL.md`). Rows 1–4 and 14–19 were
-activity-checked 2026-12-15, rows 5–10 on 2026-12-16 (11 and 12 were only looked up).
+activity-checked 2026-12-15, rows 5–10 on 2026-12-16 (11 and 12
+were only looked up). Rows 21 and up come from the name search of 2026-12-16: the state
+association's member directory, or a web search.
 
 | # | Org | Type | Area — region | Site | Activity seen | Status |
 |---|---|---|---|---|---|---|
@@ -37,9 +40,30 @@ activity-checked 2026-12-15, rows 5–10 on 2026-12-16 (11 and 12 were only look
 | 9 | Channel Islands Chamber Orchestra | professional | Ventura, pinned for now at Ventura First United Methodist Church (Milai, 2026-12-16, until further notice) — Ventura County | cichamberorchestra.org | 2026–27 season: next concerts February 7, March 21 and May 16, 2027; kids and students get in free; Young Artists Series auditions, next round spring 2027 | live (2026-12-16, PR #5) |
 | 10 | Poway Symphony Orchestra | community | Poway — San Diego County | powaysymphonyorchestra.org | 2026–27 season: next concerts March 21 and May 30, 2027; looking for string players | live (2026-12-16, PR #5) |
 | 20 | Crescendo Youth Orchestra | youth | San Diego County, city to confirm | to find | found 2026-12-16: it plays in Palomar College's [April 10, 2027 concert](https://www.palomar.edu/palomarperforms/event/spring-fever-student-showcase/) | next (youth, so ahead of the rows below) |
+| 21 | Prelude Strings | youth | Santa Ana — Orange County | preludestrings.org | [audition page still shows 2025 dates](https://preludestrings.squarespace.com/auditions) | next (check activity) |
+| 22 | San Diego Young Artists Symphony | youth | San Diego — San Diego County | to find | [only an undated concert program found](https://issuu.com/ljcds/docs/yas/4) | next (check activity) |
 | 11 | Ventura College Symphony | collegiate | Ventura — Ventura County | venturacollege.edu | the college's music and events pages come up in a search; season not confirmed yet | next |
 | 12 | Redlands Community Orchestra | community | Redlands — Inland Empire | only a Bandcamp page found so far (redlandscommunityorchestra.bandcamp.com) | the University of Redlands calendar listed a March 2026 concert; season not confirmed yet | next |
 | 13 | MSLM Chamber Orchestra | professional | the pro arm of MSLM (MSLM youth is already listed) | mslmorchestra.com | not checked yet | next |
+| 23 | Orchestra Santa Monica | community | Santa Monica — Greater Los Angeles | orchestrasantamonica.org | [2026–27 season opener in the state association's calendar](https://members.acso.org/concerts-calendar) | next |
+| 24 | Peninsula Symphony | community | Rolling Hills Estates — Greater Los Angeles | pensym.org | [2026–27 season: three concerts at Redondo Union High School](https://www.pensym.org/season-2026-27) | next |
+| 25 | Santa Monica Symphony | community | Santa Monica — Greater Los Angeles | smsymphony.org | [2026–27 season began September 19, 2026](https://www.santamonica.com/event/santa-monica-symphony-presents-voices-of-strength) | next |
+| 26 | Southern California Philharmonic | community | Tustin — Orange County | socalphilharmonic.org | [concerts October 9–10, 2026](https://www.zeffy.com/en-US/ticketing/socalphil-symphony-orchestra-concert-portraits-of-america-pioneers-and-passions-frisat-oct-0910--2026) | next |
+| 27 | Claremont Concert Orchestra | collegiate | Claremont — Greater Los Angeles | colleges.claremont.edu/jointmusicprogram | [concert October 24, 2026](https://www.scrippscollege.edu/events/calendar/cco-261024/) | next |
+| 28 | The Chapman Orchestra | collegiate | Orange — Orange County | chapman.edu | [orchestra festival October 17, 2026](https://www.chapman.edu/copa/music/festivals/orchestra-festival.aspx) | next |
+| 29 | California Chamber Orchestra | professional | Temecula — Inland Empire | calchamberorchestra.org | [concerts September 26 and November 7, 2026](https://www.kpbs.org/events/2026/11/07/american-voices) | next |
+| 30 | Bach Collegium San Diego | professional | San Diego — San Diego County | bachcollegiumsd.org | [2026–27 season began October 17, 2026](https://www.kpbs.org/events/ongoing/bach-collegium-san-diego-presents-handels-messiah-el-mesias-hwv-56) | next |
+| 31 | Burbank Philharmonic Orchestra | community | Burbank — Greater Los Angeles | burbankphilharmonic.org | in the state association's member directory (December 16, 2026); no dated page found | next (check activity) |
+| 32 | Downey Symphony Orchestra | community | Downey — Greater Los Angeles | downeysymphony.org | [67th season in the local paper, year not shown](https://www.thedowneypatriot.com/articles/downey-symphony-concert-features-guest-cellist-william-harris) | next (check activity) |
+| 33 | Whittier Regional Symphony | community | Whittier — Greater Los Angeles | whittierregionalsymphony.org | in the state association's member directory (December 16, 2026); no dated page found | next (check activity) |
+| 34 | Corona Symphony Orchestra | community | Corona — Inland Empire | coronasymphonyorchestra.org | [newest concert October 12, 2024](https://coronasymphonyorchestra.org/) | next (check activity) |
+| 35 | Temecula Valley Symphony | community | Temecula — Inland Empire | temeculavalleysymphony.org | runs the Temecula Valley Youth Symphony (already listed); no dated page found | next (check activity) |
+| 36 | Sea Coast Symphony | community | Dana Point — Orange County | seacoastsymphony.com | [newest concert February 6, 2026](https://www.simpletix.com/e/sea-coast-symphony-february-2026-concert-tickets-229240) | next (check activity) |
+| 37 | South Coast Symphony | community | Aliso Viejo — Orange County | southcoastsymphony.org | [newest concert March 21, 2026](https://performingarts.soka.edu/calendar-events/south-coast-symphony-presents-young-stars-future) | next (check activity) |
+| 38 | Moorpark Symphony Orchestra | community | Camarillo — Ventura County | moorparksymphony.com | in the state association's member directory (December 16, 2026); no dated page found | next (check activity) |
+| 39 | Hollywood Philharmonic | professional | Los Angeles — Greater Los Angeles | hollywoodphil.org | in the state association's member directory (December 16, 2026); no dated page found | next (check activity) |
+| 40 | Orchestra Nova LA | professional | Culver City — Greater Los Angeles | orchnovala.org | November 15 concert, year not shown | next (check activity) |
+| 41 | Tesserae Baroque | professional | Altadena — Greater Los Angeles | tesseraebaroque.org | [concert September 11, 2026; plays old music in small groups, so check that it is an orchestra](https://www.sierramadreplayhouse.org/event/tesserae2026) | next (check activity) |
 | 14 | Laby Harmony Project (New West Symphony) | youth | Ventura's Westside — Ventura County | newwestsymphony.org/laby-harmony-project | tuition-free after-school program; its 15th anniversary was marked at New West Symphony's April 11–12, 2026 concerts; program page last updated May 2025; no application form (phone/email contacts and a waiting list) | **hold** — Milai removed it in July for thin evidence. Newer evidence exists, but still no public way to apply. Her call. |
 | 15 | The Opus Project (KeyNote / San Diego Youth Symphony) | youth | Chula Vista — San Diego County | keynote-music.org | 2026-27 California Arts Council grant: after-school music at six Chula Vista schools, grades 3–8 | **hold** — runs through the schools and belongs to SDYS (already listed). Suggest a line on the SDYS listing instead of its own pin. Her call. |
 | 16 | Symphonie Jeunesse | youth | Redlands / San Bernardino — Inland Empire | none found | local news of a December holiday performance; founded 2008 | **hold** — no official website to cite |
@@ -51,38 +75,227 @@ activity-checked 2026-12-15, rows 5–10 on 2026-12-16 (11 and 12 were only look
 
 ## Stage 2 — the rest of California (saved `in_review`; each region launches on Milai's word)
 
-Needs `phase6/california-scope` merged first (the new regions don't validate before
-that). Suggested region order — the most families first: San Francisco Bay Area →
-Central Coast → Sacramento Region → San Joaquin Valley → Coachella Valley → High
-Desert → North State. A region is ready to launch at roughly 15+ verified listings.
+Region order — the most families first: San Francisco Bay Area → Central Coast → Sacramento Region →
+San Joaquin Valley → Coachella Valley → High Desert → North State. A region is ready to launch at
+roughly 15+ verified listings.
 
-**San Francisco Bay Area — youth leads (found 2026-12-15, not written up)**
+**Where the names come from.** A one-time search on 2026-12-16 (Milai's go-ahead): four helpers, one
+per group of regions, then a second pass for proof that each group is playing, and all 121 members in
+the state association's directory (ACSO). "Playing this season" means dated proof: a 2026–27 season,
+audition or registration page, or an event in July 2026 or later. These are names to write up, not
+listings: every fact still has to come from the group's own pages.
 
-| Org | Area | Site | Activity seen | Status |
-|---|---|---|---|---|
-| San Francisco Symphony Youth Orchestra | San Francisco | sfsymphony.org | audition page: applications Oct 1 – Feb 1 each year | next |
-| Young People's Symphony Orchestra | Berkeley | ypsomusic.org | "2026–27 Season Auditions", rolling (page updated Aug 19, 2026) | next |
-| Oakland Symphony Youth Orchestra | Oakland | oaklandsymphony.org | 2026-27 season; new OSYO String Orchestra launching 2026-27 | next |
-| California Youth Symphony | Palo Alto / Los Altos | cys.org | 2026-27 recruiting auditions, rolling | next |
-| San Jose Youth Symphony | San Jose | sjys.org | 2026-27 auditions held April 2026 | next |
-| Marin Symphony Youth Orchestra | Kentfield | marinsymphony.org | page live; no date seen yet | next |
-| California Philharmonic Youth Orchestra | Saratoga | cpyorchestra.org | ACSO member; nothing dated seen yet | next |
-| Golden State Youth Orchestra | Palo Alto | to find | last seen in a 2024-25 listing | next (check activity) |
-| Santa Rosa Symphony Youth Orchestra | Santa Rosa | to find | named on ACSO's site | next (check activity) |
+| Region | Names | Playing this season | …of those, youth | Check first | On hold or dropped |
+|---|---|---|---|---|---|
+| San Francisco Bay Area | 58 | 36 | 12 | 21 | 1 |
+| Central Coast | 24 | 18 | 6 | 4 | 2 |
+| Sacramento Region | 15 | 6 | 2 | 8 | 1 |
+| San Joaquin Valley | 14 | 10 | 2 | 3 | 1 |
+| Coachella Valley | 4 | 1 | 0 | 1 | 2 |
+| High Desert | 3 | 3 | 2 | 0 | 0 |
+| North State | 11 | 4 | 0 | 6 | 1 |
+| **All seven** | **129** | **78** | **24** | **43** | **8** |
 
-**Other regions — leads only, sweep before writing up**
-- Sacramento Region: Sacramento Youth Symphony; Yuba Sutter Symphony; Camellia Symphony.
-- San Joaquin Valley: Sequoia Symphony (Visalia).
-- Central Coast: Santa Barbara Symphony.
-- North State: North State Symphony (Chico / Redding).
-- Coachella Valley, High Desert: no leads yet.
+**Open question for Milai (asked 2026-12-16):** only the Bay Area and the Central Coast clearly reach 15.
+Even if every group still to check turns out to be playing, the Sacramento Region stops at 14, the
+San Joaquin Valley at 13, North State at 10, High Desert at 3 and Coachella Valley at 2. May a smaller
+region launch once its whole list is written up? Until she answers, the 15 stays.
 
-**Where to sweep** (`EXPANSION-PLAYBOOK.md` §3): the ACSO member directory
-(members.acso.org/orchestra-directory, by letter; category "Youth Orchestra/Org"), the
-SF Classical Voice programs directory (sfcv.org), El Sistema USA's program list, county
-arts councils and school-district music pages, then plain searches ("<city> youth
-orchestra", "youth symphony", "children's orchestra"). Youth first; professional and
-community orgs after each region's youth list.
+### San Francisco Bay Area
+
+| Org | Type | Area | Site | Activity seen | Status |
+|---|---|---|---|---|---|
+| San Francisco Symphony Youth Orchestra | youth | San Francisco | sfsymphony.org/EducationCommunity/SFS-Youth-Orchestra | [2026–27 season calendar lists its concerts](https://www.sfsymphony.org/SanFrancisco/media/SanFrancisco/2026-27-Season-Calendar.pdf) | next |
+| Young People's Symphony Orchestra | youth | Berkeley | ypsomusic.org | [rolling auditions for 2026–27 (page updated August 19, 2026); 90th season](https://ypsomusic.org/how-to-join) | next |
+| Oakland Symphony Youth Orchestra | youth | Oakland | oaklandsymphony.org/community-education/oakland-symphony-youth-orchestra | [2026–27 concerts from November 8, 2026; new String Orchestra this season](https://www.oaklandsymphony.org/?p=192) | next |
+| California Youth Symphony | youth | Palo Alto | cys.org | [2026–27 recruiting auditions, rolling](https://www.cys.org/musicians/auditions) | next |
+| San Jose Youth Symphony | youth | San Jose | sjys.org | [taking applications for 2026–27; auditions were in April 2026](https://sjys.org/about-sjys/sjys-orchestras-ensembles/) | next |
+| Marin Symphony Youth Orchestra | youth | San Rafael | marinsymphony.org/youth | [fall 2026 auditions for 2026–27; rehearses in Kentfield](https://marinsymphony.org/youth/audition-application/) | next |
+| Golden State Youth Orchestra | youth | Palo Alto | gsyomusic.org | [camp for its Honor Strings September 4–6, 2026; used to be El Camino Youth Symphony](https://form.jotform.com/221015801856147) | next |
+| Santa Rosa Symphony Youth Ensembles | youth | Santa Rosa | srsymphony.org/Education-Community/Auditions-Membership | [2026–27 auditions were August 22–30, 2026](https://www.srsymphony.org/Education-Community/Auditions-Membership/) | next |
+| Peninsula Youth Orchestra | youth | San Mateo | peninsulayouthorchestra.org | [rolling auditions for 2026–27; 30th season](https://peninsulayouthorchestra.org/) | next |
+| Bay Philharmonic Youth Orchestra | youth | Fremont | bayphil.org/youth | [2026–27 registration ran in July and August 2026](https://www.zeffy.com/en-US/ticketing/bay-philharmonic-youth-orchestra-2026-27-registration) | next |
+| Crowden Music Center Chamber Orchestra | youth | Berkeley | crowden.org/chamber-orchestra | [runs September 1, 2026 – June 1, 2027; strings only. Check that children from other schools can join](https://www.crowden.org/chamber-orchestra/) | next |
+| Berkeley Youth Orchestra | youth | Berkeley | byoweb.org | [rolling auditions for 2026–27; rehearsals since August 23, 2026](https://www.byoweb.org/audition-request-form) | next |
+| California Philharmonic Youth Orchestra | youth | Saratoga | cpyorchestra.org | [in the state association's member directory (December 16, 2026); no dated page found](https://members.acso.org/orchestra-directory) | next (check activity) |
+| Palo Alto Chamber Orchestra (PACO) | youth | Palo Alto | pacomusic.org | [season page says "stay tuned" for 2026–27; newest concert May 2026](https://www.pacomusic.org/concert-season/concert-season) | next (check activity) |
+| San Francisco Conservatory of Music Pre-College orchestras | youth | San Francisco | sfcm.edu/node/6805 | [newest concert May 2, 2026; a prep school inside the conservatory, like Colburn's (already listed)](https://sfcm.edu/experience/performances/string-orchestra-concert/20260502) | next (check activity) |
+| Napa Valley Youth Symphony | youth | Napa | nvyso.org | [summer camps in July 2026; no 2026–27 season date seen yet](https://secure.qgiv.com/for/napavalleyyouthorchestra/event/2026stringscamp) | next (check activity) |
+| Enriching Lives through Music (ELM) | youth | San Rafael | elmprogram.squarespace.com | [newest concert December 14, 2025; tuition-free program](https://srchamber.com/events/details/elm-winter-concerts-12-14-2025-40717) | next (check activity) |
+| Harmony Project Bay Area | youth | Daly City | to find | [state arts grant for 2026–27 (Daly City and Oakland); check that it runs an orchestra](https://arts.ca.gov/?p=69106) | next (check activity) |
+| San Ramon Youth String Orchestra | youth | San Ramon | to find | [newest concert May 31, 2026; check that it takes children from outside the San Ramon Academy of Music](https://tickets.sanramon.ca.gov/eventperformances.asp?evt=223) | next (check activity) |
+| Redwood Symphony | community | Redwood City | redwoodsymphony.org | [42nd season, 2026–27](https://redwoodsymphony.org/42nd-season-2026-2027/) | next |
+| Peninsula Symphony | community | Los Altos | peninsulasymphony.org/concerts | [78th season; concerts through May 23, 2027](https://peninsulasymphony.org/concerts) | next |
+| Diablo Symphony Orchestra | community | Walnut Creek | diablosymphony.org | [2026–27 season; next concert February 21, 2027](https://www.diablosymphony.org/?p=5498) | next |
+| Prometheus Symphony Orchestra | community | Oakland | prometheussymphony.org | [2026–27 season began September 27, 2026; all volunteers](https://www.prometheussymphony.org/) | next |
+| Mission Chamber Orchestra of San Jose | community | San Jose | missionchamber.org | [2026–27 season began September 26, 2026](https://missionchamber.org/?p=2734) | next |
+| Symphony Parnassus | community | San Francisco | symphonyparnassus.org/rehearsals | [2026–27 rehearsals began September 28, 2026](https://www.symphonyparnassus.org/rehearsals) | next |
+| Winchester Orchestra of San Jose | community | San Jose | winchesterorchestra.com | [Halloween concert October 10, 2026](https://www.sanjose.org/events/ghosts-graveyards-halloween-concert) | next |
+| Solano Symphony Orchestra | community | Vacaville | solanosymphony.org | ["40th Concert Season" at the Vacaville theater, which works out to 2026–27](https://vpat.net/event/40th-concert-season/) | next |
+| Kensington Symphony Orchestra | community | Berkeley | kensingtonsymphonyorchestra.org | [49th season (news article, August 20, 2026)](https://48hills.org/?p=221080) | next |
+| Sonoma State University Symphony Orchestra | collegiate | Rohnert Park | music.sonoma.edu/2026-2027-concert-season | [2026–27 season began September 25, 2026](https://music.sonoma.edu/2026-2027-concert-season) | next |
+| San Francisco Conservatory of Music Orchestra | collegiate | San Francisco | sfcm.edu | [concert September 26, 2026](https://sfcm.edu/node/37208) | next |
+| UC Berkeley Symphony Orchestra | collegiate | Berkeley | music.berkeley.edu/node/366 | [2026 concerto competition for its members, schedule posted October 14, 2026; community members can audition](https://music.berkeley.edu/sites/default/files/concerto_application_form_2026.pdf) | next |
+| San Francisco Symphony | professional | San Francisco | sfsymphony.org | [115th season, September 2026 – June 2027](https://www.sfsymphony.org/SanFrancisco/media/SanFrancisco/2026-27-Season-Calendar.pdf) | next |
+| Symphony San Jose | professional | San Jose | symphonysanjose.org | [25th season began October 3, 2026](https://www.symphonysanjose.org/attend/2026-2027-season/concerts/) | next |
+| Oakland Symphony | professional | Oakland | oaklandsymphony.org | [2026–27 season](https://www.oaklandsymphony.org/26-27-season-subscription/) | next |
+| Berkeley Symphony | professional | Berkeley | berkeleysymphony.org | [2026–27 season began October 18, 2026](https://www.berkeleysymphony.org/series-overview/) | next |
+| California Symphony | professional | Walnut Creek | californiasymphony.org | [40th season began September 26, 2026](https://www.californiasymphony.org/wp-content/uploads/2026/08/California-Symphony-September-2026-AMERICAN-CONNECTIONS-FINAL-1.pdf) | next |
+| Marin Symphony | professional | San Rafael | marinsymphony.org | [2026–27 season began September 26, 2026](https://marinsymphony.org/2026-27-season/) | next |
+| Santa Rosa Symphony | professional | Santa Rosa | srsymphony.org | [99th season, 2026–27](https://www.srsymphony.org/2026-2027-season/) | next |
+| New Century Chamber Orchestra | professional | San Francisco | ncco.org | [2026–27 season announced](https://www.ncco.org/news/2026-27-season-announcement) | next |
+| Philharmonia Baroque Orchestra | professional | San Francisco | philharmonia.org | [2026–27 season](https://philharmonia.org/press-room/press-releases/) | next |
+| San Jose Chamber Orchestra | professional | San Jose | sjco.org | [36th season began September 27, 2026](https://www.broadwayworld.com/article/BRAVA-MAESTRA-to-Honor-San-Jos-Chamber-Orchestra-Founder-20260917) | next |
+| San Francisco Chamber Orchestra | professional | San Francisco | thesfco.org | [free concerts from October 16, 2026 to May 2027; check whether players are paid](https://www.thesfco.org/mainstage) | next |
+| Pacific Chamber Orchestra | professional | Pleasanton area | pacificchamberorchestra.org | [six-concert 2026–27 season in Walnut Creek and Livermore](https://www.pleasantonweekly.com/?p=744050) | next |
+| Livermore-Amador Symphony | community | Livermore | livermoreamadorsymphony.org | [a ticket site lists concerts December 5, 2026 – June 5, 2027; not confirmed on its own site](https://www.eventticketscenter.com/livermore-amador-symphony-livermore-tickets/1509029/e) | next (check activity) |
+| Bay Area Rainbow Symphony | community | San Francisco | bars-sf.org | [newest concert June 20, 2026](https://bars-sf.org) | next (check activity) |
+| Cambrian Symphony | community | San Jose | cambriansymphony.org/rehearsal-schedule.html | [newest concert February 28, 2026](https://www.cambriansymphony.org/rehearsal-schedule.html) | next (check activity) |
+| Nova Vista Symphony | community | Cupertino | novavista.org | [60th season ended May 29, 2026](https://sf.funcheap.com/?p=1617021) | next (check activity) |
+| Saratoga Symphony | community | Saratoga | saratogasymphony.org | [only an undated listing](https://sfcv.t324.com/organizations/saratoga-symphony) | next (check activity) |
+| Contra Costa Chamber Orchestra | community | Contra Costa County | to find | [newest concert May 3, 2026; plays in Pittsburg, Orinda and Walnut Creek](https://www.sfstation.com/vive-la-musique-e15770478) | next (check activity) |
+| Castro Valley Orchestra Association | community | Castro Valley | cvorchestra.org | [newest concert February 9, 2025](https://mycvforum.com/events/castro-valley-orchestra-free-concert) | next (check activity) |
+| Community Women's Orchestra | community | Oakland | communitywomensorchestra.org | in the state association's member directory (December 16, 2026); no dated page found | next (check activity) |
+| Mill Valley Philharmonic | community | Mill Valley | millvalleyphilharmonic.org | [newest concert May 3, 2026](https://millvalleyphilharmonic.networkforgood.com/events/100487-circles-of-belonging-2026-spring-concert) | next (check activity) |
+| Palo Alto Philharmonic | community | Palo Alto | paphil.org | in the state association's member directory (December 16, 2026); no dated page found | next (check activity) |
+| South Valley Symphony | community | Gilroy | southvalleysymphony.org | [52nd season ended May 10, 2026](https://southvalleysymphony.org/) | next (check activity) |
+| Stanford Symphony Orchestra | collegiate | Stanford | orchestras.stanford.edu | [newest concert May 9, 2026; community members play too](https://music.stanford.edu/events/stanford-symphony-orchestra-6) | next (check activity) |
+| San Francisco State University Orchestra | collegiate | San Francisco | music.sfsu.edu/event/sfsu-borchestra-concert | [newest concert October 31, 2024](https://music.sfsu.edu/event/sfsu-borchestra-concert) | next (check activity) |
+| Vallejo Symphony | professional | Vallejo | vallejosymphony.org | [newest concert April 19, 2026](https://vallejo-symphony.squarespace.com) | next (check activity) |
+| Youth Orchestras of the Diablo Valley | youth | Walnut Creek | to find | [undated listing](https://sfcv.org/youth-orchestras-diablo-valley) | **hold** — only an undated listing on another site; no official site to cite |
+
+### Central Coast
+
+| Org | Type | Area | Site | Activity seen | Status |
+|---|---|---|---|---|---|
+| Santa Barbara Symphony Youth Ensembles | youth | Santa Barbara | thesymphony.org/education/youth-ensembles-audition-information | [2026–27 season; next concert May 2, 2027](https://thesymphony.org/concerts-events/orchestra-concerts/in-the-news/) | next |
+| Santa Barbara Strings | youth | Santa Barbara | santabarbarastrings.org | [inviting new students for 2026–27 (August 13, 2026)](https://www.independent.com/2026/08/13/santa-barbara-strings-invites-new-students-to-join-their-upcoming-season/) | next |
+| San Luis Obispo Youth Symphony | youth | San Luis Obispo | slosymphony.org | [2026–27 registration and auditions](https://slosymphony.org/music-education/youth-symphony/ys-auditions/) | next |
+| Santa Cruz County Youth Symphony | youth | Santa Cruz | sccys.org | [plays in Santa Cruz Symphony's 2026–27 family concert; was hiring a new music director in May 2026](https://santacruzsymphony.org/2026-27-concert-season-overview) | next |
+| Youth Orchestra Salinas (YOSAL) | youth | Salinas | yosal.org | [concerts September 26 and November 14, 2026; free program](https://library.salinas.gov/node/18292) | next |
+| El Sistema Santa Cruz / Pajaro Valley | youth | Watsonville | pvusd.net/subsites/Expanded-Learning/Programs/El-Sistema/index.html | [students played at the Cabrillo Festival, August 2, 2026; check that families outside the school district can join](https://cabrillomusic.org/?p=15445) | next |
+| Youth Music Monterey County | youth | Carmel | youthmusicmonterey.org | [newest concert February 21–22, 2026, with the Monterey Symphony](https://www.kazu.org/community-calendar/event/monterey-symphonys-first-concerts-of-2026-on-saturday-february-21st-sunday-february-22nd-15-01-2026-13-13-30) | next (check activity) |
+| Folk Orchestra of Santa Barbara | community | Santa Barbara | to find | [2026–27 season opened September 18, 2026; check who can join](https://www.edhat.com/event/folk-orchestra-santa-barbara-the-sixties-2026/) | next |
+| Cal Poly Symphony | collegiate | San Luis Obispo | symphony.calpoly.edu/season | [2026–27 season began October 11, 2026](https://symphony.calpoly.edu/season) | next |
+| UC Santa Barbara Chamber Orchestra | collegiate | Santa Barbara | to find | [concert November 30, 2026](https://www.independent.com/2026/11/09/ucsb-department-of-music-presents-fall-2026-concert-series/) | next |
+| Westmont College Orchestra | collegiate | Santa Barbara | westmont.edu/music/concerts | [fall concerts October 23 and 25; the page shows no year, but the weekdays fit 2026](https://www.westmont.edu/music/concerts) | next |
+| Monterey Peninsula College String Orchestra | collegiate | Monterey | to find | [concert November 30, 2026](https://www.mpc.edu/academics/career-academic-pathways/visual-performing-arts/vpacalendar.html) | next |
+| Santa Barbara Symphony | professional | Santa Barbara | thesymphony.org | [2026–27 season began October 24, 2026](https://thesymphony.org/performances/beethovens-9th) | next |
+| San Luis Obispo Symphony | professional | San Luis Obispo | slosymphony.org | [2026–27 season; concert March 6, 2027](https://slosymphony.org/?p=733) | next |
+| Santa Maria Philharmonic | professional | Santa Maria | santamariaphilharmonic.org | [2026–27 season began September 26, 2026](https://www.noozhawk.com/travel-the-world-with-santa-maria-philharmonics-2026-27-season/) | next |
+| Orchestra Novo | professional | San Luis Obispo | to find | [12th season, 2026–27; concert February 13, 2027](https://sloreview.org/?p=15123) | next |
+| Santa Cruz Symphony | professional | Santa Cruz | santacruzsymphony.org | [2026–27 season](https://santacruzsymphony.org/subscribe) | next |
+| Monterey Symphony | professional | Carmel | montereysymphony.org | [81st season, 2026–27](https://arts4mc.org/?p=99238) | next |
+| Ensemble Monterey | professional | Monterey | zeffy.com/organizations/ensemble-monterey | [2026–27 season tickets on sale](https://www.zeffy.com/en-US/ticketing/ensemble-monterey-season-tickets-2026--2027) | next |
+| Monterey County Pops! | community | Salinas | to find | [newest concert May 25, 2026; may be a band, not an orchestra](https://www.kazu.org/community-calendar/event/monterey-county-pops-memorial-day-concedrt-11-05-2026-15-09-17) | next (check activity) |
+| San Luis Chamber Orchestra | community | San Luis Obispo | sanluischamberorchestra.org | in the state association's member directory (December 16, 2026); no dated page found | next (check activity) |
+| UC Santa Cruz Orchestra | collegiate | Santa Cruz | to find | [newest concert May 5, 2026](https://events.ucsc.edu/events/category/performances/concerts/summary/) | next (check activity) |
+| Cabrillo Youth Strings | youth | Aptos | cabrillo.edu/cabrillo-youth-strings | [no classes since fall 2025](https://www.cabrillo.edu/cabrillo-youth-strings/) | **hold** — paused: its page says no orchestra classes since fall 2025 |
+| Santa Barbara City College Symphony | collegiate | Santa Barbara | to find | [none](https://sbmusicclub.org/?p=43) | dropped — no page or date found |
+
+### Sacramento Region
+
+| Org | Type | Area | Site | Activity seen | Status |
+|---|---|---|---|---|---|
+| Sacramento Youth Symphony | youth | Sacramento | sacramentoyouthsymphony.org | [2026–27 season; applications for 2027–28 open January 4, 2027](https://www.sacramentoyouthsymphony.org/auditions-requirements) | next |
+| Music in the Mountains Youth Orchestra | youth | Grass Valley | musicinthemountains.org/youth-orchestra | [2026–27 calendar and registration on its page](https://www.musicinthemountains.org/youth-orchestra) | next |
+| Folsom Lake College Youth Chamber Orchestra | youth | Folsom | flc.losrios.edu/academics/folsom-lake-college-youth-chamber-orchestra | [college page lists ages 12–20 and no fee, without a year; newest dated concert December 2019](https://flc.losrios.edu/academics/folsom-lake-college-youth-chamber-orchestra) | next (check activity) |
+| Placer County Youth Orchestra | youth | Auburn / Roseville | to find | [plays before the Auburn Symphony at its season opener (state association's calendar, year not shown); no site found](https://members.acso.org/concerts-calendar/ICal/auburn-symphony-symphony-art-in-the-park-1750488.ics) | next (check activity) |
+| Yuba Sutter Symphony | community | Yuba City | ysos.org/yuba-sutter-symphony | [December 5, 2026 concert in the state association's calendar](https://members.acso.org/concerts-calendar) | next |
+| UC Davis Symphony Orchestra | collegiate | Davis | arts.ucdavis.edu/events/uc-davis-symphony-orchestra-0 | [concert November 22, 2026](https://arts.ucdavis.edu/tags/matilda-hofman) | next |
+| Folsom Lake Symphony | professional | Folsom | folsomlakesymphony.com | [2026–27 season; concerts at Harris Center from October 10, 2026. Check whether players are paid](https://www.harriscenter.net/fls-2026-27) | next |
+| Sacramento Philharmonic & Opera | professional | Sacramento | sacphilopera.org | [2026–27 season; concerts January 23–24, 2027](https://sacphilopera.org/) | next |
+| Camellia Symphony Orchestra | community | Sacramento | camelliasymphony.org | [in the state association's member directory (December 16, 2026); newest concert June 2024](https://bennettlopezmusic.squarespace.com/news/camellia-symphony-inspired-lyricism) | next (check activity) |
+| Symphony d'Oro | community | Rancho Cordova | to find | [newest concert April 26, 2026](https://www.visitsacramento.com/event/majestic-melodies-concert%3B-with-very-special-guest-rachel-barton-pine/24893/) | next (check activity) |
+| Grass Valley Symphony Orchestra | community | Grass Valley | to find | [newest concert April 28, 2026; part of the OLLI program at Sierra College](https://yubanet.com/?p=264183) | next (check activity) |
+| Auburn Symphony | community | Auburn | auburnsymphony.com | [38th season ended May 10, 2026; not the Auburn Symphony in Washington State](https://www.mondaviarts.org/whats-on/auburn-symphony-25-26) | next (check activity) |
+| Sacramento State Symphony Orchestra | collegiate | Sacramento | csus.edu/college/arts-letters/music | [newest concert May 12, 2026](https://www.csus.edu/college/arts-letters/music/_internal/_documents/programs/5.12.26-orchestra.pdf) | next (check activity) |
+| InConcert Sierra | professional | Grass Valley | inconcertsierra.org | [concerts May 16–18, 2027; mostly a chorus, so check that it has an orchestra of its own](https://www.simpletix.com/e/sierra-master-chorale-and-orchestra-spring-tickets-267409) | next (check activity) |
+| TOCCATA – Tahoe Symphony | community | Incline Village (Nevada side; also plays California Tahoe) | tahoe.com/business/toccata/events | [2026–27 season, its 22nd](https://tahoe.com/business/toccata/events) | **hold** — based in Nevada (Incline Village), though it plays on the California side too |
+
+### San Joaquin Valley
+
+| Org | Type | Area | Site | Activity seen | Status |
+|---|---|---|---|---|---|
+| Youth Orchestras of Fresno | youth | Fresno | youthorchestrasfresno.org | [2026–27 concerts from November 1, 2026 to May 23, 2027](https://deer-duck-e7f8.squarespace.com/events) | next |
+| Modesto Symphony Youth Orchestra | youth | Modesto | modestosymphony.org | [2026–27 season; rehearsals since August 26, 2026](https://www.modestosymphony.org/msyoauditions) | next |
+| Valley Community Orchestra | community | Stockton | to find | [15th season, 2026–27](https://www.zeffy.com/en-US/ticketing/vco-15th-anniversary-season-tickets-2026-2027-3-performances) | next |
+| Fresno State Symphony Orchestra | collegiate | Fresno | cah.fresnostate.edu/music/ensembles/symphony.html | [2026–27 season began October 3, 2026](https://cah.fresnostate.edu/music/ensembles/symphony.html) | next |
+| University of the Pacific Symphony Orchestra | collegiate | Stockton | pacific.edu | [concerts October 6 and 8, 2026](https://www.pacific.edu/event/pacific-orchestras-1) | next |
+| Fresno Philharmonic | professional | Fresno | fresnophil.org | [2026–27 season; concerts to May 2, 2027](https://fresnophil.org/events/carmina-burana/) | next |
+| Modesto Symphony Orchestra | professional | Modesto | modestosymphony.org | [96th season, 2026–27](https://www.modestosymphony.org/press-room/fy27-seasonannouncement) | next |
+| Stockton Symphony | professional | Stockton | stocktonsymphony.org | [centennial season, 2026–27](https://stocktonsymphony.org/youth-programs/) | next |
+| Sequoia Symphony Orchestra | professional | Visalia | sequoiasymphonyorchestra.com | [2026–27 season; next concert December 18–19, 2026](http://www.sequoiasymphonyorchestra.com) | next |
+| Merced Symphony | professional | Merced | mercedsymphony.org | [season preview August 30, 2026; check whether players are paid](https://themercedfocus.org/event/merced-symphony-to-debut-chamber-winds-ensemble-at-the-mainzer/) | next |
+| Kings Symphony Orchestra | community | Hanford | kingssymphony.org | [newest concert March 15, 2026](https://www.simpletix.com/e/spring-concert-tickets-229640) | next (check activity) |
+| Stanislaus State Orchestra | collegiate | Turlock | csustan.edu/music/music-events | [concerts listed for November 5 and May 13, year not shown](https://www.csustan.edu/music/music-events) | next (check activity) |
+| Fresno City College Symphony Orchestra | collegiate | Fresno | fresnocitycollege.edu/events/symphony-orchestra-winter-concert.html | [newest concert May 12, 2026](https://www.fresnocitycollege.edu/campus-life/events-and-places/performing-arts/music/index.html) | next (check activity) |
+| Stockton Youth Symphony | youth | Stockton | to find | [newest concert November 2024](https://stocktonia.org/news/culture/2024/11/15/a-classical-revival-stockton-youth-symphony-plays-for-first-time-after-four-year-hiatus/) | dropped — unless it confirms a current season |
+
+### Coachella Valley
+
+| Org | Type | Area | Site | Activity seen | Status |
+|---|---|---|---|---|---|
+| Buddy Rogers Youth Symphony | youth | Rancho Mirage | cvsymphony.com/brys-registration | [its parent, the Coachella Valley Symphony, has a 2026–27 season; no dated youth page](https://cvsymphony.com/brys-registration) | next (check activity) |
+| Coachella Valley Symphony | community | Rancho Mirage | cvsymphony.com | [2026–27 season; next concert February 13, 2027](https://cvsymphony.com/) | next |
+| Desert Symphony | professional | Palm Desert | to find | [no 2026–27 season (news, August 2026)](https://www.nbcpalmsprings.com/therogginreport/2026/08/20/desert-symphony-skips-season-as-future-hangs-in-balance) | **hold** — says it will skip the 2026–27 season |
+| Youth Training Orchestras | youth | Palm Springs area | andersonchildrensfoundation.org/orgs/youthTrainingOrchestras | [newest season 2022–23](https://andersonchildrensfoundation.org/orgs/youthTrainingOrchestras) | dropped — unless it confirms a current season |
+
+### High Desert
+
+| Org | Type | Area | Site | Activity seen | Status |
+|---|---|---|---|---|---|
+| West Coast Classical | youth | Palmdale | to find | [orchestra classes September 9 – December 16, 2026 at Palmdale Playhouse; adults can join some, so check the kind of group](https://www.active.com/palmdale-ca/music/classes/west-coast-classical-encore-string-orchestra-2026-110577529) | next |
+| Allegro Orchestra Nextgen Youth Music | youth | Lancaster | to find | [auditions for 2026–27 were May 30 – June 1, 2026](https://www.townlively.com/?p=936428) | next |
+| Antelope Valley Symphony Orchestra | collegiate | Lancaster | avc.edu/avsomc | [fall concert December 2, 2026; check whether adults from outside the college play](https://tickets.avc.edu/AVSOMCFall2026.html) | next |
+
+### North State
+
+| Org | Type | Area | Site | Activity seen | Status |
+|---|---|---|---|---|---|
+| Butte MTAC Youth Orchestra (Chico Youth Orchestra) | youth | Chico | cds.bcoe.org/Services/Teaching--Learning/Visual-and-Performing-Arts/Orgs/MTAC-Butte-Youth-Orchestra/index.html | [newest concert March 28–29, 2026, with the North State Symphony](https://www.northstatesymphony.org/?p=901) | next (check activity) |
+| All Seasons Orchestra with the Humboldt Symphony | community | Eureka / Arcata | allseasonsorchestra.org | [summer concerts July 12 and 19, 2026; the two groups play as one orchestra, open to all ages](https://www.khsu.org/community-calendar/event/partnership-in-music-orchestra-summer-performances-19-06-2026-14-31-14) | next |
+| Symphony of the Redwoods | community | Fort Bragg | symphonyoftheredwoods.org | [2026–27 season; its site mentions "Coast Youth Music", so look for a youth program](https://symphonyoftheredwoods.org/) | next |
+| Ukiah Symphony Orchestra | community | Ukiah | ukiahsymphony.org | [concerts September 12, 2026 to May 2027](https://www.mendocino.edu/events/ukiah-symphony-orchestra-american-tribute) | next |
+| North State Symphony | professional | Chico | northstatesymphony.org | [2026–27 season in Chico and Redding](https://northstatesymphony.org/) | next |
+| Shasta College Concert Orchestra | community | Redding | shastacollege.edu/academics/programs/music/concert-orchestra | [newest concert November 23, 2025; open to all ages, sometimes called the Shasta Youth Symphony](https://northstateparent.com/?p=207665) | next (check activity) |
+| Paradise Symphony Orchestra | community | Paradise | paradisesymphony.org | [newest concert April 12, 2026](https://business.paradisechamber.com/events/details/paradise-symphony-orchestra-concert-04-12-2026-48564) | next (check activity) |
+| Lake County Symphony | community | Lakeport | lakecountysymphonyassociation.org | [newest concert May 10, 2026](https://soperreesetheatre.com/?p=2033) | next (check activity) |
+| Lake County Adult & Youth Concert Orchestra | community | Lakeport | lakecountyayco.org | [newest concert May 10, 2026; adults and students together, by audition](https://soperreesetheatre.com/events/lake-county-symphony-mothers-day-pops-concert/) | next (check activity) |
+| Eureka Symphony | professional | Eureka | eurekasymphony.com | [newest concert May 30, 2026](https://issuu.com/ncjournal/docs/eureka_symphony_2025) | next (check activity) |
+| North Valley Youth Wind Symphony | youth | Oroville | to find | [newest concert May 26, 2026](https://www.butte.edu/news/2026/04/spring-shows.html) | **hold** — a wind band, no strings: does it belong on an orchestra map? |
+
+### In a county that no region covers yet
+
+Milai's call: widen a region, or leave them out.
+
+| Org | Type | Area | Site | Activity seen | Status |
+|---|---|---|---|---|---|
+| Joshua Tree Philharmonic | community | Joshua Tree | jtarts.org | [concerts December 18–20 and May 7–8](https://www.eventbrite.com.au/b/ca--la-quinta/arts/orchestra/) | **hold** — no region covers the Morongo Basin yet |
+| Imperial Valley Symphony | community | El Centro | ivsymphony.com | [concert October 10, 2026](https://www.zeffy.com/en-US/ticketing/an-evening-with-arturo-marquez-the-iv-symphony-celebrates-marquez) | **hold** — no region covers Imperial County yet |
+| Columbia College Community Orchestra | community | Sonora | visittuolumne.com/eventdetail/2624/orchestra-hosts-spring-concerts- | [newest concert April 25, 2026](https://www.visittuolumne.com/eventdetail/2624/orchestra-hosts-spring-concerts-) | **hold** — no region covers Tuolumne County yet |
+
+### Where to sweep next
+
+Done on 2026-12-16: the whole ACSO member directory and one round of searches in every region. Don't
+repeat those until the next yearly refresh. When a region's `next` rows run out, look here
+(`EXPANSION-PLAYBOOK.md` §3), youth first:
+
+- **Counties with no name yet:** San Benito (Central Coast); Madera (San Joaquin Valley); El Dorado and
+  Yuba (Sacramento Region); Victor Valley (High Desert); Siskiyou, Plumas, Lassen, Modoc, Del Norte,
+  Trinity, Tehama, Glenn and Colusa (North State).
+- **Colleges not found yet:** Cal State East Bay, San Jose State, Cuesta, Hartnell, Cabrillo, American
+  River, Chico State, Butte, Sequoias, Merced, Delta, Victor Valley and College of the Desert.
+- **Lists not opened yet:** the SF Classical Voice programs directory (sfcv.org), El Sistema USA's
+  program list, county arts councils and school-district music pages.
+- **Towns where a search or two found no youth orchestra:** Visalia, Hanford, Turlock, Lodi, Manteca,
+  Tracy, Santa Maria, Lompoc, Ukiah and the Humboldt coast.
+- **Names nobody has confirmed (they may have closed):** Fremont Symphony, Napa Valley Symphony, Sonoma
+  County Philharmonic, San Francisco Civic Music Association, One Found Sound, Villa Sinfonia, Sierra
+  Symphony (Placerville) and High Desert Symphony (Victorville).
+- **Look-alikes:** the Auburn Symphony at auburnsymphony.org is in Washington State (California's is
+  auburnsymphony.com); scphilharmonic.com is the South Carolina Philharmonic; and two orchestras are
+  called Peninsula Symphony (pensym.org near Los Angeles, peninsulasymphony.org in Los Altos).
 
 ## Stage 3 — Oregon and Washington
 
