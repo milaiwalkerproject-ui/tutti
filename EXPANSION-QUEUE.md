@@ -21,22 +21,24 @@ pages when it is written up.
 
 ## Stage 1 — Southern California (live regions: published when Milai says "publish")
 
-The July batch-3 pipeline (`UNVERIFIED-FIELDS-SOCAL.md`), activity-checked 2026-12-15.
+The July batch-3 pipeline (`UNVERIFIED-FIELDS-SOCAL.md`). Rows 1–4 and 14–19 were
+activity-checked 2026-12-15, rows 5–10 on 2026-12-16 (11 and 12 were only looked up).
 
-| # | Org | Type | Area — region | Site | Activity seen 2026-12-15 | Status |
+| # | Org | Type | Area — region | Site | Activity seen | Status |
 |---|---|---|---|---|---|---|
 | 1 | California Young Artists Symphony | collegiate (was youth; Milai, 2026-12-15: not a youth orchestra) | UCLA for now, the rehearsal place moves around; concerts in Thousand Oaks and at The Huntington — Greater Los Angeles | cyasymphony.org | 2026–27 season: next concert March 14, 2027; mid-season auditions open in January 2027 | live (2026-12-15, PR #4) |
 | 2 | Claremont Youth Symphony Orchestra | youth | Claremont — Greater Los Angeles | claremontyouthsymphony.org | 2026–27 calendar, tuition and handbook posted; next concert January 23, 2027 | live (2026-12-15, PR #4) |
 | 3 | Beach Cities Symphony | community | Redondo Beach — Greater Los Angeles | beachcitiessymphony.org | "77th Season"; next concert February 7, 2027 (free tickets) | live (2026-12-15, PR #4) |
 | 4 | La Jolla Symphony & Chorus | community | La Jolla (UC San Diego) — San Diego County | ljsc.org | 2026–27 season, October 2026 – June 2027; next concerts February 6–7, 2027 | live (2026-12-15, PR #4) |
-| 5 | Palomar Symphony Orchestra | collegiate | San Marcos — San Diego County | palomar.edu | page says it is open to community members; no dated season seen yet | next |
-| 6 | CSUSB Symphony Orchestra | collegiate | San Bernardino — Inland Empire | csusb.edu | music majors plus select community players; no dated season seen yet | next |
-| 7 | Riverside Philharmonic | community | Riverside — Inland Empire | to find | July: active, no next-season listings yet; not re-checked | next |
-| 8 | Thousand Oaks Philharmonic | community | Thousand Oaks — Ventura County | to find | not checked yet | next |
-| 9 | Channel Islands Chamber Orchestra | community | Ventura County | to find | not checked yet | next |
-| 10 | Poway Symphony | community | Poway — San Diego County | to find | not checked yet | next |
-| 11 | Ventura College Symphony | collegiate | Ventura — Ventura County | to find | not checked yet | next |
-| 12 | Redlands Community Orchestra | community | Redlands — Inland Empire | to find | not checked yet | next |
+| 5 | Palomar Symphony Orchestra | collegiate | San Marcos (Palomar College) — San Diego County | palomar.edu | 2026–27 season: next concerts April 10 and May 29, 2027; open to community members, by audition | drafted |
+| 6 | CSUSB Symphony Orchestra | collegiate | San Bernardino (Cal State San Bernardino) — Inland Empire | csusb.edu | 2026–27 season opened October 22, 2026; high school players can audition from ninth grade; spring 2027 concert dates not posted yet | drafted |
+| 7 | Riverside Philharmonic | community | Riverside — Inland Empire | riversidephilharmonic.org | the newest event on its own homepage is May 7, 2026; its concerts page still shows the 2023/2024 season | **hold** — nothing posted for 2026–27 on [its site](https://www.riversidephilharmonic.org/). Re-check in the late-February sweep, or sooner if Milai knows it's playing. |
+| 8 | Thousand Oaks Philharmonic | professional (the queue had guessed community; its site says professional, union players) | Thousand Oaks — Ventura County | tophil.org | 2026–27 season: concerts in January, March and May 2027; a Young Artist Competition for soloists 18 and under | drafted |
+| 9 | Channel Islands Chamber Orchestra | to settle when written up | Ventura — Ventura County | cichamberorchestra.org | 2026–27 season: next concerts February 7, March 21 and May 16, 2027; kids and students get in free; Young Artists Series auditions, next round spring 2027 | **hold** — [its pages](https://cichamberorchestra.org/) give only a PO box: no street address and no rehearsal place, so by the pin rule there is nothing to pin. Three of the four concerts it listed this fall are at Ventura First United Methodist Church. Her call: OK to pin it there? Notes are in the ledger, ready to write up. |
+| 10 | Poway Symphony Orchestra | community | Poway — San Diego County | powaysymphonyorchestra.org | 2026–27 season: next concerts March 21 and May 30, 2027; looking for string players | drafted |
+| 20 | Crescendo Youth Orchestra | youth | San Diego County, city to confirm | to find | found 2026-12-16: it plays in Palomar College's [April 10, 2027 concert](https://www.palomar.edu/palomarperforms/event/spring-fever-student-showcase/) | next (youth, so ahead of the rows below) |
+| 11 | Ventura College Symphony | collegiate | Ventura — Ventura County | venturacollege.edu | the college's music and events pages come up in a search; season not confirmed yet | next |
+| 12 | Redlands Community Orchestra | community | Redlands — Inland Empire | only a Bandcamp page found so far (redlandscommunityorchestra.bandcamp.com) | the University of Redlands calendar listed a March 2026 concert; season not confirmed yet | next |
 | 13 | MSLM Chamber Orchestra | professional | the pro arm of MSLM (MSLM youth is already listed) | mslmorchestra.com | not checked yet | next |
 | 14 | Laby Harmony Project (New West Symphony) | youth | Ventura's Westside — Ventura County | newwestsymphony.org/laby-harmony-project | tuition-free after-school program; its 15th anniversary was marked at New West Symphony's April 11–12, 2026 concerts; program page last updated May 2025; no application form (phone/email contacts and a waiting list) | **hold** — Milai removed it in July for thin evidence. Newer evidence exists, but still no public way to apply. Her call. |
 | 15 | The Opus Project (KeyNote / San Diego Youth Symphony) | youth | Chula Vista — San Diego County | keynote-music.org | 2026-27 California Arts Council grant: after-school music at six Chula Vista schools, grades 3–8 | **hold** — runs through the schools and belongs to SDYS (already listed). Suggest a line on the SDYS listing instead of its own pin. Her call. |
