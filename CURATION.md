@@ -126,7 +126,8 @@ pages only, every fact verified with source and as-of date or left unverified, p
 checked, `sources[]` filled, `lastVerified` = the day it was checked. Each run adds its
 batch to **one open pull request** (branch `listings/next`) and sends Milai a short
 summary. The pull request description lists every listing in it with its sources and
-anything that needs her call.
+anything that needs her call. A second Claude checks every batch before the summary goes
+out (below).
 
 - **Every draft is written as `in_review`** — invisible to parents wherever it ends
   up. (Cloudflare was found on 2026-12-15 to publish *every* pushed branch, not just
@@ -140,6 +141,57 @@ anything that needs her call.
   says so (roughly 15+ verified listings): flip its listings to `published`, update the
   region wording parents see (rail subtitle, page description, quick-location chips,
   start view), merge, load with `--sync-status`.
+
+**Never stop to ask for permission (Milai, 2026-12-16)**
+
+Open a web page only when a web search in the same session has just returned its address, and
+copy that address exactly. An address taken from a file, guessed or shortened can bring up a
+permission card, and the run then waits until Milai answers it. So search for the group first,
+even when its address is already in `EXPANSION-QUEUE.md` or `data.json`. If no search returns
+the page, use what the search result shows as a lead, leave the fact `unverified`, and say so.
+
+**The second check (Milai, 2026-12-16)**
+
+One Claude writes a batch. A different one checks it before Milai sees it. The checker gets
+the facts and what their pages say, never the writer's reasoning, so it can't repeat the
+writer's mistake.
+
+1. **Save what each page says.** Whenever the writer opens a page for a listing (every page that
+   will be in its `sources`), it asks the page this question, word for word, and saves the answer
+   unchanged in a notes file outside the repo:
+
+   > Report everything on this page about: season and dates; concerts (date, time, place,
+   > program, price); auditions and applications (who, when, where, deadline, fee); tuition, fees
+   > and financial aid; rehearsals (day, time, place); who can join (ages, grades, level, where
+   > they live, permissions needed); what kind of group it is, its size and its history. Keep the
+   > page's own wording for dates, prices, ages and conditions. Include anything marked to be
+   > announced, tentative, cancelled, closed, full or from an older season, and any date that shows
+   > how old the page is. Say "not mentioned" for topics the page doesn't cover.
+
+   `notes.json` looks like `{ "https://page": { "opened": "2026-12-17", "says": "…" } }`.
+2. **Line them up.** `node scripts/check-claims.mjs --ids <today's ids> --notes notes.json >
+   claims.json` puts every fact a parent would see next to what its page says. The facts come
+   straight from `data.json`, so none can be left out. It stops if a cited page has no notes, and
+   names every page under `sources` that has none: the description, ages and instruments often
+   rest on those.
+3. **Check.** A fresh Claude follows `CHECKER-BRIEF.md` and gives every fact one answer. It works
+   from that one file and never opens the web. `node scripts/check-claims.mjs --answers
+   answers.json claims.json` refuses until every fact is answered.
+4. **Fix the drafts.** The writer acts on every answer except `matches`, then runs
+   `node scripts/sync-data.mjs` again:
+
+   | answer | what the writer does |
+   |---|---|
+   | `overstated` | Reword it, so the card is no more certain than the page. |
+   | `wrong` | Correct it from the page, or make it `unverified`. |
+   | `not_found` | Cite the page that does say it, or make it `unverified` (in a description: cut it). |
+
+   When the two disagree, the card gets the more careful wording and Milai gets the question.
+5. **Write it down.** One line in the region's ledger (how many facts were checked, what
+   changed), one line in the pull request, one line in Milai's summary.
+
+To check a listing that is already live, do the same with its id. Changing a live listing still
+needs Milai's OK first.
 
 **Two standing calls for new listings (Milai, 2026-12-15)**
 - **Mostly college or graduate students → `collegiate`, never `youth`.** "Youth orchestra"

@@ -151,7 +151,7 @@ What the parent sees (today = Pacific time):
 - In every `ages` / `[min,max]` pair, `min <= max`.
 - `not_applicable` tuition/aid only on professional orgs.
 - `reviews` stays null unless a genuine aggregated source exists.
-- Every `verified` value's `source` is a real, public page (the validator checks a source *exists*, not that it's truthful — that's the human approval step).
+- Every `verified` value's `source` is a real, public page (the validator checks a source *exists*, not that it's truthful — that's the second check in CURATION.md, then Milai's approval).
 
 ---
 

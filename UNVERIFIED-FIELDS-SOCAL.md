@@ -207,6 +207,13 @@ Same rules as above. One entry per run, newest last. Every draft is `in_review` 
 - **Poway Symphony Orchestra** — rehearsal time; registration fee; when you can join; ticket prices; financial aid.
 - **Channel Islands Chamber Orchestra** — rehearsals; commitment; the exact spring 2027 application dates; whether it has brass and percussion sections.
 
+**Found by the second check's trial, 2026-12-16 (live listings, so nothing changes without Milai's OK)**
+
+The trial compared 43 facts on four of these listings with 11 saved pages (8 facts had no saved page and weren't checked). Two lines need a change:
+
+- **Thousand Oaks Philharmonic, audition dates.** The card says "Held each fall at Cal State Northridge". The same page says the next one (for 2027–28) has no date, place or deadline yet. Suggested: "Usually held each fall at Cal State Northridge. The date, place and deadline for 2027–28 aren't announced yet."
+- **CSUSB, who can audition.** The card says strings, winds, brass, percussion and harp. The orchestra's page lists string, woodwind, brass, percussion and keyboard, and doesn't mention harp (a harp does appear in a spring 2024 concert program). Suggested for the audition line: "Strings, winds, brass, percussion, keyboard".
+
 **Checked, not written up**
 
 - **Riverside Philharmonic** — hold. The newest event on its homepage is May 7, 2026, and nothing is posted for 2026–27. Re-check in the February sweep.
