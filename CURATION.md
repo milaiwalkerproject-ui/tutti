@@ -141,6 +141,15 @@ anything that needs her call.
   region wording parents see (rail subtitle, page description, quick-location chips,
   start view), merge, load with `--sync-status`.
 
+**Two standing calls for new listings (Milai, 2026-12-15)**
+- **Mostly college or graduate students → `collegiate`, never `youth`.** "Youth orchestra"
+  reads as a children's orchestra. It doesn't matter whether a university runs it, whether
+  its name says "young", or whether it also takes some younger players: say in the blurb who
+  plays in it and the youngest age it takes. (First case: California Young Artists Symphony.)
+- **Rehearsals that move around → pin the place its own page calls the default**, and say in
+  the rehearsal line that the place changes. No default on its pages? The usual rule applies:
+  its street address, or hold it.
+
 **Loading merged listings into the live database** (never the seed — it wipes Saved lists):
 1. `node scripts/new-orgs-sql.mjs > new-orgs.sql` — inserts every listing in `data.json`
    that the database doesn't have yet, with its ensembles, concerts, auditions and
