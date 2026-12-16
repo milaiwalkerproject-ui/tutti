@@ -157,3 +157,58 @@ Same rules as above. One entry per run, newest last. Every draft is `in_review` 
 - **Claremont Youth Symphony Orchestra** — concert ticket prices (January 23, June 5).
 - **Beach Cities Symphony** — dues; commitment; financial aid. Its full 77th-season schedule is a picture this run couldn't read, so only February 7 is listed.
 - **La Jolla Symphony & Chorus** — rehearsal night and place (the members' page is behind a password); dues; financial aid; audition dates; ticket prices.
+
+### 2026-12-16 — 5 drafted, 1 on hold · all 5 published the same day (Milai: "after that you may publish")
+
+**Palomar Symphony Orchestra** (`palomar-so`), **CSUSB Symphony Orchestra** (`csusb-so`), **Thousand Oaks Philharmonic** (`tophil`), **Poway Symphony Orchestra** (`poway-so`), and **Channel Islands Chamber Orchestra** (`ci-chamber`), added the same afternoon once Milai settled its pin. All five show a 2026–27 season on their own pages. `lastVerified` and every `asOf`: 2026-12-16.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `palomar-so` | Howard Brubeck Theatre, 1140 W. Mission Road, San Marcos (Palomar College) | The map link on the college's own April 10 concert page |
+| `csusb-so` | The Cal State San Bernardino campus, 5500 University Parkway | Mapcarta (an open-data map site). It marks the campus, not the Performing Arts Center itself; expect it to be within about half a mile. |
+| `tophil` | Scherr Forum Theatre, 2100 E. Thousand Oaks Blvd., the concert hall address on its Contact page | Wikipedia's coordinates for the Thousand Oaks Civic Arts Plaza |
+| `poway-so` | Tierra Bonita Elementary School, 14678 Tierra Bonita Road, Poway, the rehearsal place on its musicians' page | Mapcarta, which puts the school 650 feet north of Twin Peaks Middle School |
+| `ci-chamber` | Ventura First United Methodist Church, 1338 East Santa Clara Street, Ventura, where most of its concerts are | churcheslist.com's coordinates for that address. The street address itself is on the orchestra's own January 2019 concert page. |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **Thousand Oaks Philharmonic is typed professional.** The queue had guessed community. Its own site calls it a professional orchestra whose players are union musicians (AFM Local 47).
+2. **Thousand Oaks Philharmonic's pin is its concert hall.** It has no office and doesn't say where it rehearses. Its Contact page gives the hall's street address.
+3. **Thousand Oaks Philharmonic's tuition row shows what families pay.** Professional orchestras normally hide that row, and the compare table then says "No tuition (professional)". Here young soloists pay $110 or $55 to enter and $900 if chosen, so the card says so. Financial aid stays "Check their site" for the same reason.
+4. **Its competition is listed as a second tier, ages 5–18,** so the orchestra shows up when a parent filters by a child's age. The page says elementary, middle or high school students who are 18 or younger in the calendar year of the audition; 5 is kindergarten age.
+5. **No children's names.** Its concert pages name the young soloists; the listing doesn't. Same for Channel Islands.
+6. **Palomar is typed collegiate** because everyone in it registers through the college. Its page is open to "community members, professional musicians, and college students", so community would also be fair.
+7. **CSUSB starts at 14,** the usual age for ninth grade, the youngest grade its page names. It has no upper limit (14–99).
+8. **CSUSB's tuition row covers high school juniors and seniors only** ($10.50 a term, High School University Program). No page says what community players pay. Open University is $340 per undergraduate unit, but that page gives no year and nothing says how many units the orchestra counts for, so it isn't on the card.
+9. **Palomar and Poway at 18–99.** Neither gives a minimum age; both cards say so.
+10. **Levels.** Palomar and CSUSB are Advanced (both by audition). Poway is Intermediate, the nearest fit for "medium to advanced".
+11. **Channel Islands' pin: Ventura First United Methodist Church for now — settled by Milai, 2026-12-16 ("until future notice").** Its pages give only a PO box and no rehearsal place. Three of the four concerts it listed this fall are at the church.
+12. **Channel Islands is typed professional.** An older page on its site says it "features professional musicians who live and perform in Ventura County".
+13. **Channel Islands' soloist tier shows ages 5–21.** The page sets only an upper limit (21, or 25 for singers). 5 is the same floor used for Thousand Oaks Philharmonic, and the card says no minimum age is given.
+14. **Channel Islands' instruments: strings, winds and harp only,** because those are the ones its pages name. Its programs call for brass and percussion too, but no page says so.
+
+**Where pages are old or disagree**
+
+- **CSUSB's orchestra page** could only be read as a copy saved October 7 in the morning. It was read live the same afternoon, with the same rehearsal times, room and audition rule. A copy from fall 2025 gave a different room (127, Performing Arts Building), so check the room again in the February sweep.
+- **Palomar's orchestra page** still says its "2014-2015 season will begin in mid August". It gives Tuesdays 7:00–9:50 PM in room D6. That is too old to vouch for, so rehearsals say "Check their site" and link there.
+- **Poway's musicians' page** has no date, and the menu on the site doesn't link to it. It gives Mondays 7:15–9:15 PM at Tierra Bonita Elementary School, plus Friday-night and Saturday-morning rehearsals before concerts. Rehearsals say "Check their site" and link there; the pin still uses the school.
+- **Thousand Oaks Philharmonic** still has an old program page with 2020–21 prices. Not used.
+- **Channel Islands' audition page** says both "Application Open Now" and "Application for 26-27 Season Now Closed". Its own deadline was May 1, 2026, so the card says closed.
+- **Channel Islands' scholarships** ($1,000 each) close December 18, 2026. The card mentions the fund but not the date or amount.
+- **High School University Program, spring 2027:** applications close January 31, 2027. That date is not on the CSUSB card, because the orchestra holds auditions in the first week of the semester, which may come sooner.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Palomar Symphony Orchestra** — rehearsal time; audition dates; ticket prices; financial aid.
+- **CSUSB Symphony Orchestra** — ticket prices; Young Artist Competition dates; financial aid. No spring 2027 concert dates were posted yet, so none are listed.
+- **Thousand Oaks Philharmonic** — ticket prices; rehearsals; the next competition date (the site says "to be announced"); any help with the $900 fee.
+- **Poway Symphony Orchestra** — rehearsal time; registration fee; when you can join; ticket prices; financial aid.
+- **Channel Islands Chamber Orchestra** — rehearsals; commitment; the exact spring 2027 application dates; whether it has brass and percussion sections.
+
+**Checked, not written up**
+
+- **Riverside Philharmonic** — hold. The newest event on its homepage is May 7, 2026, and nothing is posted for 2026–27. Re-check in the February sweep.
+
+**New lead:** Crescendo Youth Orchestra (plays in Palomar's April 10, 2027 concert). Added to the queue, ahead of the remaining community and college rows.
