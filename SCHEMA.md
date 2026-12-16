@@ -69,7 +69,7 @@ This has two knock-on effects for the **2.3 HTML rebuild** (flagging now so they
 |---|---|---|---|
 | `id` | slug | ✓ | lowercase/digits/hyphens, unique |
 | `name` | string | ✓ | |
-| `type` | enum | ✓ | youth / professional / community / collegiate → drives pin & badge color |
+| `type` | enum | ✓ | youth / professional / community / collegiate → drives pin & badge color. Mostly college or graduate students = **collegiate**, never youth (CURATION.md → *Growing the map*) |
 | `lat`, `lng` | number | ✓ | for the map pin |
 | `area` | string | ✓ | neighborhood label |
 | `metro` | enum | ✓ | the org's region — see *Regions* below |
