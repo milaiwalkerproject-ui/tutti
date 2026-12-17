@@ -88,7 +88,7 @@ A field listed here renders as **"Check their site"** until you confirm it.
 
 - **Laby Harmony Project of New West Symphony** — removed from batch 2 by Milai (2026-07-06): activity evidence too thin (newest dated program evidence spring 2025; no public application page). In the batch-3 pipeline; confirm directly with New West before listing.
 - **NYO New Youth Orchestra (San Diego/Sorrento Valley)** — site frozen in 2014 ("Spring Concerts 2014"); a same-address Yelp listing is marked closed.
-- **Redlands Youth Symphony (U of Redlands CSMA)** — official page still says "RYS resumes September 2024!"; no 2025–26 or 2026–27 evidence. Email csma@redlands.edu before any future listing. (Reference if it revives: ages 11–18, Wed 6:30–8:30 PM, $110/semester.)
+- **Redlands Youth Symphony (U of Redlands CSMA)** — official page still says "RYS resumes September 2024!"; no 2025–26 or 2026–27 evidence. Email csma@redlands.edu before any future listing. (Reference if it revives: ages 11–18, Wed 6:30–8:30 PM, $110/semester.) **Update 2026-12-17: it's running again this season. Drafted in that day's run (below).**
 - **Ojai Youth Symphony** — no official site found; no activity evidence since 2024.
 - **Youth Philharmonic Orchestra (San Diego)** — active nonprofit, but operates as City Heights Music School (classes/camps/mariachi), not a placement youth orchestra.
 - **Valley Youth Orchestra** (Delta, **Colorado**) and **San Juan Symphony Youth Orchestras** (Durango, CO) — out of region; they surface in LA/OC searches.
@@ -219,3 +219,59 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 - **Riverside Philharmonic** — hold. The newest event on its homepage is May 7, 2026, and nothing is posted for 2026–27. Re-check in the February sweep.
 
 **New lead:** Crescendo Youth Orchestra (plays in Palomar's April 10, 2027 concert). Added to the queue, ahead of the remaining community and college rows.
+
+### 2026-12-17 — 4 drafted, 2 on hold, 1 dropped
+
+**Prelude Strings** (`prelude-strings`), **Redlands Youth Symphony** (`redlands-ys`), **Ventura College Symphony Orchestra** (`ventura-college-so`) and **Redlands Community Orchestra** (`redlands-co`). All four show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-17.
+
+**The second check.** A separate Claude compared 57 facts with 24 saved pages: 54 matched, 3 were overstated, and all 3 were changed. Ventura College's card then got the college's spring dates, so its 15 facts were checked again: 1 more was overstated and changed.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `redlands-ys` | Audition badge | "Closed for this round", from the last audition day (August 25, 2026) | "Dates: check their site". The August dates still show. |
+| `ventura-college-so` | Season | "2026–27 school year" | "Spring 2027 college semester starts January 11", from the college calendar |
+| `ventura-college-so` | Audition note | gave the college's late-registration dates | says to check whether the class runs in spring |
+| `redlands-co` | Commitment | weekly rehearsals and three concerts a year, from its May 2024 program | "Check their site" |
+
+**Question for Milai: the Redlands Youth Symphony badge.** Our own rule (CURATION.md → *Filling audition dates*) says that without a deadline, the round closes on the last audition day. The checker disagreed here: the page doesn't say new players can't join later, and spring semester starts January 12, 2027. So the card takes the more careful wording until she decides.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `prelude-strings` | Calvary Church of Santa Ana, 1010 N. Tustin Ave. (rehearsals, auditions and concerts) | Wikipedia's coordinates for the church |
+| `redlands-ys` | University of Redlands, 1200 E. Colton Ave. (it rehearses in University Hall or Memorial Chapel) | Mapcarta. It marks the campus, not the building; expect it to be within about a quarter mile. |
+| `ventura-college-so` | Ventura College, 4667 Telegraph Road | Mapcarta. It marks the campus, not the Performing Arts Center (4700 Loma Vista Road); expect it to be within about half a mile. |
+| `redlands-co` | Redlands High School, 840 E. Citrus Ave., the concert hall address on its home page | Mapcarta's coordinates for the school |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **Redlands Community Orchestra's pin is its concert hall.** Its only mailing address is a PO box, and no page says where it rehearses. Thousand Oaks Philharmonic was done the same way.
+2. **Redlands Community Orchestra shows ages 5–99.** Its May 2024 program says "amateur musicians of all ages", so the usual 18–99 would contradict it. 5 is the floor used for Thousand Oaks Philharmonic and Channel Islands. The card says there's no minimum age and to ask before bringing a younger child.
+3. **Ventura College is typed collegiate,** like Palomar, because everyone in it enrolls through the college. Its page is open to "VC students, pre-college students, and community members".
+4. **Ventura College starts at 14,** the usual age for ninth grade, with no upper limit. Younger students can take college classes too, but 8th graders and below first meet with a college vice president. The card says both.
+5. **Ventura College is Advanced.** The college catalog says the Symphony Orchestra is "for experienced orchestral musicians". The music department's page says "students of all levels", which covers all its classes.
+6. **Ventura College's tuition row covers school students only.** Two college pages say "approximately $75 per class", but their sign-up steps are for fall 2025, so the amount isn't on the card.
+7. **Redlands Youth Symphony's instruments: strings and percussion only,** because its page names no others. The card says to ask about winds and brass.
+8. **Prelude Strings' levels.** Beginner for the first group, Intermediate for the other two, going by the Suzuki books each one asks for (Book 1, 3 and 4). Ages 8–13 are its handbook's own words.
+
+**Where pages are old or disagree**
+
+- **Prelude Strings' audition page** shows the August 2026 audition dates next to the grades for 2027–28. The August 2027 dates aren't posted. The $40 audition fee comes from its payments page, which has no date.
+- **Redlands Youth Symphony's registration form** was opened at `prod.www.redlands.edu`, the address the search gave. The orchestra's own page links the same file at `www.redlands.edu`. If the card's link ever breaks, use that one.
+- **Ventura College's orchestra page** has no date. It gives Fridays 3:30–6:20 PM (Symphony) and Thursdays 7:00–9:00 PM (Chamber), and the card says the page names no semester.
+- **Redlands Community Orchestra's home page** still has sample text in its footer, with an address in Kansas. Its older site (redlandscommunityorchestra.org) couldn't be opened, and no search returned the November 2026 program itself.
+- **Local news says Redlands Community Orchestra's concerts are free.** Its own pages don't, so the card doesn't either.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Prelude Strings** — financial aid. (2027–28 tuition isn't posted; the card labels $960 as 2026–27.)
+- **Redlands Youth Symphony** — audition dates for the next round, and whether new players can join for spring; the place and ticket price of the March 21 concert; financial aid.
+- **Ventura College Symphony Orchestra** — whether the class runs in spring 2027, and in which room; audition dates; spring concerts and ticket prices; financial aid.
+- **Redlands Community Orchestra** — rehearsals; commitment; dues; how to join; spring 2027 concerts and ticket prices; financial aid.
+
+**Checked, not written up**
+
+- **Crescendo Youth Orchestra** — hold. It is the new name of Fortissimo, a strings program in San Marcos schools ([Palomar College program, April 4, 2026](https://www.palomar.edu/palomarperforms/wp-content/uploads/sites/119/2026/04/SP26-Joyful-Discoveries-Program.pdf)), and it plays at Palomar again on April 10, 2027. Four searches found no page of its own, and nothing says who can join.
+- **MSLM Chamber Orchestra** — hold. MSLM's [events page](https://www.mslmorchestra.com/events/) shows nothing after June 2026. MSLM's youth orchestras are live on Tutti and the page shows nothing new for them either, so check them first in the February sweep.
+- **San Diego Young Artists Symphony** — dropped. Two searches found no site and nothing dated.

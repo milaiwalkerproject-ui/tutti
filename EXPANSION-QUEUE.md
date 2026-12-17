@@ -23,8 +23,8 @@ pages when it is written up.
 ## Stage 1 — Southern California (live regions: published when Milai says "publish")
 
 The July batch-3 pipeline (`UNVERIFIED-FIELDS-SOCAL.md`). Rows 1–4 and 14–19 were
-activity-checked 2026-12-15, rows 5–10 on 2026-12-16 (11 and 12
-were only looked up). Rows 21 and up come from the name search of 2026-12-16: the state
+activity-checked 2026-12-15, rows 5–10 on 2026-12-16, rows 11–13, 20–22 and 42 on
+2026-12-17. Rows 21 to 41 come from the name search of 2026-12-16: the state
 association's member directory, or a web search.
 
 | # | Org | Type | Area — region | Site | Activity seen | Status |
@@ -39,12 +39,13 @@ association's member directory, or a web search.
 | 8 | Thousand Oaks Philharmonic | professional (the queue had guessed community; its site says professional, union players) | Thousand Oaks — Ventura County | tophil.org | 2026–27 season: concerts in January, March and May 2027; a Young Artist Competition for soloists 18 and under | live (2026-12-16, PR #5) |
 | 9 | Channel Islands Chamber Orchestra | professional | Ventura, pinned for now at Ventura First United Methodist Church (Milai, 2026-12-16, until further notice) — Ventura County | cichamberorchestra.org | 2026–27 season: next concerts February 7, March 21 and May 16, 2027; kids and students get in free; Young Artists Series auditions, next round spring 2027 | live (2026-12-16, PR #5) |
 | 10 | Poway Symphony Orchestra | community | Poway — San Diego County | powaysymphonyorchestra.org | 2026–27 season: next concerts March 21 and May 30, 2027; looking for string players | live (2026-12-16, PR #5) |
-| 20 | Crescendo Youth Orchestra | youth | San Diego County, city to confirm | to find | found 2026-12-16: it plays in Palomar College's [April 10, 2027 concert](https://www.palomar.edu/palomarperforms/event/spring-fever-student-showcase/) | next (youth, so ahead of the rows below) |
-| 21 | Prelude Strings | youth | Santa Ana — Orange County | preludestrings.org | [audition page still shows 2025 dates](https://preludestrings.squarespace.com/auditions) | next (check activity) |
-| 22 | San Diego Young Artists Symphony | youth | San Diego — San Diego County | to find | [only an undated concert program found](https://issuu.com/ljcds/docs/yas/4) | next (check activity) |
-| 11 | Ventura College Symphony | collegiate | Ventura — Ventura County | venturacollege.edu | the college's music and events pages come up in a search; season not confirmed yet | next |
-| 12 | Redlands Community Orchestra | community | Redlands — Inland Empire | only a Bandcamp page found so far (redlandscommunityorchestra.bandcamp.com) | the University of Redlands calendar listed a March 2026 concert; season not confirmed yet | next |
-| 13 | MSLM Chamber Orchestra | professional | the pro arm of MSLM (MSLM youth is already listed) | mslmorchestra.com | not checked yet | next |
+| 20 | Crescendo Youth Orchestra | youth | San Marcos — San Diego County | none found | it plays in Palomar College's [April 10, 2027 concert](https://www.palomar.edu/palomarperforms/event/spring-fever-student-showcase/). The college's [April 4, 2026 program](https://www.palomar.edu/palomarperforms/wp-content/uploads/sites/119/2026/04/SP26-Joyful-Discoveries-Program.pdf) calls it the new name of Fortissimo (row 19) and mentions Joli Ann Leichtag Elementary School | **hold** — playing, but it has no page of its own, and nothing says who can join or how. Re-check in the late-February sweep, or sooner if Milai can reach its director, Shannon Yandall. |
+| 21 | Prelude Strings | youth | Santa Ana — Orange County | preludestrings.org | 2026–27 is its 33rd season: next concerts March 13 and May 22, 2027; applications for 2027–28 open April 1, 2027 | drafted (2026-12-17, PR #6) |
+| 22 | San Diego Young Artists Symphony | youth | San Diego — San Diego County | none found | [only an undated concert program](https://issuu.com/ljcds/docs/yas/4), posted by La Jolla Country Day School | dropped — two searches on 2026-12-17 found no site and nothing dated; unless it confirms a current season |
+| 42 | Redlands Youth Symphony | youth | Redlands (University of Redlands) — Inland Empire | redlands.edu → Community School of Music and the Arts | found again 2026-12-17: 2026–27 season, rehearsing since September 1, 2026; next concert March 21, 2027. (Left out in July, when its page still said "resumes September 2024".) | drafted (2026-12-17, PR #6) |
+| 11 | Ventura College Symphony Orchestra | collegiate | Ventura — Ventura County | venturacollege.edu | on the college's winter concert, December 5, 2026; spring 2027 concerts not posted yet | drafted (2026-12-17, PR #6) |
+| 12 | Redlands Community Orchestra | community | Redlands — Inland Empire | redlandscommunityorchestra.com | 2026–27 season; concert November 15, 2026; spring 2027 concerts not posted yet | drafted (2026-12-17, PR #6) |
+| 13 | MSLM Chamber Orchestra | professional | Long Beach — Greater Los Angeles; the pro arm of MSLM (MSLM youth is already listed) | mslmorchestra.com | its site's menu names the group, but its [events page](https://www.mslmorchestra.com/events/) shows nothing after June 2026 | **hold** — nothing dated for 2026–27. Re-check in the late-February sweep. |
 | 23 | Orchestra Santa Monica | community | Santa Monica — Greater Los Angeles | orchestrasantamonica.org | [2026–27 season opener in the state association's calendar](https://members.acso.org/concerts-calendar) | next |
 | 24 | Peninsula Symphony | community | Rolling Hills Estates — Greater Los Angeles | pensym.org | [2026–27 season: three concerts at Redondo Union High School](https://www.pensym.org/season-2026-27) | next |
 | 25 | Santa Monica Symphony | community | Santa Monica — Greater Los Angeles | smsymphony.org | [2026–27 season began September 19, 2026](https://www.santamonica.com/event/santa-monica-symphony-presents-voices-of-strength) | next |
@@ -69,7 +70,7 @@ association's member directory, or a web search.
 | 16 | Symphonie Jeunesse | youth | Redlands / San Bernardino — Inland Empire | none found | local news of a December holiday performance; founded 2008 | **hold** — no official website to cite |
 | 17 | Four Seasons Youth Orchestra | youth | Orange County | fourseasonsyouthorchestra.org | newest season its site names is 2023–2024 | dropped — unless it confirms a current season |
 | 18 | Orange County Youth Wind Symphony | youth (wind band) | Anaheim — Orange County | ocsymphony.org | page dates to spring 2010; the domain now shows unrelated ads | dropped |
-| 19 | Fortissimo (Palomar College) | youth | San Marcos — San Diego County | none found | only an undated college news story | dropped — unless a program page turns up |
+| 19 | Fortissimo (Palomar College) | youth | San Marcos — San Diego County | none found | a [college news story from July 2022](https://www.palomar.edu/news/san-marcos-childrens-orchestra-holds-summer-camp-at-palomar/): an after-school program of the San Marcos schools | dropped — now called Crescendo Youth Orchestra (row 20) |
 
 *California Philharmonic Youth Orchestra* turned out to be in Saratoga (Bay Area) — moved to Stage 2.
 
