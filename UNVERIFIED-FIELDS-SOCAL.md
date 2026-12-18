@@ -220,7 +220,7 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 
 **New lead:** Crescendo Youth Orchestra (plays in Palomar's April 10, 2027 concert). Added to the queue, ahead of the remaining community and college rows.
 
-### 2026-12-17 — 4 drafted, 2 on hold, 1 dropped
+### 2026-12-17 — 4 drafted, 2 on hold, 1 dropped · all 4 published the same day (Milai: "publish")
 
 **Prelude Strings** (`prelude-strings`), **Redlands Youth Symphony** (`redlands-ys`), **Ventura College Symphony Orchestra** (`ventura-college-so`) and **Redlands Community Orchestra** (`redlands-co`). All four show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-17.
 
