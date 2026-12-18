@@ -275,3 +275,60 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 - **Crescendo Youth Orchestra** — hold. It is the new name of Fortissimo, a strings program in San Marcos schools ([Palomar College program, April 4, 2026](https://www.palomar.edu/palomarperforms/wp-content/uploads/sites/119/2026/04/SP26-Joyful-Discoveries-Program.pdf)), and it plays at Palomar again on April 10, 2027. Four searches found no page of its own, and nothing says who can join.
 - **MSLM Chamber Orchestra** — hold. MSLM's [events page](https://www.mslmorchestra.com/events/) shows nothing after June 2026. MSLM's youth orchestras are live on Tutti and the page shows nothing new for them either, so check them first in the February sweep.
 - **San Diego Young Artists Symphony** — dropped. Two searches found no site and nothing dated.
+
+### 2026-12-18 — 3 drafted, 2 on hold · waiting for Milai's "publish"
+
+**Orchestra Santa Monica** (`orchestra-santa-monica`), **Santa Monica Symphony** (`sm-symphony`) and **Southern California Philharmonic** (`socal-phil`). All three show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-18, except Santa Monica Symphony's audition window (2026-12-09, the date of the copy it was read from).
+
+**The second check.** A separate Claude compared 45 facts with 18 saved pages: 43 matched, 2 were overstated, and both were changed. Four of its side notes led to more careful wording too.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `socal-phil` | Who can audition | "Ages 13–99", without saying 13 isn't a posted minimum | No minimum age is posted; members include students as young as 13. Same in the group line, and "(13 or older)" is gone from "Good fit if" |
+| `socal-phil` | Instruments | "Strings · Percussion" | Row left empty: it calls itself a full orchestra, and its pages name only the current openings. The audition line says "Openings posted for strings and percussion; ask about other instruments" |
+| `socal-phil` | Spring concerts (side note) | "Free; a $20 donation is suggested" | Adds that you need a free ticket (paper tickets at the door) and that its concerts page says more details are coming soon |
+| `sm-symphony` | Audition window date (side note) | as of 2026-12-18 | as of 2026-12-09: the page could only be read as a copy saved that day |
+| `sm-symphony` | Description (side note) | "five a year", with three concerts listed | Says the three still to come this season, in 2027, are at Barnum Hall and the JAMS Performing Arts Center |
+| `orchestra-santa-monica` | Audition note (side note) | — | Adds that its Openings page was last updated in July 2025 |
+
+**Question for Milai: the Southern California Philharmonic's Instruments row.** Empty, a parent who filters by instrument won't find it. "Strings · Percussion" would help string families find it, but reads as if it had no winds or brass. The card has the more careful version until she says.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `orchestra-santa-monica` | Eli and Edythe Broad Stage, 1310 11th St, Santa Monica, where all its recent concerts are | Mapcarta's page for the Broad Stage |
+| `sm-symphony` | Barnum Hall, 600 Olympic Blvd, Santa Monica, where two of its three 2027 concerts are | Mapcarta's page for Santa Monica High School, whose campus Barnum Hall is on. It marks the school, not the hall; expect it to be within about a quarter mile. |
+| `socal-phil` | St. Paul's Episcopal Church, 1221 Wass Street, Tustin, where its concerts are | churcheslist.com's coordinates for that address |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **All three pins are concert halls,** as for Thousand Oaks Philharmonic and Redlands Community Orchestra. Orchestra Santa Monica and Santa Monica Symphony give only a P.O. Box, and no page of theirs says where they rehearse. The Southern California Philharmonic rehearses on Monday evenings "in Costa Mesa" without naming the place; its office address (13217 Jamboree Rd #231, Tustin) has a unit number, and no search returned a map page for it. Its dress rehearsals and concerts are in Tustin.
+2. **Orchestra Santa Monica is typed community,** the queue's guess. Its Openings page invites "advanced non-professional (non-union) players" to audition for volunteer seats, which suggests its other players are union professionals, and its grants include the Musicians Performance Trust Fund and the Performing Arts Equitable Payroll Fund. Professional would also be fair.
+3. **Orchestra Santa Monica shows no instruments.** Its pages don't name any (it is a symphony orchestra of 50 to 70+ players). Same rule as Channel Islands: only what its pages name.
+4. **Orchestra Santa Monica at 18–99, Advanced.** No minimum age is given; its seats are for "advanced" non-professional players. The card says to ask about a teen.
+5. **Santa Monica Symphony at 5–99.** Its audition page welcomes volunteer musicians "of all ages and backgrounds". 5 is the floor used for Redlands Community Orchestra; the card says there's no minimum age and to ask before a younger child applies.
+6. **Santa Monica Symphony's "Year-round" badge** rests on its audition page's "open throughout the year".
+7. **The Southern California Philharmonic at 13–99 for the orchestra** ("students as young as 13 performing alongside lifelong musicians in their 90s") **and 5–29 for its Young Artists Solo Competition,** listed as a second group, like Thousand Oaks Philharmonic's: the divisions run from 13 and under to 19–29, and its home page says competitors have been as young as 5.
+8. **The Southern California Philharmonic's spring concerts** take their year from its Young Artists page (February 26–27, April 9–10, June 4–5, 2027). Its home and Tickets pages list the same dates and longer titles without a year, so the cards use plain titles ("Young Artists concert: instrumental winners").
+
+**Where pages are old or disagree**
+
+- **Santa Monica Symphony's audition page** could only be read as a copy saved December 9, 2026. Its footers say "© 2025", though its pages were edited in 2026.
+- **Orchestra Santa Monica's Openings page** was last updated July 31, 2025.
+- **The Southern California Philharmonic's home page** still describes the 2025 competition (applications August 15 – September 30, 2025; winners in spring 2026). Its Young Artists page is newer: the 2026–27 competition is closed, and 2027–28 applications open in September 2027. The card follows the newer page. Its Tickets page's description still says "2025-26 season".
+- **The Southern California Philharmonic's audition page** names openings for strings and percussion in its text; its page description also mentions harp and piano. The card uses the text.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Orchestra Santa Monica** — rehearsals; commitment; dues; audition dates; financial aid; which instruments it needs.
+- **Santa Monica Symphony** — rehearsals; commitment; dues; financial aid.
+- **Southern California Philharmonic** — commitment; dues; audition dates; the competition's entry fee; financial aid.
+
+**Checked, not written up**
+
+- **Peninsula Symphony** — hold, for the pin (the queue has the details). Everything else is ready, from its own pages: a community orchestra founded in March 1967 by Joseph Valenti and twelve musicians, grown to 60–80 players, led by David Cubek since 2022. Free concerts (admission and parking) at Redondo Union High School Auditorium, 222 N Pacific Coast Highway, Redondo Beach, on Sundays from 5 to 7 PM: February 28 (Sibelius, with Kristie Su), April 25 (Shostakovich 5) and June 27, 2027 (Elgar, with the Knox winner). The 2027 Edith Knox Performance Competition, for instrumentalists under 25 on June 1 of the competition year, takes applications November 1 – December 31, 2026 ($50, non-refundable); preliminaries January 16 and finals February 27, 2027 (free to attend, 1:30–5 PM); prizes $2,000, $1,000, $750 and two $500 honorable mentions. It also co-sponsors a youth orchestra for players through age 18, run as a Los Angeles Harbor College Extended Education course; that page gives no dates, so it would go in the description with "ask whether it is running this year". Pages saved: its 2026–27 season, About, About the Orchestra, Youth Orchestra, Edith Knox Competition and Venue pages.
+- **Claremont Concert Orchestra** — hold. Playing (concerts March 6–7 and May 1–2, 2027, at Garrison Theater), but its audition page is for students of the four colleges.
+- **The Chapman Orchestra** — still next. Its 2026–27 auditions were open to high school students, community members and alumni (videos due September 3); concert dates and a map page for the Musco Center are still to find.
+
+**How the run went.** 75 web look-ups of the 85 allowed. One page open brought up a permission card: a Wikipedia link a search gave as wikipedia.com redirected to wikipedia.org. It timed out after about five minutes and was withdrawn; nothing else waited on it, and Mapcarta gave the coordinates instead. Next runs: don't open wikipedia.com links; search Mapcarta instead. The queue had the wrong site for the Southern California Philharmonic (it is socalphil.org).
