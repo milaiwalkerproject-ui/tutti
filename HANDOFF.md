@@ -24,7 +24,7 @@ Not a ticketing platform and not a competitor to any single orchestra's site —
 
 ## 2. Current state (2026-12-15)
 
-**Live** at **https://tutti-orchestra.com** since July 2026: 45 published, curated organizations across Southern California (25 youth, 12 professional, 5 community, 3 collegiate) in six regions — Greater Los Angeles, Orange County, San Diego County, Ventura County, Kern County, Inland Empire.
+**Live** at **https://tutti-orchestra.com** since July 2026: 49 published, curated organizations across Southern California (27 youth, 12 professional, 6 community, 4 collegiate) in six regions — Greater Los Angeles, Orange County, San Diego County, Ventura County, Kern County, Inland Empire.
 
 **What works**
 - Map-first landing (Leaflet + Stadia tiles), location search, **Near me**, quick-location chips, note-head pins coloured by type.
@@ -50,7 +50,7 @@ Not a ticketing platform and not a competitor to any single orchestra's site —
 | App | One file, `tutti-orchestra-finder.html` — vanilla JS, no framework, no build step | Also renders as a Claude artifact (falls back to the embedded dataset). |
 | Config | `config.js` (public values only: Supabase URL + anon key, Stadia key, report inbox) | Loaded as `/config.js` so it resolves on `/o/<id>` share addresses. |
 | Data | **Supabase** Postgres — RLS (published-only), honesty CHECKs, `org_listings` read view | Load order: API → `/data.json` → embedded copy. |
-| Source of truth | `data.json` → `node scripts/sync-data.mjs` regenerates `supabase/seed.sql` and the embedded copy | `--check` fails on any drift. Live database: `scripts/new-orgs-sql.mjs` adds approved new listings; `scripts/audition-updates-sql.mjs` refreshes auditions. Never run the seed on the live database. |
+| Source of truth | `data.json` → `node scripts/sync-data.mjs` regenerates `supabase/seed.sql` and the embedded copy | `--check` fails on any drift. Live database: `scripts/new-orgs-sql.mjs` adds approved new listings; `scripts/audition-updates-sql.mjs` refreshes auditions. Never run the seed on the live database. `scripts/check-claims.mjs` lists a batch's facts for the second check. |
 | Map | Leaflet 1.9.4 (cdnjs); **Stadia** "Alidade Smooth" tiles with the key, Carto fallback | Note-head `L.divIcon` pins. |
 | Search | Matches a known listing area first, then OpenStreetMap **Nominatim** (best-effort, rate-limited) | New orgs get coordinates once, at curation time. |
 | Accounts | Supabase Auth — Google (Apple ready to switch on) | Powers Saved only. |
@@ -143,14 +143,14 @@ Top-to-bottom: head (link-preview tags, `/config.js`, supabase-js) → `<style>`
 
 ## 8. Product decisions — made, and still open
 
-**Made** (details in the phase plans): curated sourcing with Milai's approval (Phase 2); Southern California scope, six regions (2026-07-06); Stadia tiles, free at launch, dedicated report inbox (Phase 4); families first, dates decide, seasonal sweeps, share links, Auditioner link rules (Phase 5); West Coast growth — fill in Southern California, then the rest of California, then Oregon and Washington, written up by a weekday scheduled run as hidden drafts in one pull request, published when Milai replies "publish" (2026-12-15, `EXPANSION-QUEUE.md`, CURATION.md).
+**Made** (details in the phase plans): curated sourcing with Milai's approval (Phase 2); Southern California scope, six regions (2026-07-06); Stadia tiles, free at launch, dedicated report inbox (Phase 4); families first, dates decide, seasonal sweeps, share links, Auditioner link rules (Phase 5); West Coast growth — fill in Southern California, then the rest of California, then Oregon and Washington, written up by a weekday scheduled run as hidden drafts in one pull request, published when Milai replies "publish" (2026-12-15, `EXPANSION-QUEUE.md`, CURATION.md); a second Claude checks every batch against its pages before she sees it (2026-12-16, CURATION.md → *The second check*, `CHECKER-BRIEF.md`).
 
 **Still open (Milai's call):**
 1. When and how professional auditions hand over to Auditioner (waits on Auditioner's feed).
 2. Becoming findable on Google — one generated page per orchestra (Phase 5 task 5.6).
 3. "Confirmed by the organization" badge and the email loop with orgs.
 4. Sustainability beyond "free" — revisit only with real usage (there is no analytics, by design).
-5. When each new California region launches (≈15+ verified listings), and the state field Oregon and Washington need (`EXPANSION-PLAYBOOK.md`, `EXPANSION-QUEUE.md`).
+5. When each new California region launches (≈15+ verified listings; the name search of 2026-12-16 found that only the Bay Area and the Central Coast get there), and the state field Oregon and Washington need (`EXPANSION-PLAYBOOK.md`, `EXPANSION-QUEUE.md`).
 
 ---
 
