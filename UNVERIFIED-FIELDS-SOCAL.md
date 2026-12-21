@@ -332,3 +332,71 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 - **The Chapman Orchestra** — still next. Its 2026–27 auditions were open to high school students, community members and alumni (videos due September 3); concert dates and a map page for the Musco Center are still to find.
 
 **How the run went.** 75 web look-ups of the 85 allowed. One page open brought up a permission card: a Wikipedia link a search gave as wikipedia.com redirected to wikipedia.org. It timed out after about five minutes and was withdrawn; nothing else waited on it, and Mapcarta gave the coordinates instead. Next runs: don't open wikipedia.com links; search Mapcarta instead. The queue had the wrong site for the Southern California Philharmonic (it is socalphil.org).
+
+### 2026-12-21 — 4 drafted, 0 on hold · waiting for Milai's "publish"
+
+**The Chapman Orchestra** (`chapman-orchestra`), **California Chamber Orchestra** (`cal-chamber`), **Bach Collegium San Diego** (`bach-collegium-sd`) and **Burbank Philharmonic Orchestra** (`burbank-phil`). All four show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-21.
+
+**The second check.** A separate Claude compared 50 facts with 27 saved pages: 40 matched, 10 were overstated, and all 10 were changed. The two cards that changed most (Chapman and Bach Collegium) were checked again in their final wording: 23 facts, all matched.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `chapman-orchestra` | Who can audition | "Strings, winds, brass, percussion" | "Orchestra instruments; the page doesn't say which" |
+| `chapman-orchestra` | Instruments | the same four families | adds harp. The only page found that names instruments is its March 2024 program, and the group line now says so |
+| `cal-chamber`, `bach-collegium-sd`, `burbank-phil` | Ages of the players (5 facts) | "18–99", with no comment | each group line says that its pages give no minimum age |
+| `bach-collegium-sd` | March 5 and April 9 concerts (2 facts) | the noon concert only | also the second performance on its GivingBACH page (March 5 at 5:00 PM at The Vi at La Jolla; April 10 at 7:00 PM in Tijuana), and "check their site before you go" |
+| `burbank-phil` | Competition dates | every round "in Burbank" | only the finals have a place: the Salit Conservatory of Music |
+
+- The checker first read Bach Collegium's two pages as disagreeing about March 5 and April 9–10. They list the same program in two series, as they do in November and February. With both on the card, it agreed.
+- Side notes, also acted on: the Chapman card says no later audition round is posted yet; the Bach Collegium card says its site *lists* Bach at Noon and GivingBACH under "Free Concerts", because only its menu says so and no concert page gives a price.
+
+**Question for Milai: the "Concert tickets" line on a card.** When a group has free concerts and also concerts whose price we don't know, that line says just "Free". On Bach Collegium's card it would have covered its ticketed concerts in March and May too, so for now all six of its concerts say "Check their site", and the free ones say in words that its site lists them as free. A small change to the page could make the line say "Some free; check their site". No live card shows the problem today.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `chapman-orchestra` | Musco Center for the Arts, 415 North Glassell, Orange, its concert hall on campus | Waymarking's page for the hall (N 33° 47.653, W 117° 51.157) |
+| `cal-chamber` | The Merc at the Old Town Temecula Community Theater, 42051 Main Street, Temecula, one of the two halls on its Venues page | Mapcarta's page for Old Town Temecula. It marks the neighborhood, not the theater; expect it to be within about half a mile. |
+| `bach-collegium-sd` | All Souls' Episcopal Church, 1475 Catalina Blvd., San Diego (Point Loma), where it is ensemble-in-residence | churcheslist.com's coordinates for that address |
+| `burbank-phil` | Burbank High School, 902 N. 3rd St., whose Wolfson Auditorium had its March 2026 concert | Mapcarta's page for the school |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **Chapman is typed collegiate, ages 14–99.** Chapman students play in it, and high school students, community members and alumni can audition. The page gives no minimum age or grade; 14 is the usual age for ninth grade.
+2. **Chapman's audition round shows as closed.** "By September 3" stands under the heading "2026-2027 AUDITIONS", so it means September 3, 2026.
+3. **Burbank Philharmonic is typed professional.** The queue had guessed community. Its About page says "the only professional orchestra in the San Fernando Valley".
+4. **Burbank's two programs for young people are listed as groups,** like Thousand Oaks Philharmonic's. The competition shows ages 5–30 (the page sets only the upper limit; 5 is the floor used before). The Discovery Conductor Project shows 14–18 (high school students, 18 or younger).
+5. **Burbank's pin is a concert hall** and so is California Chamber Orchestra's. Burbank has only a P.O. Box. California Chamber Orchestra's only street address is a mailing address with a suite number (43460 Ridge Park Drive, Ste 220, Temecula), and its concerts move between Temecula and Murrieta.
+6. **California Chamber Orchestra and Bach Collegium show no instruments.** Their pages name single players, not sections. Same rule as Orchestra Santa Monica.
+7. **Bach Collegium counts as an orchestra.** It calls itself an early music ensemble, with professional singers and a period-instrument chamber orchestra.
+8. **Chapman's instruments come from its March 2024 program,** the only page found that names them. The card says so.
+9. **No children's or students' names.** Burbank's pages name its young winners; the listing doesn't.
+
+**Where pages are old or disagree**
+
+- **Burbank's Discovery Conductor Project:** its home page and the project's page both say applications are open, but the project's page gives the deadline as November 16, 2026. The card says closed, and to ask.
+- **Burbank's concerts:** no search returned its Concerts page, and its home page names no coming concert, so the card lists only the competition finals.
+- **California Chamber Orchestra, January 9:** the concert's own page couldn't be opened (its site refused each time), so the start time, program and tickets say to check their site. A search result from another calendar (cmsocal.org) puts this concert at the Golden Bears Theater in Temecula; the orchestra's home page and a second page of its own both say Murrieta United Methodist Church. The card follows the orchestra.
+- **California Chamber Orchestra's About page** has no date. It says four concerts a season, mainly at the Old Town Temecula Community Theater. This season's are elsewhere, so the card doesn't repeat that.
+- **Bach Collegium's What We Do page** is from about 2025. Only its founding year and its two residencies are used. Its Bach at Noon and Bachfest pages could only be read as saved copies with no date, but every concert on them is dated 2027 (or fall 2026).
+- **Chapman's list of ensembles** says they are open to "any Chapman student"; the orchestra's own, newer page adds high school students and community members. The card follows the orchestra's page.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **The Chapman Orchestra** — rehearsals; tuition, and whether you have to enroll; financial aid; concert dates (none found in five searches); next year's audition dates.
+- **California Chamber Orchestra** — start time, program and ticket price on January 9; rehearsals; commitment.
+- **Bach Collegium San Diego** — ticket prices for its March and May concerts; whether its free concerts need a reservation; rehearsals; commitment.
+- **Burbank Philharmonic Orchestra** — the competition's entry fee, or whether there is one; start time and ticket price of the finals; its next concerts; rehearsals; commitment.
+
+**Checked, not written up** (four is the day's limit; all are `next` in the queue)
+
+- **Downey Symphony Orchestra** — playing. [Its concerts page](https://www.downeysymphony.org/concerts.html) has a free concert on April 10, 2027 at the Downey Theatre.
+- **Whittier Regional Symphony** — its [57th Young Adult Artists' Competition](https://whittierregionalsymphony.org/young-artist-competition/) is March 6, 2027 (strings and voice; applications due February 17; $75 fee). Its concerts page still shows January 2025.
+- **Corona Symphony Orchestra** — ["Save the date"](https://coronasymphonyorchestra.org/concerts/) for March 20, 2027. It has a Youth Conservatory page to look at.
+- **Temecula Valley Symphony** — [31st season](https://temeculavalleysymphony.org/), concerts February 5, March 14 and May 16, 2027.
+- **La Mirada Symphony** — a new name, found by chance: [free concerts](https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/) January 24, March 14 and May 16, 2027. Added as row 43.
+
+**Peninsula Symphony's pin: settled, off hold.** It has a street address after all: its office, 916 Silver Spur Road #303, Rolling Hills Estates. No map page covers that building, but [Mapcarta's page for the Regal Promenade movie theater](https://mapcarta.com/N1839100824), close by, gives 33.77194, -118.37249. That is well inside the ±3 miles accepted on 2026-07-06, and it isn't on top of Beach Cities Symphony's pin. It is now first in line, so it can be written up on the next run, before its competition closes on December 31.
+
+**How the run went.** 83 web look-ups of the 85 allowed. No permission card came up. A few searches limited to one site failed with an error and worked on a second try. For next runs: no search returned Burbank's Concerts page or any Chapman orchestra dates, so leave those two for the February sweep.
