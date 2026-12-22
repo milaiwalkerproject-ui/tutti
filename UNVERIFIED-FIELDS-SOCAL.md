@@ -400,3 +400,73 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 **Peninsula Symphony's pin: settled, off hold.** It has a street address after all: its office, 916 Silver Spur Road #303, Rolling Hills Estates. No map page covers that building, but [Mapcarta's page for the Regal Promenade movie theater](https://mapcarta.com/N1839100824), close by, gives 33.77194, -118.37249. That is well inside the ±3 miles accepted on 2026-07-06, and it isn't on top of Beach Cities Symphony's pin. It is now first in line, so it can be written up on the next run, before its competition closes on December 31.
 
 **How the run went.** 83 web look-ups of the 85 allowed. No permission card came up. A few searches limited to one site failed with an error and worked on a second try. For next runs: no search returned Burbank's Concerts page or any Chapman orchestra dates, so leave those two for the February sweep.
+
+### 2026-12-22 — 4 drafted, 0 on hold · waiting for Milai's "publish"
+
+**Peninsula Symphony** (`pensym`), **Downey Symphony Orchestra** (`downey-so`), **Whittier Regional Symphony** (`whittier-rs`) and **Corona Symphony Orchestra** (`corona-so`). All four show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-22, except two facts read from copies saved on 2026-12-21 (Downey's April 10 ticket price and Whittier's competition dates), which carry that date.
+
+**The second check.** A separate Claude compared 50 facts with 17 saved pages: 42 matched, 8 were overstated, and all 8 were changed. Whittier's card, which changed most, was checked again in its final wording: 15 facts, 12 matched. The other 3 are its 5–99 ages (the question below).
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `pensym`, `whittier-rs` | Ages of the whole listing (2 facts) | "5–99", with no comment | each description says that no page gives a youngest age |
+| `whittier-rs` | Young Adult Artists' Competition, as a group and as an audition (2 facts) | "Ages 5–99", and "the page gives no age limits" at the end | starts with the ages: none on the page; it is called a Young Adult competition, so ask whether your child's age fits |
+| `whittier-rs` | January 17 concert, place | "12417 E. Philadelphia St." | the auditorium is at the end of Bailey on Whittier Ave., not on Philadelphia St. (the school's official address); free parking next to it |
+| `downey-so` | Description and the orchestra's line (2 facts) | "Its pages don't say who plays in it or how to join" | "Check their site for who plays in it and how to join": its Musicians page couldn't be opened |
+| `corona-so` | Description | "its pages give no ages, times or prices" for the Youth Conservatory | "check their site": its Conservatory page was never opened (no search returned it) |
+
+- A side note from the re-check, also acted on: Whittier's description now says its concerts start at 3 PM, with one intermission, and end around 5 PM (its About page).
+- Side notes left as they are: Whittier's Membership and Volunteer pages weren't opened (the About page says membership is in the Symphony Association, with donations), and Peninsula's competition closes December 31 (in the pull request, for Milai).
+
+**Question for Milai: ages for a competition whose page gives none.** Whittier's Young Adult Artists' Competition states no age limits at all, only that applicants under 18 give a parent's or guardian's details. Every card needs a youngest and an oldest age, so it shows 5–99 (the floor used before, and 99 for "no limit"), and its text says the page gives none and to ask. Both checkers would rather the ages said "Check their site", which a card can't show today. Keep 5–99 with the text, or another rule? The card has the careful text until she says.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `pensym` | Its office, 916 Silver Spur Road #303, Rolling Hills Estates (on its home, season, About and Youth Orchestra pages) | Mapcarta's page for the Regal Promenade movie theater nearby (33.77194, -118.37249), settled on 2026-12-21 |
+| `downey-so` | Downey Theatre, 8435 Firestone Blvd, Downey, where its concerts page says all 2026–27 concerts are | overlookmaps.com's page for the Downey Theatre at that address. The page doesn't label coordinates; these are the map center in its events link (33.93904, -118.12931). No Mapcarta page came up for the theater. Worth a look on the map. |
+| `whittier-rs` | Vic Lopez Auditorium on the Whittier High School campus, where it rehearses and plays (its Maps & Directions page) | Mapcarta's page for the Vic Lopez Auditorium (33.98091, -118.04365), which puts it 410 feet east of Whittier High School |
+| `corona-so` | Northpoint Church, 988 West Ontario Avenue, Corona, where its next concert is | the map embedded in the church's own Location page (about 33.857516, -117.58255). No Mapcarta page came up for the church. |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **All four are typed community,** the queue's guess. No page of theirs says whether players are paid. Downey's site calls it "one of the best metropolitan orchestras in Southern California", so professional would also be fair there; its level is Advanced.
+2. **Peninsula Symphony's pin is its office, not its concert hall.** Its concerts are at Redondo Union High School, where Beach Cities Symphony is pinned; the office (settled 2026-12-21) keeps the two pins apart, and the card says where the concerts are.
+3. **Peninsula Symphony's youth orchestra is in the description only.** Its page (young musicians through age 18 who play an orchestral instrument; a Los Angeles Harbor College Extended Education course) gives no dates, so it isn't listed as a group, and the card says to ask whether it is running this year.
+4. **Competitions as groups,** as for Thousand Oaks Philharmonic and Burbank: Peninsula's Edith Knox competition shows 5–24 (under 25 on June 1, 2027; 5 is the floor used before), Whittier's Young Adult Artists' Competition 5–99 (the question above).
+5. **Ages 18–99** for Downey and Corona, and for the orchestras themselves at Peninsula and Whittier: no page gives a minimum age, and each card says so (Downey's: check their site for any age limits).
+6. **Instruments.** Peninsula shows strings, winds, brass and percussion (it grew to "a full symphonic ensemble"; its youth orchestra is for anyone who plays "an orchestral instrument"). Downey, Whittier and Corona show none, because their pages don't name sections. Whittier's 2027 competition is for strings and voice, and its audition line says so; its Instruments row stays empty, as for the Southern California Philharmonic (Milai's open question from 2026-12-18).
+7. **No soloists' names.** Young competition winners aren't named (Whittier's January soloist), and neither are guest soloists whose pages don't say they are adults (Peninsula's February 28 violinist, Downey's April 10 pianist).
+8. **Corona's only concert has no title, time or price yet.** The card calls it "Concert (details to come)" and points to its concerts page; its season line is the "save the date".
+9. **Whittier's rehearsal line is a place only:** the Vic Lopez Auditorium, unless noted otherwise. Days and times aren't posted.
+10. **Downey's title for April 10** ("Beethoven's Fifth and Chopin's Second Piano Concerto") describes the program; its page gives the concert no title.
+11. **Corona's Youth Conservatory sign-up site** (coronasymphonyorchestra.coursestorm.com) counts as its own page: the orchestra's site links its Youth Conservatory, and the sign-up site is the Corona Symphony Conservatory's, linking back to the orchestra.
+
+**Where pages are old or disagree**
+
+- **Four pages could only be read as copies saved on 2026-12-21:** Downey's concerts page, Whittier's competition and concerts pages, and Peninsula's Youth Orchestra page.
+- **Downey's concerts page** says all 2026–27 concerts are at the Downey Theatre, but lists its August 5 concert in Furman Park. The season picture on its home page is still labeled "25-26".
+- **Downey's Musicians page** couldn't be opened: its address sends the reader back and forth between http and https.
+- **Downey's daytime concerts** for third graders (October 22) and fifth graders (April 8, 2027, joined by students of Downey and Warren high schools) are not open to the public; the card mentions them without dates.
+- **Whittier's Upcoming Concerts page** still shows January 26, 2025 (and a May 3, 2026 garden tour); its home page has the 2026–27 concerts. The card follows the home page.
+- **Whittier's About page** says it has given free concerts for "more than 95 years", but dates its start to 1932. The card gives the founding story, not the number.
+- **Peninsula's Youth Orchestra page** calls the group both "Peninsula Symphony Youth Orchestra" and "Peninsula Youth Symphony Orchestra".
+- **Corona's home page** describes an October 12, 2024 concert as its newest; the "save the date" for March 20, 2027 is newer (page changed December 13, 2026). Its concert archive needs JavaScript and couldn't be read.
+- **Corona's sign-up site** lists a "September 2026" course, but that page failed to open, and no search returned the orchestra's /conservatory/ page.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Peninsula Symphony** — rehearsals; commitment; dues; how to join; financial aid; whether its youth orchestra runs this year, and when.
+- **Downey Symphony Orchestra** — who plays and how to join; rehearsals; commitment; dues; financial aid.
+- **Whittier Regional Symphony** — rehearsal days and times; how to join; commitment; dues; financial aid; the competition's age limits.
+- **Corona Symphony Orchestra** — the March 20 concert's time, program and price; how to join; rehearsals; commitment; dues; financial aid; the Youth Conservatory's ages, times and prices.
+
+**Checked, not written up** (four is the day's limit)
+
+- **Sea Coast Symphony** — playing: [Pops Concert June 12, 2027](https://seacoastsymphony.com/), 7:30 PM at San Juan Hills High School. Now `next`.
+- **South Coast Symphony** — playing: [its season page](https://www.southcoastsymphony.org/season) says the 2026–2027 season "is already underway"; no dated concerts on that page. Now `next`.
+- **Moorpark Symphony Orchestra** — playing: [2026–27 season](https://www.moorparksymphony.com/tickets), with concerts March 13 and May 15, 2027 still to come. Now `next`.
+- **Hollywood Philharmonic** — still `next (check activity)`: two searches found no page of its own.
+
+**How the run went.** 55 web look-ups of the 85 allowed. No permission card came up. Searches limited to the group's own site found pages that plain searches missed (Downey, Whittier, Corona, and today's activity checks). For next runs: Temecula Valley Symphony and La Mirada Symphony are first in line, then Sea Coast, South Coast and Moorpark.
