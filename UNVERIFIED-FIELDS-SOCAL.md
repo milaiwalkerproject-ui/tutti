@@ -470,3 +470,65 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 - **Hollywood Philharmonic** — still `next (check activity)`: two searches found no page of its own.
 
 **How the run went.** 55 web look-ups of the 85 allowed. No permission card came up. Searches limited to the group's own site found pages that plain searches missed (Downey, Whittier, Corona, and today's activity checks). For next runs: Temecula Valley Symphony and La Mirada Symphony are first in line, then Sea Coast, South Coast and Moorpark.
+
+### 2026-12-23 — 4 drafted, 1 on hold · waiting for Milai's "publish"
+
+**Temecula Valley Symphony** (`temecula-vs`), **La Mirada Symphony** (`la-mirada-symphony`), **Sea Coast Symphony** (`sea-coast-symphony`) and **South Coast Symphony** (`south-coast-symphony`). All four show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-23, except Sea Coast's season line, read from a copy of its home page saved on 2026-12-22, which carries that date.
+
+**The second check.** A separate Claude compared 39 facts with 21 saved pages: 37 matched, 1 was overstated and 1 was wrong, and both were changed to its wording. Checked again in the final wording: 39 of 39 matched.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `la-mirada-symphony` | Description (wrong) | "This season runs from chamber music in January" | "The rest of this season runs from…": the season opened with *The Phantom of the Opera* on October 22, 2026 |
+| `sea-coast-symphony` | Description (overstated) | "The only concert its site lists so far" | "The only upcoming concert on its home page": no other page of its site was read |
+
+- A side note, also acted on: Temecula's group line now says its 2022–23 audition page was for volunteer openings and asked new players to attend every rehearsal and concert.
+- Side notes left as they are: Temecula's ticket prices (judgment call 6) and its founding year (below).
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `temecula-vs` | Golden Bears Theater, Temecula Valley High School, 31555 Rancho Vista Road, Temecula: the first of the five halls on its Venue & Parking page. Its only address is a P.O. Box, and its rehearsal places move. | Mapcarta's page for Temecula Valley High School (33.50103, -117.11656) |
+| `la-mirada-symphony` | La Mirada Theatre for the Performing Arts, 14900 La Mirada Boulevard (the address on Cinema Treasures' page for it), where all its concerts are. Its only address is a P.O. Box. | Mapcarta's page for La Mirada Towne Center (33.89668, -118.00673) says the theatre is 860 feet west of it, so the pin is moved that far west (33.8967, -118.0096). No map page for the theatre itself came up. Worth a look on the map. |
+| `sea-coast-symphony` | San Juan Hills High School, 29211 Stallion Ridge, San Juan Capistrano (Wikipedia's address), where its only posted concert is. Its only address is a P.O. Box in Dana Point, a few miles away; the card's area says Dana Point. | Wikipedia's page for the school (33.50139, -117.62250, read as a copy saved 2026-11-23) |
+| `south-coast-symphony` | Coast Hills Auditorium, 5 Pursuit, Aliso Viejo, where its venue page says its 2026–27 concerts are | churcheslist.com's coordinates for Coast Hills Community Church, at the same address (33.552815, -117.72557) |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **South Coast Symphony is typed professional.** The queue had guessed community. Its Orchestra page says "Our professional 65-member orchestra", so tuition and financial aid are hidden, as for other professional orchestras.
+2. **The other three are typed community.** Temecula's and La Mirada's own pages call them community orchestras. Sea Coast's pages don't say whether its players are paid; community was the queue's guess.
+3. **All four are pinned where they play** (as Burbank, Downey and Corona were): none gives a street address of its own. Temecula's hall is one of five it uses.
+4. **Ages 18–99** for all four: no page gives a minimum age, and each group line says so.
+5. **Temecula's audition page is from the 2022–23 season.** Rehearsals and commitment show "Check their site" (pointing to that page); the group line says what the page said then (volunteer openings, Thursday-evening rehearsals in Temecula and Murrieta, every rehearsal and concert). Its instruments come from that page's list of openings, and the group line says so.
+6. **Temecula's ticket prices are not on the card.** Its Ticket Information page (changed October 29, 2025) lists $35 for adults, $30 for seniors and military, $20 for students under 25, and free entry for children under 12, but names no season. The concerts say "Check their site". The checker noted the prices too; showing them in words with that date would be the alternative.
+7. **Temecula's "Saturday, March 3" concert is not in the concert list** (March 3, 2027 is a Wednesday); the description mentions it and says to check the date.
+8. **Temecula's March 14 start time:** its home page prints "a5 2:00 PM" and its calendar gives none, so the card quotes it and says to check.
+9. **No soloists' names:** La Mirada's guitarist, South Coast's singers and guest conductor, and the young competition players are not named.
+10. **South Coast's Young STARS of the Future competition is not listed as a group or audition:** its page showed no text, so no ages, dates or rules were found. The March 20 concert carries its name, and the description says to check their site for how to enter. Its Koncerts for Kids (free November school concerts for fourth graders, through the schools) are in the description only.
+11. **La Mirada's May 16 concert** features winners of the MTAC Whittier Branch Concerto Competition, which another group runs; it is not listed as an audition.
+12. **The Temecula Valley Youth Symphony** (`tvys`, already live) stays its own listing; the Temecula Valley Symphony's description points to it.
+
+**Where pages are old or disagree**
+
+- **Temecula's About page** (changed December 12, 2025) says it started in 1999 as the Inland Valley Symphony, but its home page calls 2026–27 its 31st season, which would mean an earlier start. The card gives no founding year.
+- **Temecula's Venue & Parking page** (September 2025) lists five halls without saying which concert is where, and no 2027 concert names a place yet. Its events export page showed the same text as its home page.
+- **La Mirada's pages** give both 1963 and 1964 for its founding; the card says so. Its About page could only be read as a copy saved October 30, 2026; only its founding story is used.
+- **Sea Coast's home page** and **South Coast's Season page** could only be read as copies saved on 2026-12-22.
+- **South Coast's newer Venue and Young STARS pages** showed no text. Its older venue.html page has this season's hall and address. Its May 15 concert is marked "Date Change", without the earlier date.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Temecula Valley Symphony** — each concert's place, program and price; March 14's start time; the "March 3" date; rehearsals, commitment and how to join this season; dues; financial aid; the Young Artist Competition's 2027 dates and ages.
+- **La Mirada Symphony** — how to join; rehearsals; commitment; dues; financial aid.
+- **Sea Coast Symphony** — who plays and how to join; the June 12 program and ticket price; rehearsals; commitment; dues; financial aid.
+- **South Coast Symphony** — ticket prices; how players join; rehearsals; commitment; the Young STARS competition's ages, dates and rules.
+
+**Checked, not written up** (four is the day's limit)
+
+- **Orchestra Nova LA** — playing: [2027 concerts on its own site](https://www.orchnovala.org/concerts), February 20 and May 22 at Mt. Olive Lutheran Church in Santa Monica, April 10 at the Broad Stage. Its office address in Culver City looks like a mailbox. Now `next`.
+- **Tesserae Baroque** — playing: [2026–2027 concerts on its own site](https://tesseraebaroque.org/concerts/), February 13 in Pasadena, April 2 at the Colburn School's Zipper Hall, May 30 in Beverly Hills. An early-music group with no size given; check that it counts as an orchestra. Now `next`.
+- **Hollywood Philharmonic** — now `hold`: a third search found no page of its own; it appears only in the state association's member directory.
+- **Moorpark Symphony Orchestra** — not checked again (checked 2026-12-22); still `next`, first in line.
+
+**How the run went.** 56 web look-ups of the 85 allowed. **One permission card came up**, and it was withdrawn unanswered after a wait: a page opened from a search result (Wikipedia, for Temecula Valley High School) redirected from www.wikipedia.org to en.wikipedia.org, and opening the redirected address asked for permission. The pin came from Mapcarta instead. For next runs: never open an address that a redirect gives; search again for the page. Searches limited to the group's own site found every page used today. Only three `next` rows are left in Stage 1 (Moorpark, Orchestra Nova LA and Tesserae Baroque), so the next run will also sweep for new Southern California names (EXPANSION-PLAYBOOK.md §3), youth first.
