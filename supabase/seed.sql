@@ -1,6 +1,6 @@
 -- GENERATED FILE — do not edit by hand.
 -- Source: data.json   Regenerate: node scripts/sync-data.mjs
--- Dataset version 3.2.0 · metro "Southern California" · generated 2026-12-22
+-- Dataset version 3.2.0 · metro "Southern California" · generated 2026-12-23
 
 begin;
 
@@ -1412,5 +1412,95 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('corona-so', 1, 'https://coronasymphonyorchestra.org/concerts/', 'Concerts (save the date March 20, 2027 at Northpoint Church; no tickets on sale; first concert in 2008)', '2026-12-22'::date);
 insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('corona-so', 2, 'https://coronasymphonyorchestra.org/talent/orchestra/', 'Meet the Orchestra (74 musicians, 21 instrument sections)', '2026-12-22'::date);
 insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('corona-so', 3, 'https://coronasymphonyorchestra.coursestorm.com/', 'Corona Symphony Conservatory class sign-up (no ages or prices shown)', '2026-12-22'::date);
+
+-- temecula-vs — Temecula Valley Symphony
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'temecula-vs', 'Temecula Valley Symphony', 'community', 33.501, -117.1166, 'Temecula', 'Inland Empire',
+  'https://temeculavalleysymphony.org/', NULL, 'A community orchestra of about 60 players in Temecula, led by music director John Mario. Its pages say it mixes professionals and volunteer musicians, most of them from the Temecula Valley. It began as the Inland Valley Symphony, a very small community orchestra, and took its present name in 2015; 2026–27 is its 31st season. It gives four ticketed concerts a season at several halls in Temecula and Murrieta, and plays the City of Temecula''s Memorial Day and Veterans Day concerts at the Civic Center and a children''s concert in the spring. Its calendar also lists a concert on "Saturday, March 3" at 4:00 PM, tickets coming soon, but March 3, 2027 falls on a Wednesday, so check that date with them. Its About page describes a yearly Young Artist Competition, in which students audition to play a concerto movement with the orchestra; it is held in the first quarter of each year, and no 2027 dates or age limits were found. Its youth division, the Temecula Valley Youth Symphony, has its own listing.',
+  '{"status":"verified","value":"2026–27 season (its 31st)","source":"https://temeculavalleysymphony.org/","asOf":"2026-12-23"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
+  '{"status":"unverified","source":"https://temeculavalleysymphony.org/musician-login/auditions/"}'::jsonb, '{"status":"unverified","source":"https://temeculavalleysymphony.org/musician-login/auditions/"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
+  'Good fit if your family wants symphony concerts close to home in the Temecula Valley, or an accomplished adult player wants an orchestra to audition for. Younger players: see the Temecula Valley Youth Symphony.', NULL, '2026-12-23'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('temecula-vs', 0, 'Temecula Valley Symphony', 'Advanced', '{18,99}'::int[], 'One community orchestra of about 60 players, professionals and volunteers, led by John Mario. Players join by audition, but its audition page was written for the 2022–23 season (it then listed openings in strings, woodwinds, brass, percussion and harp, and Thursday-evening rehearsals at places in Temecula and Murrieta), so ask about this season: (951) 587-1536. Its pages give no minimum age.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('temecula-vs', 0, '2027-02-05'::date, 'Concert (details to come)', NULL, 'Friday. Its calendar lists the date, but no time, place or program yet.', '{"status":"unverified","source":"https://temeculavalleysymphony.org/buy-tickets-2/ticket-information/"}'::jsonb, 'https://temeculavalleysymphony.org/buy-tickets-2/calendar/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('temecula-vs', 1, '2027-03-14'::date, 'Concert (details to come)', NULL, 'Sunday. Its home page gives the time as "a5 2:00 PM", so check the start time with them; no place or program is posted yet.', '{"status":"unverified","source":"https://temeculavalleysymphony.org/buy-tickets-2/ticket-information/"}'::jsonb, 'https://temeculavalleysymphony.org/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('temecula-vs', 2, '2027-05-16'::date, 'Season Finale', NULL, 'Sunday, 4:00 PM. No place or program is posted yet.', '{"status":"unverified","source":"https://temeculavalleysymphony.org/buy-tickets-2/ticket-information/"}'::jsonb, 'https://temeculavalleysymphony.org/buy-tickets-2/calendar/');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('temecula-vs', 0, 'https://temeculavalleysymphony.org/', 'Temecula Valley Symphony home (31st season, 2026–27 concert dates; page changed December 17, 2026)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('temecula-vs', 1, 'https://temeculavalleysymphony.org/buy-tickets-2/calendar/', 'Calendar of Concerts & Events (2027 dates)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('temecula-vs', 2, 'https://temeculavalleysymphony.org/?action=export_events&ai1ec_cat_ids=6&controller=ai1ec_exporter_controller&plugin=all-in-one-event-calendar&xml=true', 'Events export (showed the same 2027 dates as the home page)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('temecula-vs', 3, 'https://temeculavalleysymphony.org/about/', 'About (history; about 60 members; four ticketed concerts a season; page changed December 12, 2025)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('temecula-vs', 4, 'https://temeculavalleysymphony.org/buy-tickets-2/venue-parking-information/', 'Venue & Parking Information (five halls in Temecula and Murrieta; page changed September 20, 2025)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('temecula-vs', 5, 'https://temeculavalleysymphony.org/buy-tickets-2/ticket-information/', 'Ticket Information (prices on a page changed October 29, 2025, not tied to this season)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('temecula-vs', 6, 'https://temeculavalleysymphony.org/musician-login/auditions/', 'Auditions (written for the 2022–23 season)', '2026-12-23'::date);
+
+-- la-mirada-symphony — La Mirada Symphony
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'la-mirada-symphony', 'La Mirada Symphony', 'community', 33.8967, -118.0096, 'La Mirada', 'Greater Los Angeles',
+  'https://www.lamiradasymphony.com/', NULL, 'A community orchestra led by conductor Alan Mautner that gives free concerts at the La Mirada Theatre for the Performing Arts, where no tickets are needed; the rest of this season''s are on Sunday afternoons at 3:00 PM. Local pianist Blanche Nissim founded it in the early 1960s with volunteer musicians at La Mirada High School (its pages give both 1963 and 1964). This season runs from chamber music in January to Beethoven''s Ninth Symphony in May, when winners of the MTAC Whittier Branch Concerto Competition also perform. Its pages don''t say how players join; audition questions go through its Contact page.',
+  '{"status":"verified","value":"2026–27 season","source":"https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/","asOf":"2026-12-23"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
+  '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
+  'Good fit if your family wants free Sunday-afternoon orchestra concerts close to home, with no tickets to book.', NULL, '2026-12-23'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('la-mirada-symphony', 0, 'La Mirada Symphony', 'Intermediate', '{18,99}'::int[], 'One community orchestra, led by Alan Mautner; its roster lists strings, winds, brass, percussion, harp, and organ and celeste. Its pages don''t say how players join or give a minimum age; ask through its Contact page.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('la-mirada-symphony', 0, '2027-01-24'::date, 'An Afternoon of Chamber Music', 'La Mirada Theatre for the Performing Arts', 'Duos, trios, quartets and other small ensembles. 3:00 PM. Free.', '{"status":"verified","value":0,"source":"https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/","asOf":"2026-12-23"}'::jsonb, 'https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('la-mirada-symphony', 1, '2027-03-14'::date, 'Sketches of Spain', 'La Mirada Theatre for the Performing Arts', 'Works by Glinka, Granados, Bizet, Chabrier, Rodrigo and Rimsky-Korsakov, with a guitar soloist in Rodrigo''s Concierto de Aranjuez. 3:00 PM. Free.', '{"status":"verified","value":0,"source":"https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/","asOf":"2026-12-23"}'::jsonb, 'https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('la-mirada-symphony', 2, '2027-05-16'::date, 'Ode to Joy', 'La Mirada Theatre for the Performing Arts', 'Mozart''s Magic Flute overture, performances by winners of the MTAC Whittier Branch Concerto Competition, and Beethoven''s Ninth Symphony. 3:00 PM. Free.', '{"status":"verified","value":0,"source":"https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/","asOf":"2026-12-23"}'::jsonb, 'https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('la-mirada-symphony', 0, 'https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/', 'La Mirada Symphony 2026–2027 Season (free concerts and programs)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('la-mirada-symphony', 1, 'https://www.lamiradasymphony.com/', 'La Mirada Symphony home (free, no tickets required; page changed November 25, 2026)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('la-mirada-symphony', 2, 'https://www.lamiradasymphony.com/about-la-mirada-symphony/', 'About the La Mirada Symphony (its history; read as a copy saved October 30, 2026)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('la-mirada-symphony', 3, 'https://www.lamiradasymphony.com/meet-the-orchestra/', 'Meet the Orchestra (roster by section)', '2026-12-23'::date);
+
+-- sea-coast-symphony — Sea Coast Symphony
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'sea-coast-symphony', 'Sea Coast Symphony', 'community', 33.5014, -117.6225, 'Dana Point', 'Orange County',
+  'https://seacoastsymphony.com/', NULL, 'A Dana Point nonprofit, led by music and artistic director Dean Anderson, that presents orchestra concerts and art displays for Dana Point and nearby towns. It has been a nonprofit since 2013. The only concert its site lists so far is a Pops Concert on June 12, 2027 at San Juan Hills High School, and tickets aren''t on sale yet. Its pages don''t say who plays in it or how to join.',
+  '{"status":"verified","value":"Next posted concert: June 12, 2027 (tickets available soon)","source":"https://seacoastsymphony.com/","asOf":"2026-12-22"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
+  '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
+  'Good fit if your family wants an evening pops concert with an orchestra in south Orange County.', NULL, '2026-12-23'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('sea-coast-symphony', 0, 'Sea Coast Symphony', 'Intermediate', '{18,99}'::int[], 'One orchestra, led by Dean Anderson. Its pages don''t say who plays in it or how to join, and give no minimum age; ask them: 949-542-6282.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('sea-coast-symphony', 0, '2027-06-12'::date, 'Pops Concert', 'San Juan Hills High School', '7:30 PM. Program not posted yet; tickets available soon.', '{"status":"unverified","source":"https://seacoastsymphony.com/"}'::jsonb, 'https://seacoastsymphony.com/');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('sea-coast-symphony', 0, 'https://seacoastsymphony.com/', 'Sea Coast Symphony home (June 12, 2027 Pops Concert; read as a copy saved December 22, 2026)', '2026-12-23'::date);
+
+-- south-coast-symphony — South Coast Symphony
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'south-coast-symphony', 'South Coast Symphony', 'professional', 33.5528, -117.7256, 'Aliso Viejo', 'Orange County',
+  'https://southcoastsymphony.org/', NULL, 'A professional orchestra of 65 musicians that calls itself "The Unstuffy Symphony", led by music director and conductor Barry Silverman. Founded in 1996, it plays everything from classics and opera to Broadway and pops for south and central Orange County. 2026–27 is its 30th-anniversary season, and its subscription concerts are at the Coast Hills Auditorium, 5 Pursuit, Aliso Viejo, where parking is free. Its March 20 concert is "Young STARS of the Future", which it calls the premiere competition for Orange County; check their site for the competition''s ages and how to enter. Each November its free school-day Koncerts for Kids bring fourth graders from the Tustin, Capistrano and Saddleback school districts and from private schools, on free buses, and two young performers chosen from that competition play there too.',
+  '{"status":"verified","value":"2026–27 season (its 30th anniversary)","source":"https://southcoastsymphony.org/","asOf":"2026-12-23"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
+  '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
+  'Good fit if your family wants relaxed Saturday-evening orchestra concerts in south Orange County, from classics to Broadway, or your young musician would like to hear the Young STARS of the Future concert.', NULL, '2026-12-23'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('south-coast-symphony', 0, 'South Coast Symphony', 'Professional', '{18,99}'::int[], 'A professional orchestra of 65 musicians, led by Barry Silverman; its roster runs from strings, woodwinds and brass to timpani, percussion, keyboards, harp, and guitar and banjo. Its pages don''t say how players join or give a minimum age.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('south-coast-symphony', 0, '2027-03-20'::date, 'Young STARS of the Future - The Premiere Competition for the OC', 'Coast Hills Auditorium', 'Saturday, 7:00 PM, with a guest conductor. Tickets on its website or from its box office, (714) 731-8079.', '{"status":"unverified","source":"https://southcoastsymphony.org/"}'::jsonb, 'https://southcoastsymphony.org/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('south-coast-symphony', 1, '2027-05-15'::date, 'An Evening of Broadway & Opera Favorites', 'Coast Hills Auditorium', 'Saturday, 7:00 PM, with a soprano and two bass-baritone singers. Its page marks this date as a change, so check it before you go.', '{"status":"unverified","source":"https://southcoastsymphony.org/"}'::jsonb, 'https://southcoastsymphony.org/');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('south-coast-symphony', 0, 'https://southcoastsymphony.org/', 'South Coast Symphony home (30th-anniversary 2026–27 season; March 20 and May 15, 2027 concerts)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('south-coast-symphony', 1, 'https://southcoastsymphony.org/about', 'About the Symphony (founded 1996; 65 members)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('south-coast-symphony', 2, 'https://www.southcoastsymphony.org/orchestra', 'Meet the Orchestra (professional, 65 members; roster by section)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('south-coast-symphony', 3, 'https://southcoastsymphony.org/venue.html', 'Venue page (2026–27 concerts at Coast Hills Auditorium, 5 Pursuit, Aliso Viejo; free parking)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('south-coast-symphony', 4, 'https://www.southcoastsymphony.org/koncerts-for-kids', 'Koncerts for Kids (free November school concerts for fourth graders; the page gives no year)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('south-coast-symphony', 5, 'https://www.southcoastsymphony.org/season', 'Season Tickets (2026–27 subscriptions closed, season underway; read as a copy saved December 22, 2026)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('south-coast-symphony', 6, 'https://www.southcoastsymphony.org/plan-your-visit', 'Plan Your Visit (visitor guide; no dates)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('south-coast-symphony', 7, 'https://www.southcoastsymphony.org/venue', 'Venue (newer version; its text didn''t load, so nothing could be read)', '2026-12-23'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('south-coast-symphony', 8, 'https://southcoastsymphony.org/young-stars', 'Young STARS of the Future (its text didn''t load, so nothing could be read)', '2026-12-23'::date);
 
 commit;
