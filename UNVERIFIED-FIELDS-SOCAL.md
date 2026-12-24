@@ -532,3 +532,63 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 - **Moorpark Symphony Orchestra** — not checked again (checked 2026-12-22); still `next`, first in line.
 
 **How the run went.** 56 web look-ups of the 85 allowed. **One permission card came up**, and it was withdrawn unanswered after a wait: a page opened from a search result (Wikipedia, for Temecula Valley High School) redirected from www.wikipedia.org to en.wikipedia.org, and opening the redirected address asked for permission. The pin came from Mapcarta instead. For next runs: never open an address that a redirect gives; search again for the page. Searches limited to the group's own site found every page used today. Only three `next` rows are left in Stage 1 (Moorpark, Orchestra Nova LA and Tesserae Baroque), so the next run will also sweep for new Southern California names (EXPANSION-PLAYBOOK.md §3), youth first.
+
+### 2026-12-24 — 3 drafted, 0 on hold · waiting for Milai's "publish"
+
+**Moorpark Symphony Orchestra** (`moorpark-so`), **Orchestra Nova LA** (`orchestra-nova-la`) and **Tesserae Baroque** (`tesserae-baroque`), the last three `next` rows in Stage 1. All three show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-24. Orchestra Nova LA's and Tesserae's concerts pages could only be read as copies saved on 2026-12-23; their concerts come from those pages, but no verified fact rests on them (their home pages, read today, list the same concerts).
+
+**The second check.** A separate Claude compared 33 facts with 13 saved pages: 27 matched and 6 were overstated, and all 6 were changed. A second look at the new wording found 4 more overstated (two group lines no longer said that no page gives a minimum age), and both lines were changed. A last look, after the guest performers' names came off (judgment call 9): 33 of 33 matched.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `moorpark-so` | Description | "Its recent concerts were at Moorpark Presbyterian Church (September 2025) and Walnut Canyon Auditorium (December 2024)" | "Event pages from earlier seasons list concerts at…": its October and December 2026 concerts came later, and no page says where they were |
+| `moorpark-so` | Description and the orchestra's line (2 facts) | "Its pages don't say who plays in it or how to join" | "Check their site for who plays in it and how to join": its Members and Musicians pages weren't opened. The orchestra's line now also says that its home, concerts and event pages give no minimum age (second look) |
+| `orchestra-nova-la` | How to join | "To ask for an audition, email…" | "To ask about joining, email…", with the page's own words: "Auditions may be requested on occasion" |
+| `orchestra-nova-la` | The orchestra's line | "its volunteer musicians include youth" | "its mission is to support volunteer musicians, 'including youth'" |
+| `tesserae-baroque` | Kind of group and place | Beverly Hills | Los Angeles: its pages call it "a Baroque ensemble in Los Angeles"; Beverly Hills is one of its halls (the pin stays there, below) |
+| `tesserae-baroque` | The ensemble's line | "Its pages don't say how players join or give a minimum age" | "Its home, concerts, contact and musicians pages give no minimum age; check their site for how players join": its About page wasn't opened (second look) |
+
+- Also cut for the same reason: Tesserae's description no longer says "Its pages don't give ticket prices"; each of its concerts says "Check their site" for the price.
+- Side notes left as they are: Orchestra Nova LA's About page speaks of "affordable concerts" while its home page says "free" (the card says "Its home page calls its concerts free; check their site for tickets"); its mission mentions youth, but the card shows 18–99 and says to ask about a teen (judgment call 8); Tesserae's annual fundraiser, March 20, 2027 in South Pasadena with details to come, isn't listed as a concert; Moorpark's October 3 and December 12, 2026 concerts have passed, and no page says where they were.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `moorpark-so` | Moorpark Presbyterian Church, 13950 Peach Hill Rd, Moorpark, where its newest concert with a place on its pages was (September 27, 2025). Its only address is a mailing address with a suite number in Camarillo (340 Rosewood Ave, Suite J), and its 2027 concerts have no place yet. | churcheslist.com's coordinates for that address (34.271927, -118.867529) |
+| `orchestra-nova-la` | Village Church, 343 South Church Lane, Los Angeles, where its Join page says it rehearses. Its office address in Culver City has a unit number (Unit 766), and its concerts are in Santa Monica. | devout.org's page for Village Church-Westwood Lutheran at that address. The page doesn't label coordinates; these are the destination in its "Get directions" link (34.0675157, -118.4627575). No Mapcarta page came up for the church. Worth a look on the map. |
+| `tesserae-baroque` | All Saints' Episcopal Church, Beverly Hills, where two of its 2026–27 concerts are (November 22 and May 30) | Mapcarta's page for All Saints Episcopal Church, which puts it near Beverly Hills and Rodeo Drive (34.07084, -118.40591). The page gives no street address. |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **Orchestra Nova LA is typed community.** The queue had guessed professional. Its About page calls it a community orchestra of volunteer and emerging professional musicians, so its card shows dues (no membership fee; a yearly tax-deductible donation is expected) and financial aid ("Check their site").
+2. **Moorpark is typed community** ("Your Community Orchestra", says its home page). **Tesserae is typed professional,** the queue's guess: its pages don't say whether its players are paid.
+3. **Tesserae Baroque counts as an orchestra.** Its pages call it a Baroque ensemble; its 2023–24 musicians page lists 17 players, and this season runs from Bach's Musical Offering, for a few players, to Monteverdi's 1610 Vespers. Same call as Bach Collegium San Diego (2026-12-21). Milai can drop it.
+4. **Tesserae is pinned where it plays, not at its contact address.** Its Contact page gives a street address in Altadena, with nothing to say that it rehearses or plays there, so a pin there could send a family to the wrong place. This season its halls are in Beverly Hills (two concerts), Pasadena and downtown Los Angeles.
+5. **Moorpark's pin is a church from last season,** as Burbank's was a hall from its March 2026 concert: no page gives a 2026–27 place, and its only address is a mailing address in Camarillo. Its description names both halls from earlier seasons. Its area says Moorpark (the queue had Camarillo).
+6. **Moorpark's ticket price shows "From $10"** on both 2027 concerts: its concerts page lists, with this season's dates, adults $20, seniors 65 and over and military or first responders $15, students with ID $10, and children 12 and under free. Each concert's line gives the whole list, as for Channel Islands, where kids also get in free. Its September 2025 event page had lower prices (adults $15, students 13–18 $5).
+7. **Orchestra Nova LA's audition line** shows "Dates: check their site": its Join page lists openings for viola, double bass, bass clarinet, oboe, English horn and harp and says "Auditions may be requested on occasion", with no dates. Its Instruments row is empty, because its pages name only the openings (as for the Southern California Philharmonic, Milai's open question from 2026-12-18).
+8. **Ages 18–99 for all three:** no page read gives a minimum age, and each card says so. Orchestra Nova LA's card says to ask about a teen, as Orchestra Santa Monica's does.
+9. **No guest performers' names,** as on the drafts of 2026-12-22 and 2026-12-23: Orchestra Nova LA's two singers and the host of its April concert, and Tesserae's two guest directors, aren't named (Tesserae's April title is shortened to "Music worth 1000 words" for that reason). Music directors and founders are named, as on other cards.
+10. **Moorpark's two concerts** are listed as "Concert (details to come)", as for Corona and Temecula.
+
+**Where pages are old or disagree**
+
+- **Moorpark's home page** has nothing newer than June 2026; its newest news post is from March 2024 and its poster gallery ends in 2025. Its concerts and Concert Program pages carry the 2026–27 dates, and its concerts page says "No events at the moment" where events would be listed.
+- **Moorpark's two event pages** used for the pin are from September 2025 and December 2024.
+- **Orchestra Nova LA's ticket links** all lead to a page named "inactive-tickets", and its April 10 program is "TBA".
+- **Tesserae's Contact and 2023–24 musicians pages** are older (© 2025; a 2023–24 roster). Only its address, founders and roster size come from them.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Moorpark Symphony Orchestra** — times, places and programs of the March 13 and May 15 concerts; who plays and how to join; rehearsals; commitment; dues; financial aid.
+- **Orchestra Nova LA** — ticket prices, or whether tickets are needed; audition dates; financial aid.
+- **Tesserae Baroque** — ticket prices; how players join; rehearsals; commitment.
+
+**The sweep for new Southern California names** (Stage 1's `next` rows ran out today; `EXPANSION-PLAYBOOK.md` §3, youth first). Twelve new rows, 44 to 55 in the queue:
+
+- **Activity-checked:** **Los Angeles Youth Philharmonic** (`next`: 2026–27 auditions on its own site, grades 5–12 and college students. It charges a $100 application fee and $450 per concert and takes players from anywhere, so the write-up should find out whether it is a standing orchestra or concerts players pay to join). **New Hope Orange County Orchestra** (a free, no-audition string orchestra for kids at New Hope Presbyterian Church in Anaheim; news stories from December 2024 give ages 9 to 20; no dated 2026–27 page yet). **Harmony Project** (free summer 2026 camps in Los Angeles; check that it runs an orchestra). **Jr. Philharmonic Orchestra of California** (its audition page couldn't be read).
+- **Names only, not yet checked:** LA Sinfonietta Junior & Youth Orchestra; from El Sistema USA's member list (May 2024), Angelica Center for Arts and Music, Watts Willowbrook Conservatory, Global Arts Corporation, the City of Oxnard's program, MUSICA! (Riverside) and Renaissance Institute of Music (Oceanside); and the Orchestra Collective of Orange County (community or professional; events in April 2026). The list's "Glendale Youth Symphony" is probably the Glendale Youth Orchestra already listed; its Riverside Arts Academy, San Diego Youth Symphony and YOLA are listed too.
+- **Searched, nothing new:** youth orchestras in Los Angeles, Orange County, San Diego County, the Inland Empire and Ventura County, the South Bay and Long Beach, north San Diego County, and El Sistema programs in Oxnard; fsyo.org turned out to be Florida's youth orchestras. **Not swept yet:** college orchestras that take community players, county arts council lists and school-district music pages.
+
+**How the run went.** 64 web look-ups of the 85 allowed. **One permission card came up, by mistake:** a news article's address was typed with an extra word ("open-to-all" instead of "open-all") instead of being copied from the search result. It was withdrawn unanswered after about five minutes; nothing else waited on it, and the page opened at once from its exact address after a new search. For next runs: copy every address exactly as the search gives it. One page (the Jr. Philharmonic's) sent the reader from https back to http; that redirect wasn't followed. Searches limited to the group's own site again found every page used for the three write-ups. Next in line: Los Angeles Youth Philharmonic, then the `next (check activity)` rows, youth first.
