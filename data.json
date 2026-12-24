@@ -8747,7 +8747,7 @@
           "date": "2027-02-20",
           "title": "A Night at the Opera",
           "venue": "Mt. Olive Lutheran Church, 1343 Ocean Park Blvd, Santa Monica",
-          "program": "Music by Puccini, Dvořák, Rossini, Verdi and more, with soprano Mariah Schaumberg and tenor Lwazi Hlati. Saturday, 7:30 PM. Its home page calls its concerts free; check their site for tickets.",
+          "program": "Music by Puccini, Dvořák, Rossini, Verdi and more, with a soprano and a tenor as soloists. Saturday, 7:30 PM. Its home page calls its concerts free; check their site for tickets.",
           "from": {
             "status": "unverified",
             "source": "https://www.orchnovala.org/concerts"
@@ -8758,7 +8758,7 @@
           "date": "2027-04-10",
           "title": "Symphony on Shuffle: Cupid's Playlist",
           "venue": "The Eli and Edythe Broad Stage, Santa Monica Performing Arts Center, 1310 11th St, Santa Monica",
-          "program": "Hosted by Rich Capparela; the program is still to be announced. Saturday, 7:30 PM. Its home page calls its concerts free; check their site for tickets.",
+          "program": "The program is still to be announced. Saturday, 7:30 PM. Its home page calls its concerts free; check their site for tickets.",
           "from": {
             "status": "unverified",
             "source": "https://www.orchnovala.org/concerts"
@@ -8832,7 +8832,7 @@
       "metro": "Greater Los Angeles",
       "website": "https://tesseraebaroque.org/",
       "applyUrl": null,
-      "blurb": "A Baroque ensemble in Los Angeles, in its 15th season in 2026–27. Violinist Susan Feldman and cellist Leif Woodward are its founding members, and its 2023–24 musicians page lists 17 players. The concerts still to come this season are Bach's Musical Offering on February 13 at Trinity Lutheran Church in Pasadena; a concert with the Colburn Baroque Ensemble, led by guest director Shunske Sato, on April 2 at the Colburn School's Zipper Hall; and Monteverdi's 1610 Vespers on May 30, 2027 at All Saints' Episcopal Church in Beverly Hills. Its contact address is in Altadena.",
+      "blurb": "A Baroque ensemble in Los Angeles, in its 15th season in 2026–27. Violinist Susan Feldman and cellist Leif Woodward are its founding members, and its 2023–24 musicians page lists 17 players. The concerts still to come this season are Bach's Musical Offering on February 13 at Trinity Lutheran Church in Pasadena; a concert with the Colburn Baroque Ensemble on April 2 at the Colburn School's Zipper Hall; and Monteverdi's 1610 Vespers on May 30, 2027 at All Saints' Episcopal Church in Beverly Hills. Its contact address is in Altadena.",
       "season": {
         "status": "verified",
         "value": "2026–27, its 15th season",
@@ -8883,9 +8883,9 @@
         },
         {
           "date": "2027-04-02",
-          "title": "Music worth 1000 words: Shunske Sato directs Tesserae & Colburn Baroque Ensemble",
+          "title": "Music worth 1000 words",
           "venue": "Zipper Hall, The Colburn School",
-          "program": "Guest director Shunske Sato leads Tesserae and the Colburn Baroque Ensemble, the third time Tesserae and Colburn have worked together. Friday, 7:00 PM.",
+          "program": "A guest director leads Tesserae and the Colburn Baroque Ensemble, the third time Tesserae and Colburn have worked together. Friday, 7:00 PM.",
           "from": {
             "status": "unverified",
             "source": "https://tesseraebaroque.org/concerts/"
@@ -8896,7 +8896,7 @@
           "date": "2027-05-30",
           "title": "Monteverdi's 1610 Vespers",
           "venue": "All Saints' Episcopal Church, Beverly Hills",
-          "program": "Monteverdi's Vespers of 1610, with guest director Avi Stein. Sunday, 5:00 PM.",
+          "program": "Monteverdi's Vespers of 1610, with a guest director. Sunday, 5:00 PM.",
           "from": {
             "status": "unverified",
             "source": "https://tesseraebaroque.org/concerts/"
