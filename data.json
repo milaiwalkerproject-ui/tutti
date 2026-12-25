@@ -1,7 +1,7 @@
 {
   "version": "3.2.0",
   "metro": "Southern California",
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-25",
   "organizations": [
     {
       "id": "yola",
@@ -6674,6 +6674,2392 @@
       ],
       "lastVerified": "2026-12-17",
       "listingStatus": "published",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "orchestra-santa-monica",
+      "name": "Orchestra Santa Monica",
+      "type": "community",
+      "lat": 34.0222,
+      "lng": -118.49,
+      "area": "Santa Monica",
+      "metro": "Greater Los Angeles",
+      "website": "https://orchestrasantamonica.org/",
+      "applyUrl": "https://orchestrasantamonica.org/auditions/",
+      "blurb": "A Santa Monica symphony orchestra founded in 2012, with 50 to 70+ musicians depending on the music, led by music director Roger Kalia (chosen in 2018). Its concerts have been free to all since fall 2022, and in recent seasons all of them have been at the Broad Stage (Santa Monica College Performing Arts Center). Advanced non-professional (non-union) players can audition for volunteer seats.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season",
+        "source": "https://orchestrasantamonica.org/2026-2027-season/",
+        "asOf": "2026-12-18"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified",
+        "source": "https://orchestrasantamonica.org/auditions/"
+      },
+      "goodFit": "Good fit if you're an advanced non-professional player looking for a volunteer seat in a full symphony orchestra, or a family that wants free orchestra concerts in Santa Monica.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Orchestra Santa Monica",
+          "level": "Advanced",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "One symphony orchestra of 50 to 70+ musicians, led by music director Roger Kalia. Its volunteer seats are for advanced non-professional (non-union) players. The site doesn't give a minimum age, so ask them if your teen is interested."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-01-10",
+          "title": "Mozart & Beethoven 9",
+          "venue": "Eli and Edythe Broad Stage, Santa Monica College Performing Arts Center, 1310 11th St, Santa Monica",
+          "program": "Mozart Concerto for Two Pianos No. 10 (Eva Schaumkell and Vijay Venkatesh) and Beethoven Symphony No. 9, \"Choral\", with four vocal soloists and the SoCAL Chorale; Roger Kalia conducts. Sunday, 7:00 PM. Tickets are free; reserve them on Eventbrite.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://orchestrasantamonica.org/event/mozart-beethoven-9/",
+            "asOf": "2026-12-18"
+          },
+          "source": "https://orchestrasantamonica.org/event/mozart-beethoven-9/"
+        },
+        {
+          "date": "2027-06-26",
+          "title": "Walton & Stefan Jackiw",
+          "venue": "Eli and Edythe Broad Stage, Santa Monica College Performing Arts Center, 1310 11th St, Santa Monica",
+          "program": "Season finale: Walton Symphony No. 1 and Barber Violin Concerto with Stefan Jackiw, plus short pieces by Morricone and Gade; Roger Kalia conducts. Saturday, 7:30 PM. Free tickets go up on Eventbrite about 6 weeks before.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://orchestrasantamonica.org/event/walton-stefan-jackiw/",
+            "asOf": "2026-12-18"
+          },
+          "source": "https://orchestrasantamonica.org/event/walton-stefan-jackiw/"
+        }
+      ],
+      "auditions": [
+        {
+          "level": "Advanced",
+          "instruments": "Advanced non-professional (non-union) players",
+          "window": {
+            "status": "unverified",
+            "source": "https://orchestrasantamonica.org/auditions/"
+          },
+          "status": "upcoming",
+          "ages": [
+            18,
+            99
+          ],
+          "note": "For volunteer seats. Send a résumé of your musical background, including orchestra experience, through the site's contact form, addressed to the conductor. If the music director wants to hear you, you prepare two orchestra excerpts they choose and a solo piece. When no seats are open, qualified players go on the substitute list. No audition dates or fees are posted, and the page was last updated in July 2025.",
+          "source": "https://orchestrasantamonica.org/auditions/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://orchestrasantamonica.org/2026-2027-season/",
+          "label": "2026–2027 Season (concerts January 10 and June 26, 2027)",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://orchestrasantamonica.org/event/mozart-beethoven-9/",
+          "label": "Mozart & Beethoven 9, January 10, 2027 (time, place, program, free tickets)",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://orchestrasantamonica.org/event/walton-stefan-jackiw/",
+          "label": "Walton & Stefan Jackiw, June 26, 2027 (season finale)",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://orchestrasantamonica.org/auditions/",
+          "label": "Openings (volunteer seats for advanced non-professional players)",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://orchestrasantamonica.org/osm-mission-and-background/",
+          "label": "Mission & Background (founded 2012; 50 to 70+ musicians; free concerts since fall 2022)",
+          "retrievedAt": "2026-12-18"
+        }
+      ],
+      "lastVerified": "2026-12-18",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "sm-symphony",
+      "name": "Santa Monica Symphony",
+      "type": "community",
+      "lat": 34.012,
+      "lng": -118.4867,
+      "area": "Santa Monica",
+      "metro": "Greater Los Angeles",
+      "website": "https://www.smsymphony.org/",
+      "applyUrl": "https://www.smsymphony.org/auditions/",
+      "blurb": "A Santa Monica community orchestra founded in 1945, now in its 82nd season of free concerts (five a year). The three still to come this season, in 2027, are at Barnum Hall and the JAMS Performing Arts Center. It calls itself a hybrid community orchestra, and its audition page welcomes volunteer musicians of all ages and backgrounds, all year.",
+      "season": {
+        "status": "verified",
+        "value": "82nd season",
+        "source": "https://www.smsymphony.org/",
+        "asOf": "2026-12-18"
+      },
+      "ages": [
+        5,
+        99
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion",
+        "Harp"
+      ],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified",
+        "source": "https://www.smsymphony.org/auditions/"
+      },
+      "goodFit": "Good fit if you play an orchestra instrument and want a volunteer community orchestra in Santa Monica, or a family looking for free Saturday concerts.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Santa Monica Symphony",
+          "level": "Intermediate",
+          "ages": [
+            5,
+            99
+          ],
+          "desc": "One volunteer community orchestra with strings, woodwinds, brass, percussion and harp. Its audition page welcomes musicians \"of all ages and backgrounds\" and gives no minimum age or playing level, so ask them before a younger child applies."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-01-16",
+          "title": "Voices of Justice",
+          "venue": "Barnum Hall, 600 Olympic Blvd, Santa Monica",
+          "program": "In honor of Rev. Dr. Martin Luther King Jr.: Damien Geter's Justice Symphony and I Said What I Said, and Florence Price's Andante moderato for strings, with soprano Julia Sapeta and the Azusa Pacific University Chamber Singers; Pola Benke conducts. Saturday, 3:00 PM (doors open 2:00). Free; seats are first come, first served.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.smsymphony.org/event/voices-of-justice-mlk-concert/",
+            "asOf": "2026-12-18"
+          },
+          "source": "https://www.smsymphony.org/event/voices-of-justice-mlk-concert/"
+        },
+        {
+          "date": "2027-03-20",
+          "title": "Voices in Dialogue",
+          "venue": "JAMS Performing Arts Center, 1630 Pearl St., Santa Monica",
+          "program": "Beethoven Symphony No. 2 and his Concerto for Violin, Cello and Piano, with Trio Azura. Saturday, 7:00 PM (doors open 6:00). Free; seats are first come, first served, and street parking may fill quickly.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.smsymphony.org/event/voices-in-dialogue-and-celebration/",
+            "asOf": "2026-12-18"
+          },
+          "source": "https://www.smsymphony.org/event/voices-in-dialogue-and-celebration/"
+        },
+        {
+          "date": "2027-05-15",
+          "title": "Voices of Hollywood",
+          "venue": "Barnum Hall, 600 Olympic Blvd, Santa Monica",
+          "program": "The season's final concert, of film music: Korngold Violin Concerto with Alena Hove, The Wizard of Oz suite, The Magnificent Seven, Out of Africa and more. Saturday, 7:00 PM (doors open 6:00). Free; seats are first come, first served.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.smsymphony.org/event/voices-of-hollywood/",
+            "asOf": "2026-12-18"
+          },
+          "source": "https://www.smsymphony.org/event/voices-of-hollywood/"
+        }
+      ],
+      "auditions": [
+        {
+          "level": "Intermediate",
+          "instruments": "Volunteer musicians of all ages and backgrounds",
+          "window": {
+            "status": "verified",
+            "value": "Open throughout the year",
+            "source": "https://www.smsymphony.org/auditions/",
+            "asOf": "2026-12-09"
+          },
+          "status": "rolling",
+          "ages": [
+            5,
+            99
+          ],
+          "note": "Upload a video of two contrasting pieces (a concerto, another solo piece or orchestra excerpts) and email the link with a short bio to Auditions@SMSymphony.org. No fee is mentioned.",
+          "source": "https://www.smsymphony.org/auditions/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.smsymphony.org/",
+          "label": "Santa Monica Symphony home (82nd season of free concerts; founded 1945; 2027 concerts)",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.smsymphony.org/orchestra/",
+          "label": "Orchestra (a community symphony orchestra; its sections; link to auditions)",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.smsymphony.org/auditions/",
+          "label": "Auditions (open throughout the year; read as a copy saved December 9, 2026)",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.smsymphony.org/orchestra-section/our-venues/",
+          "label": "Our Venues (JAMS Performing Arts Center, 1630 Pearl St.)",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.smsymphony.org/contact/",
+          "label": "Contact (mailing address is a P.O. Box)",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.smsymphony.org/event/voices-of-justice-mlk-concert/",
+          "label": "Voices of Justice, January 16, 2027",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.smsymphony.org/event/voices-in-dialogue-and-celebration/",
+          "label": "Voices in Dialogue, March 20, 2027",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.smsymphony.org/event/voices-of-hollywood/",
+          "label": "Voices of Hollywood, May 15, 2027 (season finale)",
+          "retrievedAt": "2026-12-18"
+        }
+      ],
+      "lastVerified": "2026-12-18",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "socal-phil",
+      "name": "Southern California Philharmonic",
+      "type": "community",
+      "lat": 33.7493,
+      "lng": -117.8065,
+      "area": "Tustin",
+      "metro": "Orange County",
+      "website": "https://www.socalphil.org/",
+      "applyUrl": "https://www.socalphil.org/auditions",
+      "blurb": "A volunteer community orchestra rooted in Orange County, with about 60 regular members: students as young as 13 play next to lifelong musicians in their 90s. It began in 2003 in Yorba Linda as a small group of amateur musicians. Concerts are free (it suggests a $20 donation) at St. Paul's Episcopal Church in Tustin, and its yearly Young Artists Solo Competition puts young soloists in its spring concerts.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27: its 23rd Young Artists Solo Competition, with concerts February to June 2027",
+        "source": "https://www.socalphil.org/young-artists",
+        "asOf": "2026-12-18"
+      },
+      "ages": [
+        5,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "verified",
+        "value": "Monday evenings 7:00–9:45 PM in Costa Mesa (the page doesn't name the place); dress rehearsals and concerts are in Tustin",
+        "source": "https://www.socalphil.org/auditions",
+        "asOf": "2026-12-18"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified",
+        "source": "https://www.socalphil.org/auditions"
+      },
+      "goodFit": "Good fit if you or your teen play strings or percussion and want a volunteer orchestra in Orange County, or if your child is a young soloist hoping to perform with an orchestra.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Southern California Philharmonic",
+          "level": "Intermediate",
+          "ages": [
+            13,
+            99
+          ],
+          "desc": "One full volunteer orchestra of about 60 regular members, led by music director Branden Muresan; only the conductor and concertmaster are paid. Students as young as 13 play in it, but no minimum age is posted. Its audition page lists openings for strings and percussion, so ask about other instruments."
+        },
+        {
+          "name": "Young Artists Solo Competition soloists",
+          "level": "Advanced",
+          "ages": [
+            5,
+            29
+          ],
+          "desc": "Not a group to join: young soloists compete each year for a scholarship and a solo in its spring concerts. Divisions: Prodigy (13 and under), Artiste (14–18) and Virtuoso (19–29). Its home page says competitors have been as young as 5."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-02-26",
+          "title": "Young Artists concert: instrumental winners",
+          "venue": "St. Paul's Episcopal Church, 1221 Wass Street, Tustin",
+          "program": "Winners of the 2026–27 Young Artists Solo Competition, instrumental division. Friday, 7:30 PM. Repeats Sat Feb 27 at 7:30 PM. Free with a ticket (paper tickets at the door); a $20 donation is suggested. Its concerts page says more details are coming soon.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.socalphil.org/tickets",
+            "asOf": "2026-12-18"
+          },
+          "source": "https://www.socalphil.org/young-artists"
+        },
+        {
+          "date": "2027-04-09",
+          "title": "Young Artists concert: vocal winners",
+          "venue": "St. Paul's Episcopal Church, 1221 Wass Street, Tustin",
+          "program": "Winners of the 2026–27 Young Artists Solo Competition, vocal division. Friday, 7:30 PM. Repeats Sat Apr 10 at 7:30 PM. Free with a ticket (paper tickets at the door); a $20 donation is suggested. Its concerts page says more details are coming soon.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.socalphil.org/tickets",
+            "asOf": "2026-12-18"
+          },
+          "source": "https://www.socalphil.org/young-artists"
+        },
+        {
+          "date": "2027-06-04",
+          "title": "Young Artists concert: piano winners",
+          "venue": "St. Paul's Episcopal Church, 1221 Wass Street, Tustin",
+          "program": "Winners of the 2026–27 Young Artists Solo Competition, piano division. Friday, 7:30 PM. Repeats Sat Jun 5 at 7:30 PM. Free with a ticket (paper tickets at the door); a $20 donation is suggested. Its concerts page says more details are coming soon.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.socalphil.org/tickets",
+            "asOf": "2026-12-18"
+          },
+          "source": "https://www.socalphil.org/young-artists"
+        }
+      ],
+      "auditions": [
+        {
+          "level": "Intermediate",
+          "instruments": "Openings posted for strings and percussion; ask about other instruments",
+          "window": {
+            "status": "verified",
+            "value": "Openings posted for string players and percussionists; email info@socalphil.org for audition details",
+            "source": "https://www.socalphil.org/auditions",
+            "asOf": "2026-12-18"
+          },
+          "status": "open",
+          "ages": [
+            13,
+            99
+          ],
+          "note": "No minimum age, audition dates or fee are posted; its members include students as young as 13. Email info@socalphil.org to ask. It also keeps a list of players for temporary work, from subbing at one rehearsal to filling in for concerts.",
+          "source": "https://www.socalphil.org/auditions"
+        },
+        {
+          "level": "Advanced",
+          "instruments": "Young Artists Solo Competition: instruments, voice and piano",
+          "window": {
+            "status": "verified",
+            "value": "The 2026–27 competition is closed. Details for 2027–28 will be posted in summer 2027, and applications open in September 2027",
+            "source": "https://www.socalphil.org/young-artists",
+            "asOf": "2026-12-18"
+          },
+          "status": "upcoming",
+          "ages": [
+            5,
+            29
+          ],
+          "note": "Three divisions: Prodigy (13 and under), Artiste (14–18) and Virtuoso (19–29). Winners get a scholarship. The page doesn't give the entry fee or a minimum age; ask youngartists@socalphil.org.",
+          "source": "https://www.socalphil.org/young-artists"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.socalphil.org/",
+          "label": "Southern California Philharmonic home (December 2026 concert; Young Artists concerts; office address)",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.socalphil.org/auditions",
+          "label": "Auditions (openings; Monday rehearsals in Costa Mesa; volunteers)",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.socalphil.org/about",
+          "label": "About Us (began 2003 in Yorba Linda; about 60 members, from 13 to their 90s)",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.socalphil.org/young-artists",
+          "label": "Young Artists Competition (2026–27 results; 2027 concert dates; divisions)",
+          "retrievedAt": "2026-12-18"
+        },
+        {
+          "url": "https://www.socalphil.org/tickets",
+          "label": "Tickets & Concerts (free admission, $20 suggested donation)",
+          "retrievedAt": "2026-12-18"
+        }
+      ],
+      "lastVerified": "2026-12-18",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "chapman-orchestra",
+      "name": "The Chapman Orchestra",
+      "type": "collegiate",
+      "lat": 33.7942,
+      "lng": -117.8526,
+      "area": "Orange (Chapman University)",
+      "metro": "Orange County",
+      "website": "https://www.chapman.edu/copa/music/ensembles/the-chapman-orchestra.aspx",
+      "applyUrl": null,
+      "blurb": "Chapman University's symphony orchestra. Chapman students play in it, music majors or not, and high school students, community members and alumni can audition too, online, by early September. The page gives no minimum age or grade. It plays six concerts a year at the university's Musco Center for the Arts. Its director, Danko Druško, also runs Chapman's orchestra festival, for selected high school and college players from all over California.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 school year",
+        "source": "https://www.chapman.edu/copa/music/ensembles/the-chapman-orchestra.aspx",
+        "asOf": "2026-12-21"
+      },
+      "ages": [
+        14,
+        99
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion",
+        "Harp"
+      ],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "verified",
+        "value": "Six concerts a year. Players join by audition",
+        "source": "https://www.chapman.edu/copa/music/ensembles/the-chapman-orchestra.aspx",
+        "asOf": "2026-12-21"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if your high schooler is ready to play in a university orchestra, or you're an experienced adult player near Orange. Plan ahead: auditions are at the end of summer.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "The Chapman Orchestra",
+          "level": "Advanced",
+          "ages": [
+            14,
+            99
+          ],
+          "desc": "One full symphony orchestra, directed by Danko Druško. Its March 2024 program lists 64 players: strings, winds, brass, percussion and harp. Its page welcomes auditions from high school students but gives no minimum age or grade; 14 is the usual age for ninth grade."
+        }
+      ],
+      "performances": [],
+      "auditions": [
+        {
+          "level": "Advanced",
+          "instruments": "Orchestra instruments; the page doesn't say which",
+          "window": {
+            "status": "verified",
+            "value": "2026–27 round: online auditions from high school students, community members, alumni and others were due by September 3",
+            "source": "https://www.chapman.edu/copa/music/ensembles/the-chapman-orchestra.aspx",
+            "asOf": "2026-12-21"
+          },
+          "status": "upcoming",
+          "closesOn": "2026-09-03",
+          "ages": [
+            14,
+            99
+          ],
+          "note": "No later round is posted yet. The page links to the audition music and gives no minimum age or grade. It doesn't mention a fee, or whether you have to enroll at Chapman. Chapman students audition in person before classes begin. Questions: Danko Druško, drusko@chapman.edu.",
+          "source": "https://www.chapman.edu/copa/music/ensembles/the-chapman-orchestra.aspx"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.chapman.edu/copa/music/ensembles/the-chapman-orchestra.aspx",
+          "label": "The Chapman Orchestra (2026–27 auditions; six concerts a year)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.chapman.edu/copa/music/ensembles/index.aspx",
+          "label": "Performance ensembles (open to any Chapman student, not just music majors)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.chapman.edu/copa/music/festivals/index.aspx",
+          "label": "Camps & Festivals (orchestra festival for selected high school and college players)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://digitalcommons.chapman.edu/cgi/viewcontent.cgi?article=2716&context=music_programs",
+          "label": "March 8, 2024 concert program (PDF: 64 players and their instruments)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://muscocenter.org/Online/default.asp",
+          "label": "Musco Center for the Arts (the concert hall's address)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://tickets.chapman.edu/Online/default.asp?doWork%3A%3AWScontent%3A%3AloadArticle=Load",
+          "label": "Chapman ticket site (checked for orchestra concerts; none shown)",
+          "retrievedAt": "2026-12-21"
+        }
+      ],
+      "lastVerified": "2026-12-21",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "cal-chamber",
+      "name": "California Chamber Orchestra",
+      "type": "professional",
+      "lat": 33.4949,
+      "lng": -117.1495,
+      "area": "Temecula",
+      "metro": "Inland Empire",
+      "website": "https://calchamberorchestra.org/",
+      "applyUrl": null,
+      "blurb": "A small professional orchestra that plays in Temecula and Murrieta. Its concerts usually have 10 to 25 working musicians from southwest Riverside County, San Diego and the rest of Southern California, in music from the early Baroque to today. A nonprofit, the Golden Valley Music Society, runs it.",
+      "season": {
+        "status": "verified",
+        "value": "American Composers Project concerts, November 2026 and January 2027",
+        "source": "https://calchamberorchestra.org/temecula-chamber-music-society/",
+        "asOf": "2026-12-21"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "not_applicable"
+      },
+      "tuition": {
+        "status": "not_applicable"
+      },
+      "goodFit": "Good fit if you'd like to take your family to hear a small professional orchestra close to home in the Temecula Valley. It isn't a student group.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "California Chamber Orchestra",
+          "level": "Professional",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "The orchestra itself: working professional musicians, led by Dana Zimbric, its artistic director and conductor. Its pages give no minimum age for players."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-01-09",
+          "title": "American Composers Project: American Reflections",
+          "venue": "Murrieta United Methodist Church, 24652 Adams Avenue, Murrieta",
+          "program": "Saturday. Its home page gives the date and place only, so check their site for the start time and tickets before you go.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://calchamberorchestra.org/"
+        }
+      ],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://calchamberorchestra.org/",
+          "label": "California Chamber Orchestra home (January 9, 2027 concert)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://calchamberorchestra.org/temecula-chamber-music-society/",
+          "label": "Temecula Chamber Music Society page (concerts of November 7, 2026 and January 9, 2027)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "http://calchamberorchestra.org/califonia-chamber-orchestra/",
+          "label": "About Us (professional; 10 to 25 musicians; the page has no date)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "http://calchamberorchestra.org/venues/",
+          "label": "Venues (addresses in Temecula and Murrieta)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://calchamberorchestra.org/artistic-director/",
+          "label": "Artistic Director (Dana Zimbric)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://calchamberorchestra.org/support-us/",
+          "label": "Support (nonprofit Golden Valley Music Society; mailing address in Temecula)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "http://calchamberorchestra.org/events-2/",
+          "label": "Old events page from 2020 (not used)",
+          "retrievedAt": "2026-12-21"
+        }
+      ],
+      "lastVerified": "2026-12-21",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "bach-collegium-sd",
+      "name": "Bach Collegium San Diego",
+      "type": "professional",
+      "lat": 32.7306,
+      "lng": -117.2431,
+      "area": "Point Loma, San Diego",
+      "metro": "San Diego County",
+      "website": "https://bachcollegiumsd.org/",
+      "applyUrl": null,
+      "blurb": "An early music group: singers and players who perform Bach, Handel, Mozart and older music on the kinds of instruments used in their time. Its artistic director, Ruben Valenzuela, founded it in 2003. It is the ensemble-in-residence at All Souls' Episcopal Church in Point Loma and also plays at The Conrad in La Jolla. Its site lists its Bach at Noon and GivingBACH concerts as free.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season",
+        "source": "https://bachcollegiumsd.org/mainstage-concerts-overview-26-27",
+        "asOf": "2026-12-21"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "not_applicable"
+      },
+      "tuition": {
+        "status": "not_applicable"
+      },
+      "goodFit": "Good fit if you'd like free concerts to take your child to in San Diego County, or you love Bach and Handel. It isn't a youth program.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Bach Collegium San Diego",
+          "level": "Professional",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "The group itself: professional singers and players of period instruments, led by artistic director Ruben Valenzuela. Its pages give no minimum age for members."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-02-04",
+          "title": "GivingBACH: Bach's Heritage",
+          "venue": "Del Mar Town Hall, 1050 Camino Del Mar, Del Mar",
+          "program": "Bass-baritone Enrico Lagasca in Bach's \"Ich habe genug\" and music by Tunder, Bruhns and Buxtehude. Thursday, 7:00 PM. Repeats Sat Feb 6 at 2:00 PM at the Encinitas Library, 540 Cornish Dr. Its site lists this series under \"Free Concerts\"; the page doesn't mention tickets.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://bachcollegiumsd.org/givingbach"
+        },
+        {
+          "date": "2027-02-05",
+          "title": "Bach at Noon: Bach's Heritage",
+          "venue": "All Souls' Episcopal Church, 1475 Catalina Blvd., San Diego",
+          "program": "Bass-baritone Enrico Lagasca in Bach's \"Ich habe genug\" and music by Tunder, Bruhns and Buxtehude. Friday, 12:00 PM. Its site lists this series under \"Free Concerts\"; the page doesn't mention tickets.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://bachcollegiumsd.org/bachatnoon"
+        },
+        {
+          "date": "2027-03-05",
+          "title": "Bach at Noon: Beethoven Septet",
+          "venue": "All Souls' Episcopal Church, 1475 Catalina Blvd., San Diego",
+          "program": "Beethoven's Septet in E-flat major, Op. 20, on period instruments. Friday, 12:00 PM. Its GivingBACH page lists the same piece that day at 5:00 PM at The Vi at La Jolla, 8515 Costa Verde Blvd, San Diego. Its site lists both series under \"Free Concerts\"; neither page mentions tickets, so check before you go.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://bachcollegiumsd.org/bachatnoon"
+        },
+        {
+          "date": "2027-03-20",
+          "title": "Agony and Ecstasy: Charpentier & Purcell",
+          "venue": "The Conrad Prebys Performing Arts Center, 7600 Fay Ave., La Jolla",
+          "program": "Purcell Welcome to All the Pleasures and Charpentier Le reniement de saint Pierre. Saturday, 7:00 PM. Repeats Sun Mar 21 at 4:00 PM at All Souls' Episcopal Church, San Diego.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://bachcollegiumsd.org/mainstage-concerts-overview-26-27"
+        },
+        {
+          "date": "2027-04-09",
+          "title": "Bach at Noon: Las Canciones de Sor Juana",
+          "venue": "All Souls' Episcopal Church, 1475 Catalina Blvd., San Diego",
+          "program": "The world premiere of Herschel Garfein's Las Canciones de Sor Juana, for mezzo-soprano Cecilia Duarte and a period-instrument chamber orchestra, plus motets by Francisco López Capillas. Friday, 12:00 PM. Its GivingBACH page lists the same program on Sat Apr 10 at 7:00 PM at Casa de la Cultura in Tijuana. Its site lists both series under \"Free Concerts\"; neither page mentions tickets, so check before you go.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://bachcollegiumsd.org/bachatnoon"
+        },
+        {
+          "date": "2027-05-08",
+          "title": "Bound for Bachfest 2: Bach & Schein",
+          "venue": "All Souls' Episcopal Church, 1475 Catalina Blvd., San Diego",
+          "program": "Bach's cantatas BWV 32 and BWV 49 and motets by Schein, with Clara Rottsolk (soprano) and Enrico Lagasca (bass-baritone). Saturday, 7:00 PM. Repeats Sun May 9 at 4:00 PM at The Conrad, La Jolla.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://bachcollegiumsd.org/bound-for-bachfest-2"
+        }
+      ],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://bachcollegiumsd.org/mainstage-concerts-overview-26-27",
+          "label": "Mainstage concerts 2026–27 (dates, places; menu lists Bach at Noon and GivingBACH under Free Concerts)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://bachcollegiumsd.org/givingbach",
+          "label": "GivingBACH 2026–27 (free concerts around San Diego County)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://bachcollegiumsd.org/bachatnoon",
+          "label": "Bach at Noon 2026–27 (Fridays at All Souls' Episcopal Church)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://bachcollegiumsd.org/bound-for-bachfest-2",
+          "label": "Bound for Bachfest 2, May 8–9, 2027",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://bachcollegiumsd.org/what-we-do",
+          "label": "What We Do (founded 2003; residencies; an older page)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://bachcollegiumsd.org/annual-choral-internship",
+          "label": "Annual Choral Internship (for college choir singers; the last one listed is 2025)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://bachcollegiumsd.org/mainstage",
+          "label": "Mainstage concerts 2025–26 (last season; not used)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://bachcollegiumsd.org/b-minor-mass",
+          "label": "Mass in B minor, March 2026 (last season; not used)",
+          "retrievedAt": "2026-12-21"
+        }
+      ],
+      "lastVerified": "2026-12-21",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "burbank-phil",
+      "name": "Burbank Philharmonic Orchestra",
+      "type": "professional",
+      "lat": 34.1883,
+      "lng": -118.3147,
+      "area": "Burbank",
+      "metro": "Greater Los Angeles",
+      "website": "https://www.burbankphilharmonic.org/",
+      "applyUrl": "https://www.burbankphilharmonic.org/hennings-fischer-young-artist-competition",
+      "blurb": "A professional orchestra with low-cost and free concerts; it calls itself the only professional orchestra in the San Fernando Valley. For young musicians it runs the Hennings-Fischer Young Artist Competition, for players and singers 30 or younger, and the Discovery Conductor Project, in which chosen high school students study with the music director and conduct the orchestra. It grew out of a community orchestra that local amateurs formed in the 1920s.",
+      "season": {
+        "status": "verified",
+        "value": "27th annual Young Artist Competition, February 25–27, 2027",
+        "source": "https://www.burbankphilharmonic.org/hennings-fischer-young-artist-competition",
+        "asOf": "2026-12-21"
+      },
+      "ages": [
+        5,
+        99
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion"
+      ],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "not_applicable"
+      },
+      "tuition": {
+        "status": "not_applicable"
+      },
+      "goodFit": "Good fit if your teen or young adult is ready to compete for a solo with a professional orchestra, or your high schooler wants to try conducting one.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Burbank Philharmonic Orchestra",
+          "level": "Professional",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "The orchestra itself: professional musicians (49 on its 2025–26 roster), led by music director Michael Stanley. Its pages give no minimum age for players."
+        },
+        {
+          "name": "Hennings-Fischer Young Artist Competition soloists",
+          "level": "Advanced",
+          "ages": [
+            5,
+            30
+          ],
+          "desc": "Not a group to join: players of any instrument except piano, and singers, compete for a $1,000 grand prize and a chance to perform with the orchestra. For ages 30 and under; the page gives no minimum age."
+        },
+        {
+          "name": "Discovery Conductor Project",
+          "level": "Advanced",
+          "ages": [
+            14,
+            18
+          ],
+          "desc": "A few chosen high school students, 18 or younger, study conducting with the music director and conduct the orchestra. They must be enrolled in a high school in the greater Los Angeles area."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-02-27",
+          "title": "Hennings-Fischer Young Artist Competition: finals",
+          "venue": "Salit Conservatory of Music, Burbank",
+          "program": "The finals of the competition are a public concert. Saturday. The page gives no start time or ticket price.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://www.burbankphilharmonic.org/hennings-fischer-young-artist-competition"
+        }
+      ],
+      "auditions": [
+        {
+          "level": "Advanced",
+          "instruments": "Hennings-Fischer Young Artist Competition: any instrument except piano, and voice",
+          "window": {
+            "status": "verified",
+            "value": "Apply by February 22, 2027. Preliminary rounds are February 25–26; the finals are February 27, 2027, at the Salit Conservatory of Music in Burbank",
+            "source": "https://www.burbankphilharmonic.org/hennings-fischer-young-artist-competition",
+            "asOf": "2026-12-21"
+          },
+          "status": "open",
+          "closesOn": "2027-02-22",
+          "ages": [
+            5,
+            30
+          ],
+          "note": "For ages 30 and under; the page gives no minimum age and doesn't mention an entry fee, so check before you apply. You apply online at yaptracker.com, linked from their page. Grand prize: $1,000 and a chance to perform with the orchestra in a future concert.",
+          "source": "https://www.burbankphilharmonic.org/hennings-fischer-young-artist-competition"
+        },
+        {
+          "level": "Advanced",
+          "instruments": "Discovery Conductor Project: conducting, for high school students",
+          "window": {
+            "status": "verified",
+            "value": "Applications for 2027 were due November 16, 2026",
+            "source": "https://www.burbankphilharmonic.org/discovery-conductor-project",
+            "asOf": "2026-12-21"
+          },
+          "status": "upcoming",
+          "closesOn": "2026-11-16",
+          "ages": [
+            14,
+            18
+          ],
+          "note": "For students 18 or younger enrolled in a high school in the greater Los Angeles area. The winner conducts the orchestra in rehearsal and in concert. Their page still says applications are open, so ask them if you missed the date: 818-446-6566.",
+          "source": "https://www.burbankphilharmonic.org/discovery-conductor-project"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.burbankphilharmonic.org/",
+          "label": "Burbank Philharmonic home (competition and conductor project for 2027; phone and P.O. Box)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.burbankphilharmonic.org/hennings-fischer-young-artist-competition",
+          "label": "Hennings-Fischer Young Artist Competition (who can enter, deadline, dates, prize)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.burbankphilharmonic.org/discovery-conductor-project",
+          "label": "Discovery Conductor Project (who can apply, deadline)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.burbankphilharmonic.org/about-us",
+          "label": "About Us (professional orchestra; history since the 1920s)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.burbankphilharmonic.org/orchestra",
+          "label": "The Orchestra (2025–26 roster: 49 players and their sections)",
+          "retrievedAt": "2026-12-21"
+        },
+        {
+          "url": "https://www.burbankphilharmonic.org/free-at-3-concert",
+          "label": "March 22, 2026 free concert (street address of its hall, Wolfson Auditorium at Burbank High School)",
+          "retrievedAt": "2026-12-21"
+        }
+      ],
+      "lastVerified": "2026-12-21",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "pensym",
+      "name": "Peninsula Symphony",
+      "type": "community",
+      "lat": 33.7719,
+      "lng": -118.3725,
+      "area": "Rolling Hills Estates",
+      "metro": "Greater Los Angeles",
+      "website": "https://www.pensym.org/",
+      "applyUrl": "https://www.pensym.org/edith-knox-competition",
+      "blurb": "A South Bay symphony orchestra founded in March 1967 by Joseph Valenti and twelve musicians; under him it grew to a full symphony of 60 to 80 musicians. David Cubek has been its music director since 2022, and 2026–27 is its 60th anniversary season. Its concerts are at Redondo Union High School in Redondo Beach, with free admission and parking. Its Edith Knox Performance Competition is for instrumentalists under 25, and the winner is invited to play with the orchestra in June. It also sponsors a youth orchestra together with Los Angeles Harbor College, offered as a Harbor College Extended Education course and open to young musicians through age 18 who play an orchestral instrument. That page gives no dates, times or fees, so ask whether it is running this year. None of its pages gives a youngest age for the orchestra, the competition or the youth orchestra.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season (its 60th anniversary)",
+        "source": "https://www.pensym.org/home",
+        "asOf": "2026-12-22"
+      },
+      "ages": [
+        5,
+        99
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion"
+      ],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if your teen or young adult (under 25) can play a concerto from memory and wants to compete for a prize and a solo with an orchestra, or your family wants free Sunday-evening concerts in Redondo Beach.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Peninsula Symphony",
+          "level": "Intermediate",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "The orchestra itself, led by music director David Cubek. Its pages don't say how to join or give a minimum age, so ask them if your teen is interested: 310-544-0320."
+        },
+        {
+          "name": "Edith Knox Performance Competition soloists",
+          "level": "Advanced",
+          "ages": [
+            5,
+            24
+          ],
+          "desc": "Not a group to join: instrumentalists who haven't turned 25 by June 1, 2027 compete for prizes of $2,000, $1,000 and $750 and two $500 honorable mentions, and the winner is invited to play with the orchestra in June. The page gives no minimum age."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-02-27",
+          "title": "2027 Knox Competition Finals",
+          "venue": "Redondo Union High School Auditorium, 222 N Pacific Coast Highway, Redondo Beach",
+          "program": "Young musicians play concerto favorites, each with piano accompaniment; the winner is invited to play with the orchestra in June. Saturday, 1:30 PM. Free admission and parking.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.pensym.org/season-2026-27",
+            "asOf": "2026-12-22"
+          },
+          "source": "https://www.pensym.org/season-2026-27"
+        },
+        {
+          "date": "2027-02-28",
+          "title": "Sibelius Immersion",
+          "venue": "Redondo Union High School Auditorium, 222 N Pacific Coast Highway, Redondo Beach",
+          "program": "Sibelius's Violin Concerto, with a guest soloist, and his Symphony No. 2; David Cubek conducts. Sunday, 5:00 PM; pre-concert talk at 4:15 PM. Free admission and parking.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.pensym.org/season-2026-27",
+            "asOf": "2026-12-22"
+          },
+          "source": "https://www.pensym.org/season-2026-27"
+        },
+        {
+          "date": "2027-04-25",
+          "title": "Shostakovich's Fifth Symphony",
+          "venue": "Redondo Union High School Auditorium, 222 N Pacific Coast Highway, Redondo Beach",
+          "program": "Lili Boulanger's D'un soir triste and Shostakovich's Symphony No. 5; David Cubek conducts. Sunday, 5:00 PM; pre-concert talk at 4:15 PM. Free admission and parking.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.pensym.org/season-2026-27",
+            "asOf": "2026-12-22"
+          },
+          "source": "https://www.pensym.org/season-2026-27"
+        },
+        {
+          "date": "2027-06-27",
+          "title": "Elgar Favorites",
+          "venue": "Redondo Union High School Auditorium, 222 N Pacific Coast Highway, Redondo Beach",
+          "program": "Elgar's Pomp and Circumstance March No. 1 and Enigma Variations, with the winner of the 2027 Knox competition as soloist; David Cubek conducts. Sunday, 5:00 PM; pre-concert talk at 4:15 PM. Free admission and parking.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.pensym.org/season-2026-27",
+            "asOf": "2026-12-22"
+          },
+          "source": "https://www.pensym.org/season-2026-27"
+        }
+      ],
+      "auditions": [
+        {
+          "level": "Advanced",
+          "instruments": "Edith Knox Performance Competition: instrumentalists",
+          "window": {
+            "status": "verified",
+            "value": "Applications November 1 – December 31, 2026. Preliminary round Saturday, January 16, 2027; finals Saturday, February 27, 2027",
+            "source": "https://www.pensym.org/edith-knox-competition",
+            "asOf": "2026-12-22"
+          },
+          "status": "open",
+          "opensOn": "2026-11-01",
+          "closesOn": "2026-12-31",
+          "ages": [
+            5,
+            24
+          ],
+          "note": "For instrumentalists who haven't turned 25 by June 1, 2027; proof of age may be asked for at the preliminary round. Apply online, then pay the $50 non-refundable fee through PayPal. Play a full concerto, or a work for solo instrument and orchestra of the same difficulty and length, from memory with piano; the competition chairs, the artistic committee and the music director must approve the choice. Not every applicant is chosen for the preliminary round. Prizes: $2,000, $1,000 and $750, and two $500 honorable mentions.",
+          "source": "https://www.pensym.org/edith-knox-competition"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.pensym.org/home",
+          "label": "Peninsula Symphony home (2026–27, its 60th anniversary; concerts; office address)",
+          "retrievedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.pensym.org/season-2026-27",
+          "label": "2026–27 season (five concerts at Redondo Union High School; free admission and parking)",
+          "retrievedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.pensym.org/about-us",
+          "label": "About the Orchestra (founded March 1967; 60–80 musicians; music directors)",
+          "retrievedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.pensym.org/edith-knox-competition",
+          "label": "Edith Knox Performance Competition 2027 (who can apply, dates, $50 fee, prizes)",
+          "retrievedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.pensym.org/youth-orchestra",
+          "label": "Youth Orchestra (with Los Angeles Harbor College, through age 18; no dates; read as a copy saved December 21, 2026)",
+          "retrievedAt": "2026-12-22"
+        }
+      ],
+      "lastVerified": "2026-12-22",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "downey-so",
+      "name": "Downey Symphony Orchestra",
+      "type": "community",
+      "lat": 33.939,
+      "lng": -118.1293,
+      "area": "Downey",
+      "metro": "Greater Los Angeles",
+      "website": "https://www.downeysymphony.org/",
+      "applyUrl": null,
+      "blurb": "Downey's symphony orchestra, in its 68th season in 2026–27, led by music director Sharon Lavery since 2007. The Downey Symphonic Society was founded in 1958 to bring symphonic music to the Greater Downey community. Its public concerts this season are free, and the next one is April 10, 2027, at the Downey Theatre. It also plays daytime concerts for third and fifth graders, which are not open to the public. Check their site for who plays in it and how to join.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27, its 68th season",
+        "source": "https://www.downeysymphony.org/",
+        "asOf": "2026-12-22"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if your family wants a free Saturday-evening orchestra concert in Downey.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Downey Symphony Orchestra",
+          "level": "Advanced",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "One orchestra, led by music director Sharon Lavery. Check their site for who plays in it, how to join and any age limits, or ask info@downeysymphony.org."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-04-10",
+          "title": "Beethoven's Fifth and Chopin's Second Piano Concerto",
+          "venue": "Downey Theatre, 8435 Firestone Blvd, Downey",
+          "program": "Lars Clutterham's The Arc of My Life, Chopin's Piano Concerto No. 2 in F minor with a guest pianist, and Beethoven's Symphony No. 5 in C minor. Saturday, 7:00 PM. Free admission.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.downeysymphony.org/concerts.html",
+            "asOf": "2026-12-21"
+          },
+          "source": "https://www.downeysymphony.org/concerts.html"
+        }
+      ],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://www.downeysymphony.org/",
+          "label": "Downey Symphony home (2026–27, its 68th season; April 10, 2027 concert; P.O. Box)",
+          "retrievedAt": "2026-12-22"
+        },
+        {
+          "url": "https://www.downeysymphony.org/concerts.html",
+          "label": "Concerts (2026–27 season; free public concerts; read as a copy saved December 21, 2026)",
+          "retrievedAt": "2026-12-22"
+        },
+        {
+          "url": "https://downeysymphony.org/about-us.html",
+          "label": "About Us (Downey Symphonic Society founded 1958; music director since 2007)",
+          "retrievedAt": "2026-12-22"
+        }
+      ],
+      "lastVerified": "2026-12-22",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "whittier-rs",
+      "name": "Whittier Regional Symphony",
+      "type": "community",
+      "lat": 33.9809,
+      "lng": -118.0437,
+      "area": "Whittier",
+      "metro": "Greater Los Angeles",
+      "website": "https://whittierregionalsymphony.org/",
+      "applyUrl": "https://whittierregionalsymphony.org/young-artist-competition/",
+      "blurb": "A Whittier symphony orchestra that gives four free concerts a year, led by music director Kimo Furumoto. Its concerts start at 3 PM, with one intermission, and end around 5 PM. It began in 1932, when Whittier College violin teacher Ruth Haroldson founded the Whittier College Community Orchestra, and was later called the Rio Hondo Symphony. It rehearses and plays at the Vic Lopez Auditorium on the Whittier High School campus. Each year it holds a Young Adult Artists' Competition, whose winners play with the orchestra; in 2027 it is for strings and voice. Its pages don't say how players join the orchestra, and none gives a youngest age.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season",
+        "source": "https://whittierregionalsymphony.org/",
+        "asOf": "2026-12-22"
+      },
+      "ages": [
+        5,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "verified",
+        "value": "At the Vic Lopez Auditorium on the Whittier High School campus (at the end of Bailey on Whittier Ave.), unless noted otherwise. Days and times aren't posted.",
+        "source": "https://whittierregionalsymphony.org/maps-directions/",
+        "asOf": "2026-12-22"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if your teen or young adult plays a string instrument or sings and wants to compete for a solo with an orchestra, or your family wants free Sunday-afternoon concerts in Whittier.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Whittier Regional Symphony",
+          "level": "Intermediate",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "One symphony orchestra, led by music director Kimo Furumoto. Its pages don't say how players join or give a minimum age, so ask them: (562) 698-8626."
+        },
+        {
+          "name": "Young Adult Artists' Competition soloists",
+          "level": "Advanced",
+          "ages": [
+            5,
+            99
+          ],
+          "desc": "Not a group to join: a yearly competition whose winners play with the orchestra at its concerts; in 2027 it is for strings and voice. It's called a Young Adult competition, but its page gives no age limits at all; applicants under 18 give a parent's or guardian's contact details. Ask them whether your child's age fits."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-01-17",
+          "title": "Enchantment!",
+          "venue": "Vic Lopez Auditorium, Whittier High School, Whittier",
+          "program": "Rimsky-Korsakov's Dance of the Tumblers and Sheherazade, and Nielsen's Flute Concerto, with a winner of its Young Adult Artists' Competition as soloist. Sunday, 3:00 PM; Kids Korner from 2:20 to 2:45 PM. Free admission. The auditorium is at the end of Bailey on Whittier Ave., not on Philadelphia St. (the school's official address, 12417 E. Philadelphia St.); free parking in the lot next to it.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://whittierregionalsymphony.org/",
+            "asOf": "2026-12-22"
+          },
+          "source": "https://whittierregionalsymphony.org/"
+        },
+        {
+          "date": "2027-04-25",
+          "title": "Lift Our Voices Together",
+          "venue": "First United Methodist Church of Whittier",
+          "program": "Mozart's Requiem, with the combined choirs of Whittier, Chaffey and Claremont Colleges. Sunday, 3:00 PM. Free admission.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://whittierregionalsymphony.org/",
+            "asOf": "2026-12-22"
+          },
+          "source": "https://whittierregionalsymphony.org/"
+        }
+      ],
+      "auditions": [
+        {
+          "level": "Advanced",
+          "instruments": "Young Adult Artists' Competition 2027: strings and voice",
+          "window": {
+            "status": "verified",
+            "value": "Apply by Wednesday, February 17, 2027. The competition is Saturday, March 6, 2027, at First Friends Church, 13205 Philadelphia Street, Whittier",
+            "source": "https://whittierregionalsymphony.org/young-artist-competition/",
+            "asOf": "2026-12-21"
+          },
+          "status": "open",
+          "closesOn": "2027-02-17",
+          "ages": [
+            5,
+            99
+          ],
+          "note": "Ages: the page gives none. It's called a Young Adult competition, and applicants under 18 give a parent's or guardian's name, phone number and address, so ask them whether your child's age fits before applying. String players bring a concerto or concert piece and a contrasting solo piece; singers bring an opera aria, an operetta or musical theatre song, and a lieder or art song. The application fee is $75, non-refundable, paid through the Donate button on its website. Questions: (562) 698-8626.",
+          "source": "https://whittierregionalsymphony.org/young-artist-competition/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://whittierregionalsymphony.org/",
+          "label": "Whittier Regional Symphony home (2026–27 concerts, free admission)",
+          "retrievedAt": "2026-12-22"
+        },
+        {
+          "url": "https://whittierregionalsymphony.org/about-us/",
+          "label": "About Us (history since 1932; four free concerts a year)",
+          "retrievedAt": "2026-12-22"
+        },
+        {
+          "url": "https://whittierregionalsymphony.org/maps-directions/",
+          "label": "Maps & Directions (rehearsals and concerts at the Vic Lopez Auditorium)",
+          "retrievedAt": "2026-12-22"
+        },
+        {
+          "url": "https://whittierregionalsymphony.org/young-artist-competition/",
+          "label": "Young Adult Artists' Competition 2027 (read as a copy saved December 21, 2026)",
+          "retrievedAt": "2026-12-22"
+        },
+        {
+          "url": "https://whittierregionalsymphony.org/upcoming-concerts-events/",
+          "label": "Upcoming Concerts & Events (still shows January 2025; read as a copy saved December 21, 2026)",
+          "retrievedAt": "2026-12-22"
+        }
+      ],
+      "lastVerified": "2026-12-22",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "corona-so",
+      "name": "Corona Symphony Orchestra",
+      "type": "community",
+      "lat": 33.8575,
+      "lng": -117.5826,
+      "area": "Corona",
+      "metro": "Inland Empire",
+      "website": "https://coronasymphonyorchestra.org/",
+      "applyUrl": null,
+      "blurb": "An orchestra of 74 musicians that presents classical concerts in Corona and the Inland Empire, playing since its first concert in 2008. Its music director and principal conductor is Dr. Marco A. Mejia. Its next date is March 20, 2027, at Northpoint Church in Corona; so far its site says only \"save the date\", with no tickets on sale. It also has a Youth Conservatory, the Corona Symphony Conservatory, with classes you sign up for online; check their site for its ages, times and prices. Check their site, too, for how players join the orchestra.",
+      "season": {
+        "status": "verified",
+        "value": "Save the date: March 20, 2027, at Northpoint Church",
+        "source": "https://coronasymphonyorchestra.org/concerts/",
+        "asOf": "2026-12-22"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if your family wants to hear an orchestra in Corona, or you'd like to ask about its Youth Conservatory classes.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Corona Symphony Orchestra",
+          "level": "Intermediate",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "One orchestra: 74 musicians in 21 instrument sections, its site says. Its pages don't say how to join or give a minimum age, so ask them."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-03-20",
+          "title": "Concert (details to come)",
+          "venue": "Northpoint Church, Corona",
+          "program": "Its site says only \"Save the date\", and no tickets are on sale yet. Check their site for the time, program and price.",
+          "from": {
+            "status": "unverified",
+            "source": "https://coronasymphonyorchestra.org/concerts/"
+          },
+          "source": "https://coronasymphonyorchestra.org/concerts/"
+        }
+      ],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://coronasymphonyorchestra.org/",
+          "label": "Corona Symphony Orchestra home (save the date March 20, 2027; page changed December 13, 2026)",
+          "retrievedAt": "2026-12-22"
+        },
+        {
+          "url": "https://coronasymphonyorchestra.org/concerts/",
+          "label": "Concerts (save the date March 20, 2027 at Northpoint Church; no tickets on sale; first concert in 2008)",
+          "retrievedAt": "2026-12-22"
+        },
+        {
+          "url": "https://coronasymphonyorchestra.org/talent/orchestra/",
+          "label": "Meet the Orchestra (74 musicians, 21 instrument sections)",
+          "retrievedAt": "2026-12-22"
+        },
+        {
+          "url": "https://coronasymphonyorchestra.coursestorm.com/",
+          "label": "Corona Symphony Conservatory class sign-up (no ages or prices shown)",
+          "retrievedAt": "2026-12-22"
+        }
+      ],
+      "lastVerified": "2026-12-22",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "temecula-vs",
+      "name": "Temecula Valley Symphony",
+      "type": "community",
+      "lat": 33.501,
+      "lng": -117.1166,
+      "area": "Temecula",
+      "metro": "Inland Empire",
+      "website": "https://temeculavalleysymphony.org/",
+      "applyUrl": null,
+      "blurb": "A community orchestra of about 60 players in Temecula, led by music director John Mario. Its pages say it mixes professionals and volunteer musicians, most of them from the Temecula Valley. It began as the Inland Valley Symphony, a very small community orchestra, and took its present name in 2015; 2026–27 is its 31st season. It gives four ticketed concerts a season at several halls in Temecula and Murrieta, and plays the City of Temecula's Memorial Day and Veterans Day concerts at the Civic Center and a children's concert in the spring. Its calendar also lists a concert on \"Saturday, March 3\" at 4:00 PM, tickets coming soon, but March 3, 2027 falls on a Wednesday, so check that date with them. Its About page describes a yearly Young Artist Competition, in which students audition to play a concerto movement with the orchestra; it is held in the first quarter of each year, and no 2027 dates or age limits were found. Its youth division, the Temecula Valley Youth Symphony, has its own listing.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season (its 31st)",
+        "source": "https://temeculavalleysymphony.org/",
+        "asOf": "2026-12-23"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion",
+        "Harp"
+      ],
+      "rehearsal": {
+        "status": "unverified",
+        "source": "https://temeculavalleysymphony.org/musician-login/auditions/"
+      },
+      "commitment": {
+        "status": "unverified",
+        "source": "https://temeculavalleysymphony.org/musician-login/auditions/"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if your family wants symphony concerts close to home in the Temecula Valley, or an accomplished adult player wants an orchestra to audition for. Younger players: see the Temecula Valley Youth Symphony.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Temecula Valley Symphony",
+          "level": "Advanced",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "One community orchestra of about 60 players, professionals and volunteers, led by John Mario. Players join by audition, but its audition page was written for the 2022–23 season (it then listed volunteer openings in strings, woodwinds, brass, percussion and harp, Thursday-evening rehearsals at places in Temecula and Murrieta, and asked new players to attend every rehearsal and concert), so ask about this season: (951) 587-1536. Its pages give no minimum age."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-02-05",
+          "title": "Concert (details to come)",
+          "program": "Friday. Its calendar lists the date, but no time, place or program yet.",
+          "from": {
+            "status": "unverified",
+            "source": "https://temeculavalleysymphony.org/buy-tickets-2/ticket-information/"
+          },
+          "source": "https://temeculavalleysymphony.org/buy-tickets-2/calendar/"
+        },
+        {
+          "date": "2027-03-14",
+          "title": "Concert (details to come)",
+          "program": "Sunday. Its home page gives the time as \"a5 2:00 PM\", so check the start time with them; no place or program is posted yet.",
+          "from": {
+            "status": "unverified",
+            "source": "https://temeculavalleysymphony.org/buy-tickets-2/ticket-information/"
+          },
+          "source": "https://temeculavalleysymphony.org/"
+        },
+        {
+          "date": "2027-05-16",
+          "title": "Season Finale",
+          "program": "Sunday, 4:00 PM. No place or program is posted yet.",
+          "from": {
+            "status": "unverified",
+            "source": "https://temeculavalleysymphony.org/buy-tickets-2/ticket-information/"
+          },
+          "source": "https://temeculavalleysymphony.org/buy-tickets-2/calendar/"
+        }
+      ],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://temeculavalleysymphony.org/",
+          "label": "Temecula Valley Symphony home (31st season, 2026–27 concert dates; page changed December 17, 2026)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://temeculavalleysymphony.org/buy-tickets-2/calendar/",
+          "label": "Calendar of Concerts & Events (2027 dates)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://temeculavalleysymphony.org/?action=export_events&ai1ec_cat_ids=6&controller=ai1ec_exporter_controller&plugin=all-in-one-event-calendar&xml=true",
+          "label": "Events export (showed the same 2027 dates as the home page)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://temeculavalleysymphony.org/about/",
+          "label": "About (history; about 60 members; four ticketed concerts a season; page changed December 12, 2025)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://temeculavalleysymphony.org/buy-tickets-2/venue-parking-information/",
+          "label": "Venue & Parking Information (five halls in Temecula and Murrieta; page changed September 20, 2025)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://temeculavalleysymphony.org/buy-tickets-2/ticket-information/",
+          "label": "Ticket Information (prices on a page changed October 29, 2025, not tied to this season)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://temeculavalleysymphony.org/musician-login/auditions/",
+          "label": "Auditions (written for the 2022–23 season)",
+          "retrievedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "la-mirada-symphony",
+      "name": "La Mirada Symphony",
+      "type": "community",
+      "lat": 33.8967,
+      "lng": -118.0096,
+      "area": "La Mirada",
+      "metro": "Greater Los Angeles",
+      "website": "https://www.lamiradasymphony.com/",
+      "applyUrl": null,
+      "blurb": "A community orchestra led by conductor Alan Mautner that gives free concerts at the La Mirada Theatre for the Performing Arts, where no tickets are needed; the rest of this season's are on Sunday afternoons at 3:00 PM. Local pianist Blanche Nissim founded it in the early 1960s with volunteer musicians at La Mirada High School (its pages give both 1963 and 1964). The rest of this season runs from chamber music in January to Beethoven's Ninth Symphony in May, when winners of the MTAC Whittier Branch Concerto Competition also perform. Its pages don't say how players join; audition questions go through its Contact page.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season",
+        "source": "https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/",
+        "asOf": "2026-12-23"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion",
+        "Harp"
+      ],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if your family wants free Sunday-afternoon orchestra concerts close to home, with no tickets to book.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "La Mirada Symphony",
+          "level": "Intermediate",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "One community orchestra, led by Alan Mautner; its roster lists strings, winds, brass, percussion, harp, and organ and celeste. Its pages don't say how players join or give a minimum age; ask through its Contact page."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-01-24",
+          "title": "An Afternoon of Chamber Music",
+          "venue": "La Mirada Theatre for the Performing Arts",
+          "program": "Duos, trios, quartets and other small ensembles. 3:00 PM. Free.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/",
+            "asOf": "2026-12-23"
+          },
+          "source": "https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/"
+        },
+        {
+          "date": "2027-03-14",
+          "title": "Sketches of Spain",
+          "venue": "La Mirada Theatre for the Performing Arts",
+          "program": "Works by Glinka, Granados, Bizet, Chabrier, Rodrigo and Rimsky-Korsakov, with a guitar soloist in Rodrigo's Concierto de Aranjuez. 3:00 PM. Free.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/",
+            "asOf": "2026-12-23"
+          },
+          "source": "https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/"
+        },
+        {
+          "date": "2027-05-16",
+          "title": "Ode to Joy",
+          "venue": "La Mirada Theatre for the Performing Arts",
+          "program": "Mozart's Magic Flute overture, performances by winners of the MTAC Whittier Branch Concerto Competition, and Beethoven's Ninth Symphony. 3:00 PM. Free.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/",
+            "asOf": "2026-12-23"
+          },
+          "source": "https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/"
+        }
+      ],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/",
+          "label": "La Mirada Symphony 2026–2027 Season (free concerts and programs)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.lamiradasymphony.com/",
+          "label": "La Mirada Symphony home (free, no tickets required; page changed November 25, 2026)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.lamiradasymphony.com/about-la-mirada-symphony/",
+          "label": "About the La Mirada Symphony (its history; read as a copy saved October 30, 2026)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.lamiradasymphony.com/meet-the-orchestra/",
+          "label": "Meet the Orchestra (roster by section)",
+          "retrievedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "sea-coast-symphony",
+      "name": "Sea Coast Symphony",
+      "type": "community",
+      "lat": 33.5014,
+      "lng": -117.6225,
+      "area": "Dana Point",
+      "metro": "Orange County",
+      "website": "https://seacoastsymphony.com/",
+      "applyUrl": null,
+      "blurb": "A Dana Point nonprofit, led by music and artistic director Dean Anderson, that presents orchestra concerts and art displays for Dana Point and nearby towns. It has been a nonprofit since 2013. The only upcoming concert on its home page is a Pops Concert on June 12, 2027 at San Juan Hills High School, and tickets aren't on sale yet. Its pages don't say who plays in it or how to join.",
+      "season": {
+        "status": "verified",
+        "value": "Next posted concert: June 12, 2027 (tickets available soon)",
+        "source": "https://seacoastsymphony.com/",
+        "asOf": "2026-12-22"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if your family wants an evening pops concert with an orchestra in south Orange County.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Sea Coast Symphony",
+          "level": "Intermediate",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "One orchestra, led by Dean Anderson. Its pages don't say who plays in it or how to join, and give no minimum age; ask them: 949-542-6282."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-06-12",
+          "title": "Pops Concert",
+          "venue": "San Juan Hills High School",
+          "program": "7:30 PM. Program not posted yet; tickets available soon.",
+          "from": {
+            "status": "unverified",
+            "source": "https://seacoastsymphony.com/"
+          },
+          "source": "https://seacoastsymphony.com/"
+        }
+      ],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://seacoastsymphony.com/",
+          "label": "Sea Coast Symphony home (June 12, 2027 Pops Concert; read as a copy saved December 22, 2026)",
+          "retrievedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "south-coast-symphony",
+      "name": "South Coast Symphony",
+      "type": "professional",
+      "lat": 33.5528,
+      "lng": -117.7256,
+      "area": "Aliso Viejo",
+      "metro": "Orange County",
+      "website": "https://southcoastsymphony.org/",
+      "applyUrl": null,
+      "blurb": "A professional orchestra of 65 musicians that calls itself \"The Unstuffy Symphony\", led by music director and conductor Barry Silverman. Founded in 1996, it plays everything from classics and opera to Broadway and pops for south and central Orange County. 2026–27 is its 30th-anniversary season, and its subscription concerts are at the Coast Hills Auditorium, 5 Pursuit, Aliso Viejo, where parking is free. Its March 20 concert is \"Young STARS of the Future\", which it calls the premiere competition for Orange County; check their site for the competition's ages and how to enter. Each November its free school-day Koncerts for Kids bring fourth graders from the Tustin, Capistrano and Saddleback school districts and from private schools, on free buses, and two young performers chosen from that competition play there too.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season (its 30th anniversary)",
+        "source": "https://southcoastsymphony.org/",
+        "asOf": "2026-12-23"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion",
+        "Harp"
+      ],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "not_applicable"
+      },
+      "tuition": {
+        "status": "not_applicable"
+      },
+      "goodFit": "Good fit if your family wants relaxed Saturday-evening orchestra concerts in south Orange County, from classics to Broadway, or your young musician would like to hear the Young STARS of the Future concert.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "South Coast Symphony",
+          "level": "Professional",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "A professional orchestra of 65 musicians, led by Barry Silverman; its roster runs from strings, woodwinds and brass to timpani, percussion, keyboards, harp, and guitar and banjo. Its pages don't say how players join or give a minimum age."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-03-20",
+          "title": "Young STARS of the Future - The Premiere Competition for the OC",
+          "venue": "Coast Hills Auditorium",
+          "program": "Saturday, 7:00 PM, with a guest conductor. Tickets on its website or from its box office, (714) 731-8079.",
+          "from": {
+            "status": "unverified",
+            "source": "https://southcoastsymphony.org/"
+          },
+          "source": "https://southcoastsymphony.org/"
+        },
+        {
+          "date": "2027-05-15",
+          "title": "An Evening of Broadway & Opera Favorites",
+          "venue": "Coast Hills Auditorium",
+          "program": "Saturday, 7:00 PM, with a soprano and two bass-baritone singers. Its page marks this date as a change, so check it before you go.",
+          "from": {
+            "status": "unverified",
+            "source": "https://southcoastsymphony.org/"
+          },
+          "source": "https://southcoastsymphony.org/"
+        }
+      ],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://southcoastsymphony.org/",
+          "label": "South Coast Symphony home (30th-anniversary 2026–27 season; March 20 and May 15, 2027 concerts)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://southcoastsymphony.org/about",
+          "label": "About the Symphony (founded 1996; 65 members)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.southcoastsymphony.org/orchestra",
+          "label": "Meet the Orchestra (professional, 65 members; roster by section)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://southcoastsymphony.org/venue.html",
+          "label": "Venue page (2026–27 concerts at Coast Hills Auditorium, 5 Pursuit, Aliso Viejo; free parking)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.southcoastsymphony.org/koncerts-for-kids",
+          "label": "Koncerts for Kids (free November school concerts for fourth graders; the page gives no year)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.southcoastsymphony.org/season",
+          "label": "Season Tickets (2026–27 subscriptions closed, season underway; read as a copy saved December 22, 2026)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.southcoastsymphony.org/plan-your-visit",
+          "label": "Plan Your Visit (visitor guide; no dates)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://www.southcoastsymphony.org/venue",
+          "label": "Venue (newer version; its text didn't load, so nothing could be read)",
+          "retrievedAt": "2026-12-23"
+        },
+        {
+          "url": "https://southcoastsymphony.org/young-stars",
+          "label": "Young STARS of the Future (its text didn't load, so nothing could be read)",
+          "retrievedAt": "2026-12-23"
+        }
+      ],
+      "lastVerified": "2026-12-23",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "moorpark-so",
+      "name": "Moorpark Symphony Orchestra",
+      "type": "community",
+      "lat": 34.2719,
+      "lng": -118.8675,
+      "area": "Moorpark",
+      "metro": "Ventura County",
+      "website": "https://www.moorparksymphony.com/",
+      "applyUrl": null,
+      "blurb": "A community orchestra for the greater Moorpark area, led since 2022 by music director Charles Fernandez. Its concerts page lists four concerts for the 2026–27 season; the two still to come are on March 13 and May 15, 2027, and their times and places aren't posted yet. Children 12 and under get in free. Event pages from earlier seasons list concerts at Moorpark Presbyterian Church (September 2025) and Walnut Canyon Auditorium (December 2024). It has played Concerts in the Park with the City of Moorpark's Parks & Recreation Department, and in June 2026 it gave a $500 scholarship to a Moorpark High School graduate. Check their site for who plays in it and how to join.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season",
+        "source": "https://www.moorparksymphony.com/tickets",
+        "asOf": "2026-12-24"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if you live near Moorpark and want low-cost orchestra concerts close to home: children 12 and under get in free.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Moorpark Symphony Orchestra",
+          "level": "Intermediate",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "One community orchestra, led by music director Charles Fernandez. Its home, concerts and event pages give no minimum age; check their site for who plays in it and how to join, or ask moorparksymphony@gmail.com."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-03-13",
+          "title": "Concert (details to come)",
+          "program": "Saturday. Its concerts page lists the date but no time, place or program yet (it says \"No events at the moment\"). Prices on that page: adults $20; seniors 65 and over, military and first responders $15; students with ID $10; children 12 and under free.",
+          "from": {
+            "status": "verified",
+            "value": 10,
+            "source": "https://www.moorparksymphony.com/tickets",
+            "asOf": "2026-12-24"
+          },
+          "source": "https://www.moorparksymphony.com/tickets"
+        },
+        {
+          "date": "2027-05-15",
+          "title": "Concert (details to come)",
+          "program": "Saturday. Its concerts page lists the date but no time, place or program yet (it says \"No events at the moment\"). Prices on that page: adults $20; seniors 65 and over, military and first responders $15; students with ID $10; children 12 and under free.",
+          "from": {
+            "status": "verified",
+            "value": 10,
+            "source": "https://www.moorparksymphony.com/tickets",
+            "asOf": "2026-12-24"
+          },
+          "source": "https://www.moorparksymphony.com/tickets"
+        }
+      ],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://www.moorparksymphony.com/tickets",
+          "label": "Concerts & Tickets (2026–27 concert dates; ticket prices)",
+          "retrievedAt": "2026-12-24"
+        },
+        {
+          "url": "https://www.moorparksymphony.com/",
+          "label": "Moorpark Symphony home (community orchestra; music director since 2022; June 2026 scholarship)",
+          "retrievedAt": "2026-12-24"
+        },
+        {
+          "url": "https://www.moorparksymphony.com/concert-program",
+          "label": "Concert Program (the same 2026–27 dates, no programs yet)",
+          "retrievedAt": "2026-12-24"
+        },
+        {
+          "url": "https://www.moorparksymphony.com/event-details-registration/moorpark-symphony-orchestra-autumn-serenade",
+          "label": "Autumn Serenade, September 27, 2025, Moorpark Presbyterian Church (last season; used only for where it plays)",
+          "retrievedAt": "2026-12-24"
+        },
+        {
+          "url": "https://www.moorparksymphony.com/event-details-registration/a-very-merry-moorpark-holiday-concert-1",
+          "label": "Holiday concert, December 14, 2024, Walnut Canyon Auditorium (an older season; used only for where it plays)",
+          "retrievedAt": "2026-12-24"
+        }
+      ],
+      "lastVerified": "2026-12-24",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "orchestra-nova-la",
+      "name": "Orchestra Nova LA",
+      "type": "community",
+      "lat": 34.0675,
+      "lng": -118.4628,
+      "area": "Brentwood, Los Angeles",
+      "metro": "Greater Los Angeles",
+      "website": "https://www.orchnovala.org/",
+      "applyUrl": "https://www.orchnovala.org/join",
+      "blurb": "A community orchestra of volunteer and emerging professional musicians, formed in 2023 and led by its first music director, Ivan Shulman. It traces its roots to the Los Angeles Doctors Symphony Orchestra, which physicians founded in 1953 to support medical charities. It gives about five concerts a year, usually on Saturdays; its concerts page lists three for 2027, all in Santa Monica: February 20 and May 22 at Mt. Olive Lutheran Church and April 10 at the Broad Stage. Its home page calls its concerts free. It rehearses on most Tuesday evenings at Village Church on South Church Lane in Los Angeles.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season",
+        "source": "https://www.orchnovala.org/",
+        "asOf": "2026-12-24"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "verified",
+        "value": "Most Tuesday evenings, 7:30–10:00 PM, from early September to mid-June, with breaks over the winter holidays, at Village Church, 343 South Church Lane, Los Angeles (parking on site; bring your own music stand)",
+        "source": "https://www.orchnovala.org/join",
+        "asOf": "2026-12-24"
+      },
+      "commitment": {
+        "status": "verified",
+        "value": "About five concerts a year, usually on Saturdays",
+        "source": "https://www.orchnovala.org/join",
+        "asOf": "2026-12-24"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "verified",
+        "value": "No membership fees; members are expected to give a yearly tax-deductible donation, at a level that suits their finances",
+        "source": "https://www.orchnovala.org/join",
+        "asOf": "2026-12-24"
+      },
+      "goodFit": "Good fit if you play at an advanced level and want a community orchestra with no membership fee on the west side of Los Angeles, or your family would like to hear concerts in Santa Monica that its home page calls free.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Orchestra Nova LA",
+          "level": "Advanced",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "One community orchestra of professional and amateur musicians from many walks of life, led by Ivan Shulman. It isn't for beginners: players generally need a lot of recent orchestra experience, and seats depend on skill. Its About page says its mission is to support volunteer musicians, \"including youth\", but no page gives a minimum age, so ask them if your teen is interested."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-02-20",
+          "title": "A Night at the Opera",
+          "venue": "Mt. Olive Lutheran Church, 1343 Ocean Park Blvd, Santa Monica",
+          "program": "Music by Puccini, Dvořák, Rossini, Verdi and more, with a soprano and a tenor as soloists. Saturday, 7:30 PM. Its home page calls its concerts free; check their site for tickets.",
+          "from": {
+            "status": "unverified",
+            "source": "https://www.orchnovala.org/concerts"
+          },
+          "source": "https://www.orchnovala.org/concerts"
+        },
+        {
+          "date": "2027-04-10",
+          "title": "Symphony on Shuffle: Cupid's Playlist",
+          "venue": "The Eli and Edythe Broad Stage, Santa Monica Performing Arts Center, 1310 11th St, Santa Monica",
+          "program": "The program is still to be announced. Saturday, 7:30 PM. Its home page calls its concerts free; check their site for tickets.",
+          "from": {
+            "status": "unverified",
+            "source": "https://www.orchnovala.org/concerts"
+          },
+          "source": "https://www.orchnovala.org/concerts"
+        },
+        {
+          "date": "2027-05-22",
+          "title": "Revolution & Reverie",
+          "venue": "Mt. Olive Lutheran Church, 1343 Ocean Park Blvd, Santa Monica",
+          "program": "Its season finale, with Shostakovich's Symphony No. 5. Saturday, 8:00 PM. Its home page calls its concerts free; check their site for tickets.",
+          "from": {
+            "status": "unverified",
+            "source": "https://www.orchnovala.org/concerts"
+          },
+          "source": "https://www.orchnovala.org/concerts"
+        }
+      ],
+      "auditions": [
+        {
+          "level": "Advanced",
+          "instruments": "Openings posted for viola, double bass, bass clarinet, oboe, English horn and harp; other instruments may go on its sub or call list",
+          "window": {
+            "status": "verified",
+            "value": "Openings posted for viola, double bass, bass clarinet, oboe, English horn and harp. Its Join page says \"Auditions may be requested on occasion\"; no dates are posted",
+            "source": "https://www.orchnovala.org/join",
+            "asOf": "2026-12-24"
+          },
+          "status": "open",
+          "ages": [
+            18,
+            99
+          ],
+          "note": "Not for beginners: players generally need a lot of recent orchestra experience. To ask about joining, email the music director and the orchestra manager (addresses on its Join page) with your musical background, experience and level; the page says \"Auditions may be requested on occasion.\" It gives no date, deadline or minimum age. There's no membership fee, but members are expected to give a yearly tax-deductible donation.",
+          "source": "https://www.orchnovala.org/join"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.orchnovala.org/concerts",
+          "label": "Concerts (February 20, April 10 and May 22, 2027 in Santa Monica; read as a copy saved December 23, 2026)",
+          "retrievedAt": "2026-12-24"
+        },
+        {
+          "url": "https://www.orchnovala.org/",
+          "label": "Orchestra Nova LA home (2026–27 season; volunteer and emerging professional musicians; free concerts)",
+          "retrievedAt": "2026-12-24"
+        },
+        {
+          "url": "https://www.orchnovala.org/about",
+          "label": "About (formed in 2023; roots in the Los Angeles Doctors Symphony Orchestra, 1953)",
+          "retrievedAt": "2026-12-24"
+        },
+        {
+          "url": "https://www.orchnovala.org/join",
+          "label": "Join (Tuesday rehearsals at Village Church; openings; no membership fees)",
+          "retrievedAt": "2026-12-24"
+        }
+      ],
+      "lastVerified": "2026-12-24",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "tesserae-baroque",
+      "name": "Tesserae Baroque",
+      "type": "professional",
+      "lat": 34.0708,
+      "lng": -118.4059,
+      "area": "Los Angeles",
+      "metro": "Greater Los Angeles",
+      "website": "https://tesseraebaroque.org/",
+      "applyUrl": null,
+      "blurb": "A Baroque ensemble in Los Angeles, in its 15th season in 2026–27. Violinist Susan Feldman and cellist Leif Woodward are its founding members, and its 2023–24 musicians page lists 17 players. The concerts still to come this season are Bach's Musical Offering on February 13 at Trinity Lutheran Church in Pasadena; a concert with the Colburn Baroque Ensemble on April 2 at the Colburn School's Zipper Hall; and Monteverdi's 1610 Vespers on May 30, 2027 at All Saints' Episcopal Church in Beverly Hills. Its contact address is in Altadena.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27, its 15th season",
+        "source": "https://tesseraebaroque.org/",
+        "asOf": "2026-12-24"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "not_applicable"
+      },
+      "tuition": {
+        "status": "not_applicable"
+      },
+      "goodFit": "Good fit if your family or your young musician would like to hear Bach and Monteverdi played by a Baroque ensemble in Los Angeles. It isn't a youth program.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Tesserae Baroque",
+          "level": "Professional",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "The ensemble itself. Its 2023–24 musicians page lists 17 players, among them its founding members, Susan Feldman (violin) and Leif Woodward (cello). Its home, concerts, contact and musicians pages give no minimum age; check their site for how players join."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-02-13",
+          "title": "The Musical Offering",
+          "venue": "Trinity Lutheran Church, Pasadena",
+          "program": "Bach's late work, the Musical Offering (Musikalisches Opfer). Saturday, 7:00 PM.",
+          "from": {
+            "status": "unverified",
+            "source": "https://tesseraebaroque.org/concerts/"
+          },
+          "source": "https://tesseraebaroque.org/concerts/"
+        },
+        {
+          "date": "2027-04-02",
+          "title": "Music worth 1000 words",
+          "venue": "Zipper Hall, The Colburn School",
+          "program": "A guest director leads Tesserae and the Colburn Baroque Ensemble, the third time Tesserae and Colburn have worked together. Friday, 7:00 PM.",
+          "from": {
+            "status": "unverified",
+            "source": "https://tesseraebaroque.org/concerts/"
+          },
+          "source": "https://tesseraebaroque.org/concerts/"
+        },
+        {
+          "date": "2027-05-30",
+          "title": "Monteverdi's 1610 Vespers",
+          "venue": "All Saints' Episcopal Church, Beverly Hills",
+          "program": "Monteverdi's Vespers of 1610, with a guest director. Sunday, 5:00 PM.",
+          "from": {
+            "status": "unverified",
+            "source": "https://tesseraebaroque.org/concerts/"
+          },
+          "source": "https://tesseraebaroque.org/concerts/"
+        }
+      ],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://tesseraebaroque.org/concerts/",
+          "label": "2026–2027 Concerts (read as a copy saved December 23, 2026)",
+          "retrievedAt": "2026-12-24"
+        },
+        {
+          "url": "https://tesseraebaroque.org/",
+          "label": "Tesserae Baroque home (15th season, 2026–2027; the same concerts)",
+          "retrievedAt": "2026-12-24"
+        },
+        {
+          "url": "https://tesseraebaroque.org/contact-us/",
+          "label": "Contact (its address, in Altadena; © 2025)",
+          "retrievedAt": "2026-12-24"
+        },
+        {
+          "url": "https://tesseraebaroque.org/2023-2024-musicians/",
+          "label": "2023–2024 Musicians (17 players, founding members; an older page)",
+          "retrievedAt": "2026-12-24"
+        }
+      ],
+      "lastVerified": "2026-12-24",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "la-youth-phil",
+      "name": "Los Angeles Youth Philharmonic",
+      "type": "youth",
+      "lat": 34.1466,
+      "lng": -118.1233,
+      "area": "Pasadena and Downtown LA",
+      "metro": "Greater Los Angeles",
+      "website": "https://layouthphilharmonic.com/",
+      "applyUrl": "https://layouthphilharmonic.com/audition/",
+      "blurb": "A youth orchestra, band and choir program built around three summer concerts, founded in the 2018–19 season; 2026–27 is its ninth. Players audition by video, then choose one or more of the 2027 concerts (June, July and August; dates to be announced, the June one at Walt Disney Concert Hall) and pay $450 for each. Each concert has its own rehearsals in the days before it, typically at a school or church in Pasadena or downtown Los Angeles; in summer 2026 they were at Pasadena Christian School and Holliston United Methodist Church, both in Pasadena. It has two orchestras: one mainly for high school players, one mainly for middle school and upper elementary players. After the summer season it forms chamber groups of 12 to 25 players, on registration, for a chamber music series at Carnegie Hall in New York and the Colburn School in Los Angeles (dates to be announced). It takes students from anywhere but provides no housing.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season (its ninth)",
+        "source": "https://layouthphilharmonic.com/about-2/",
+        "asOf": "2026-12-25"
+      },
+      "ages": [
+        10,
+        22
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion"
+      ],
+      "rehearsal": {
+        "status": "verified",
+        "value": "For each concert, typically three long rehearsals that week (Tuesday to Thursday, four to eight hours each, for example 2:00–8:00 PM), a full rehearsal the day before the concert, then a dress rehearsal at Walt Disney Concert Hall on concert day. For the August concert, long weekend rehearsals, some starting a weekend earlier. Places change: typically a school or church in Pasadena or downtown Los Angeles, sent only to accepted players. Exact 2027 dates are typically confirmed in April or May",
+        "source": "https://layouthphilharmonic.com/audition/",
+        "asOf": "2026-12-25"
+      },
+      "commitment": {
+        "status": "verified",
+        "value": "Orchestra and band players choose one, two or all three summer concerts (the choirs, the first two); each one comes with that concert's rehearsals. Returning players audition again every year",
+        "source": "https://layouthphilharmonic.com/audition/",
+        "asOf": "2026-12-25"
+      },
+      "financialAid": {
+        "status": "verified",
+        "value": true,
+        "source": "https://layouthphilharmonic.com/audition/",
+        "asOf": "2026-12-25"
+      },
+      "tuition": {
+        "status": "verified",
+        "value": "$450 per concert once accepted, plus a non-refundable $100 audition application fee ($120 for a late audition). Limited financial aid and scholarships, case by case, for students who show financial need, as funds allow",
+        "source": "https://layouthphilharmonic.com/audition/",
+        "asOf": "2026-12-25"
+      },
+      "goodFit": "Good fit if your child would like a summer orchestra rather than a weekly one, can audition by video, and can keep most of a week free for each concert you sign up for.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Los Angeles Youth Philharmonic Orchestra",
+          "level": "Advanced",
+          "ages": [
+            13,
+            22
+          ],
+          "desc": "Orchestra 1: mainly high school players, at its own playing levels 9–12. Eighth and ninth graders are placed in Orchestra 1 or 2 to balance the groups. College students (typically 19–22) can audition for the orchestras too."
+        },
+        {
+          "name": "Los Angeles Youth Symphony Orchestra",
+          "level": "Intermediate",
+          "ages": [
+            10,
+            14
+          ],
+          "desc": "Orchestra 2: mainly middle school and upper elementary players, at its own playing levels 6–12. Some instruments are placed by the music, whatever the player's grade."
+        }
+      ],
+      "performances": [],
+      "auditions": [
+        {
+          "level": "Intermediate",
+          "instruments": "Strings, woodwinds, brass and percussion (orchestras and bands); also piano and organ",
+          "window": {
+            "status": "verified",
+            "value": "Regular round: apply January 15 – March 31, 2027; the audition video is due by March 31 and results come April 21, 2027. The early round's deadline was December 23, 2026. Late auditions are case by case, by email, and some sections may be full. Published deadlines aren't extended",
+            "source": "https://layouthphilharmonic.com/audition/",
+            "asOf": "2026-12-25"
+          },
+          "status": "upcoming",
+          "opensOn": "2027-01-15",
+          "closesOn": "2027-03-31",
+          "ages": [
+            10,
+            22
+          ],
+          "note": "For grades 5–12 and college students (typically ages 19–22); the bands start at grade 7. Players need at least its Playing Level 5–6 (its own scale) for the orchestras and bands; piano and organ take only levels 9–12. Below grade 5, only piano, violin, cello and voice students at its playing levels 10–12, \"with distinction\", may apply. Online only: an application form, then an audition video (a Google account is needed). The application fee is $100, non-refundable ($120 for a late audition); accepted players then pay $450 per concert. Returning players audition every year. Open to students from anywhere; it provides no housing.",
+          "source": "https://layouthphilharmonic.com/audition/"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://layouthphilharmonic.com/audition/",
+          "label": "Auditions (2026–27 rounds, fees, who can apply, how rehearsals work; page changed November 13, 2026)",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "url": "https://layouthphilharmonic.com/about-2/",
+          "label": "About (founded in the 2018–19 season; 2026–27 is its ninth)",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "url": "https://layouthphilharmonic.com/performing-ensemble/",
+          "label": "Performing Ensemble (the two orchestras, bands and choirs, and who each is for)",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "url": "https://layouthphilharmonic.com/rehearsal-calendar/",
+          "label": "Rehearsal Schedule for summer 2026 (last season: rehearsal places in Pasadena; read as a copy saved December 14, 2026)",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "url": "https://layouthphilharmonic.com/band-2/",
+          "label": "Wind/Percussion audition requirements (woodwind, brass and percussion; page changed April 2, 2024)",
+          "retrievedAt": "2026-12-25"
+        },
+        {
+          "url": "https://layouthphilharmonic.com/donate/",
+          "label": "Donate (a California nonprofit, 501(c)(3); scholarships and financial aid)",
+          "retrievedAt": "2026-12-25"
+        }
+      ],
+      "lastVerified": "2026-12-25",
+      "listingStatus": "in_review",
       "provenanceType": "curated"
     }
   ]

@@ -275,3 +275,372 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 - **Crescendo Youth Orchestra** — hold. It is the new name of Fortissimo, a strings program in San Marcos schools ([Palomar College program, April 4, 2026](https://www.palomar.edu/palomarperforms/wp-content/uploads/sites/119/2026/04/SP26-Joyful-Discoveries-Program.pdf)), and it plays at Palomar again on April 10, 2027. Four searches found no page of its own, and nothing says who can join.
 - **MSLM Chamber Orchestra** — hold. MSLM's [events page](https://www.mslmorchestra.com/events/) shows nothing after June 2026. MSLM's youth orchestras are live on Tutti and the page shows nothing new for them either, so check them first in the February sweep.
 - **San Diego Young Artists Symphony** — dropped. Two searches found no site and nothing dated.
+
+### 2026-12-18 — 3 drafted, 2 on hold · waiting for Milai's "publish"
+
+**Orchestra Santa Monica** (`orchestra-santa-monica`), **Santa Monica Symphony** (`sm-symphony`) and **Southern California Philharmonic** (`socal-phil`). All three show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-18, except Santa Monica Symphony's audition window (2026-12-09, the date of the copy it was read from).
+
+**The second check.** A separate Claude compared 45 facts with 18 saved pages: 43 matched, 2 were overstated, and both were changed. Four of its side notes led to more careful wording too.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `socal-phil` | Who can audition | "Ages 13–99", without saying 13 isn't a posted minimum | No minimum age is posted; members include students as young as 13. Same in the group line, and "(13 or older)" is gone from "Good fit if" |
+| `socal-phil` | Instruments | "Strings · Percussion" | Row left empty: it calls itself a full orchestra, and its pages name only the current openings. The audition line says "Openings posted for strings and percussion; ask about other instruments" |
+| `socal-phil` | Spring concerts (side note) | "Free; a $20 donation is suggested" | Adds that you need a free ticket (paper tickets at the door) and that its concerts page says more details are coming soon |
+| `sm-symphony` | Audition window date (side note) | as of 2026-12-18 | as of 2026-12-09: the page could only be read as a copy saved that day |
+| `sm-symphony` | Description (side note) | "five a year", with three concerts listed | Says the three still to come this season, in 2027, are at Barnum Hall and the JAMS Performing Arts Center |
+| `orchestra-santa-monica` | Audition note (side note) | — | Adds that its Openings page was last updated in July 2025 |
+
+**Question for Milai: the Southern California Philharmonic's Instruments row.** Empty, a parent who filters by instrument won't find it. "Strings · Percussion" would help string families find it, but reads as if it had no winds or brass. The card has the more careful version until she says.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `orchestra-santa-monica` | Eli and Edythe Broad Stage, 1310 11th St, Santa Monica, where all its recent concerts are | Mapcarta's page for the Broad Stage |
+| `sm-symphony` | Barnum Hall, 600 Olympic Blvd, Santa Monica, where two of its three 2027 concerts are | Mapcarta's page for Santa Monica High School, whose campus Barnum Hall is on. It marks the school, not the hall; expect it to be within about a quarter mile. |
+| `socal-phil` | St. Paul's Episcopal Church, 1221 Wass Street, Tustin, where its concerts are | churcheslist.com's coordinates for that address |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **All three pins are concert halls,** as for Thousand Oaks Philharmonic and Redlands Community Orchestra. Orchestra Santa Monica and Santa Monica Symphony give only a P.O. Box, and no page of theirs says where they rehearse. The Southern California Philharmonic rehearses on Monday evenings "in Costa Mesa" without naming the place; its office address (13217 Jamboree Rd #231, Tustin) has a unit number, and no search returned a map page for it. Its dress rehearsals and concerts are in Tustin.
+2. **Orchestra Santa Monica is typed community,** the queue's guess. Its Openings page invites "advanced non-professional (non-union) players" to audition for volunteer seats, which suggests its other players are union professionals, and its grants include the Musicians Performance Trust Fund and the Performing Arts Equitable Payroll Fund. Professional would also be fair.
+3. **Orchestra Santa Monica shows no instruments.** Its pages don't name any (it is a symphony orchestra of 50 to 70+ players). Same rule as Channel Islands: only what its pages name.
+4. **Orchestra Santa Monica at 18–99, Advanced.** No minimum age is given; its seats are for "advanced" non-professional players. The card says to ask about a teen.
+5. **Santa Monica Symphony at 5–99.** Its audition page welcomes volunteer musicians "of all ages and backgrounds". 5 is the floor used for Redlands Community Orchestra; the card says there's no minimum age and to ask before a younger child applies.
+6. **Santa Monica Symphony's "Year-round" badge** rests on its audition page's "open throughout the year".
+7. **The Southern California Philharmonic at 13–99 for the orchestra** ("students as young as 13 performing alongside lifelong musicians in their 90s") **and 5–29 for its Young Artists Solo Competition,** listed as a second group, like Thousand Oaks Philharmonic's: the divisions run from 13 and under to 19–29, and its home page says competitors have been as young as 5.
+8. **The Southern California Philharmonic's spring concerts** take their year from its Young Artists page (February 26–27, April 9–10, June 4–5, 2027). Its home and Tickets pages list the same dates and longer titles without a year, so the cards use plain titles ("Young Artists concert: instrumental winners").
+
+**Where pages are old or disagree**
+
+- **Santa Monica Symphony's audition page** could only be read as a copy saved December 9, 2026. Its footers say "© 2025", though its pages were edited in 2026.
+- **Orchestra Santa Monica's Openings page** was last updated July 31, 2025.
+- **The Southern California Philharmonic's home page** still describes the 2025 competition (applications August 15 – September 30, 2025; winners in spring 2026). Its Young Artists page is newer: the 2026–27 competition is closed, and 2027–28 applications open in September 2027. The card follows the newer page. Its Tickets page's description still says "2025-26 season".
+- **The Southern California Philharmonic's audition page** names openings for strings and percussion in its text; its page description also mentions harp and piano. The card uses the text.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Orchestra Santa Monica** — rehearsals; commitment; dues; audition dates; financial aid; which instruments it needs.
+- **Santa Monica Symphony** — rehearsals; commitment; dues; financial aid.
+- **Southern California Philharmonic** — commitment; dues; audition dates; the competition's entry fee; financial aid.
+
+**Checked, not written up**
+
+- **Peninsula Symphony** — hold, for the pin (the queue has the details). Everything else is ready, from its own pages: a community orchestra founded in March 1967 by Joseph Valenti and twelve musicians, grown to 60–80 players, led by David Cubek since 2022. Free concerts (admission and parking) at Redondo Union High School Auditorium, 222 N Pacific Coast Highway, Redondo Beach, on Sundays from 5 to 7 PM: February 28 (Sibelius, with Kristie Su), April 25 (Shostakovich 5) and June 27, 2027 (Elgar, with the Knox winner). The 2027 Edith Knox Performance Competition, for instrumentalists under 25 on June 1 of the competition year, takes applications November 1 – December 31, 2026 ($50, non-refundable); preliminaries January 16 and finals February 27, 2027 (free to attend, 1:30–5 PM); prizes $2,000, $1,000, $750 and two $500 honorable mentions. It also co-sponsors a youth orchestra for players through age 18, run as a Los Angeles Harbor College Extended Education course; that page gives no dates, so it would go in the description with "ask whether it is running this year". Pages saved: its 2026–27 season, About, About the Orchestra, Youth Orchestra, Edith Knox Competition and Venue pages.
+- **Claremont Concert Orchestra** — hold. Playing (concerts March 6–7 and May 1–2, 2027, at Garrison Theater), but its audition page is for students of the four colleges.
+- **The Chapman Orchestra** — still next. Its 2026–27 auditions were open to high school students, community members and alumni (videos due September 3); concert dates and a map page for the Musco Center are still to find.
+
+**How the run went.** 75 web look-ups of the 85 allowed. One page open brought up a permission card: a Wikipedia link a search gave as wikipedia.com redirected to wikipedia.org. It timed out after about five minutes and was withdrawn; nothing else waited on it, and Mapcarta gave the coordinates instead. Next runs: don't open wikipedia.com links; search Mapcarta instead. The queue had the wrong site for the Southern California Philharmonic (it is socalphil.org).
+
+### 2026-12-21 — 4 drafted, 0 on hold · waiting for Milai's "publish"
+
+**The Chapman Orchestra** (`chapman-orchestra`), **California Chamber Orchestra** (`cal-chamber`), **Bach Collegium San Diego** (`bach-collegium-sd`) and **Burbank Philharmonic Orchestra** (`burbank-phil`). All four show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-21.
+
+**The second check.** A separate Claude compared 50 facts with 27 saved pages: 40 matched, 10 were overstated, and all 10 were changed. The two cards that changed most (Chapman and Bach Collegium) were checked again in their final wording: 23 facts, all matched.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `chapman-orchestra` | Who can audition | "Strings, winds, brass, percussion" | "Orchestra instruments; the page doesn't say which" |
+| `chapman-orchestra` | Instruments | the same four families | adds harp. The only page found that names instruments is its March 2024 program, and the group line now says so |
+| `cal-chamber`, `bach-collegium-sd`, `burbank-phil` | Ages of the players (5 facts) | "18–99", with no comment | each group line says that its pages give no minimum age |
+| `bach-collegium-sd` | March 5 and April 9 concerts (2 facts) | the noon concert only | also the second performance on its GivingBACH page (March 5 at 5:00 PM at The Vi at La Jolla; April 10 at 7:00 PM in Tijuana), and "check their site before you go" |
+| `burbank-phil` | Competition dates | every round "in Burbank" | only the finals have a place: the Salit Conservatory of Music |
+
+- The checker first read Bach Collegium's two pages as disagreeing about March 5 and April 9–10. They list the same program in two series, as they do in November and February. With both on the card, it agreed.
+- Side notes, also acted on: the Chapman card says no later audition round is posted yet; the Bach Collegium card says its site *lists* Bach at Noon and GivingBACH under "Free Concerts", because only its menu says so and no concert page gives a price.
+
+**Question for Milai: the "Concert tickets" line on a card.** When a group has free concerts and also concerts whose price we don't know, that line says just "Free". On Bach Collegium's card it would have covered its ticketed concerts in March and May too, so for now all six of its concerts say "Check their site", and the free ones say in words that its site lists them as free. A small change to the page could make the line say "Some free; check their site". No live card shows the problem today.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `chapman-orchestra` | Musco Center for the Arts, 415 North Glassell, Orange, its concert hall on campus | Waymarking's page for the hall (N 33° 47.653, W 117° 51.157) |
+| `cal-chamber` | The Merc at the Old Town Temecula Community Theater, 42051 Main Street, Temecula, one of the two halls on its Venues page | Mapcarta's page for Old Town Temecula. It marks the neighborhood, not the theater; expect it to be within about half a mile. |
+| `bach-collegium-sd` | All Souls' Episcopal Church, 1475 Catalina Blvd., San Diego (Point Loma), where it is ensemble-in-residence | churcheslist.com's coordinates for that address |
+| `burbank-phil` | Burbank High School, 902 N. 3rd St., whose Wolfson Auditorium had its March 2026 concert | Mapcarta's page for the school |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **Chapman is typed collegiate, ages 14–99.** Chapman students play in it, and high school students, community members and alumni can audition. The page gives no minimum age or grade; 14 is the usual age for ninth grade.
+2. **Chapman's audition round shows as closed.** "By September 3" stands under the heading "2026-2027 AUDITIONS", so it means September 3, 2026.
+3. **Burbank Philharmonic is typed professional.** The queue had guessed community. Its About page says "the only professional orchestra in the San Fernando Valley".
+4. **Burbank's two programs for young people are listed as groups,** like Thousand Oaks Philharmonic's. The competition shows ages 5–30 (the page sets only the upper limit; 5 is the floor used before). The Discovery Conductor Project shows 14–18 (high school students, 18 or younger).
+5. **Burbank's pin is a concert hall** and so is California Chamber Orchestra's. Burbank has only a P.O. Box. California Chamber Orchestra's only street address is a mailing address with a suite number (43460 Ridge Park Drive, Ste 220, Temecula), and its concerts move between Temecula and Murrieta.
+6. **California Chamber Orchestra and Bach Collegium show no instruments.** Their pages name single players, not sections. Same rule as Orchestra Santa Monica.
+7. **Bach Collegium counts as an orchestra.** It calls itself an early music ensemble, with professional singers and a period-instrument chamber orchestra.
+8. **Chapman's instruments come from its March 2024 program,** the only page found that names them. The card says so.
+9. **No children's or students' names.** Burbank's pages name its young winners; the listing doesn't.
+
+**Where pages are old or disagree**
+
+- **Burbank's Discovery Conductor Project:** its home page and the project's page both say applications are open, but the project's page gives the deadline as November 16, 2026. The card says closed, and to ask.
+- **Burbank's concerts:** no search returned its Concerts page, and its home page names no coming concert, so the card lists only the competition finals.
+- **California Chamber Orchestra, January 9:** the concert's own page couldn't be opened (its site refused each time), so the start time, program and tickets say to check their site. A search result from another calendar (cmsocal.org) puts this concert at the Golden Bears Theater in Temecula; the orchestra's home page and a second page of its own both say Murrieta United Methodist Church. The card follows the orchestra.
+- **California Chamber Orchestra's About page** has no date. It says four concerts a season, mainly at the Old Town Temecula Community Theater. This season's are elsewhere, so the card doesn't repeat that.
+- **Bach Collegium's What We Do page** is from about 2025. Only its founding year and its two residencies are used. Its Bach at Noon and Bachfest pages could only be read as saved copies with no date, but every concert on them is dated 2027 (or fall 2026).
+- **Chapman's list of ensembles** says they are open to "any Chapman student"; the orchestra's own, newer page adds high school students and community members. The card follows the orchestra's page.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **The Chapman Orchestra** — rehearsals; tuition, and whether you have to enroll; financial aid; concert dates (none found in five searches); next year's audition dates.
+- **California Chamber Orchestra** — start time, program and ticket price on January 9; rehearsals; commitment.
+- **Bach Collegium San Diego** — ticket prices for its March and May concerts; whether its free concerts need a reservation; rehearsals; commitment.
+- **Burbank Philharmonic Orchestra** — the competition's entry fee, or whether there is one; start time and ticket price of the finals; its next concerts; rehearsals; commitment.
+
+**Checked, not written up** (four is the day's limit; all are `next` in the queue)
+
+- **Downey Symphony Orchestra** — playing. [Its concerts page](https://www.downeysymphony.org/concerts.html) has a free concert on April 10, 2027 at the Downey Theatre.
+- **Whittier Regional Symphony** — its [57th Young Adult Artists' Competition](https://whittierregionalsymphony.org/young-artist-competition/) is March 6, 2027 (strings and voice; applications due February 17; $75 fee). Its concerts page still shows January 2025.
+- **Corona Symphony Orchestra** — ["Save the date"](https://coronasymphonyorchestra.org/concerts/) for March 20, 2027. It has a Youth Conservatory page to look at.
+- **Temecula Valley Symphony** — [31st season](https://temeculavalleysymphony.org/), concerts February 5, March 14 and May 16, 2027.
+- **La Mirada Symphony** — a new name, found by chance: [free concerts](https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/) January 24, March 14 and May 16, 2027. Added as row 43.
+
+**Peninsula Symphony's pin: settled, off hold.** It has a street address after all: its office, 916 Silver Spur Road #303, Rolling Hills Estates. No map page covers that building, but [Mapcarta's page for the Regal Promenade movie theater](https://mapcarta.com/N1839100824), close by, gives 33.77194, -118.37249. That is well inside the ±3 miles accepted on 2026-07-06, and it isn't on top of Beach Cities Symphony's pin. It is now first in line, so it can be written up on the next run, before its competition closes on December 31.
+
+**How the run went.** 83 web look-ups of the 85 allowed. No permission card came up. A few searches limited to one site failed with an error and worked on a second try. For next runs: no search returned Burbank's Concerts page or any Chapman orchestra dates, so leave those two for the February sweep.
+
+### 2026-12-22 — 4 drafted, 0 on hold · waiting for Milai's "publish"
+
+**Peninsula Symphony** (`pensym`), **Downey Symphony Orchestra** (`downey-so`), **Whittier Regional Symphony** (`whittier-rs`) and **Corona Symphony Orchestra** (`corona-so`). All four show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-22, except two facts read from copies saved on 2026-12-21 (Downey's April 10 ticket price and Whittier's competition dates), which carry that date.
+
+**The second check.** A separate Claude compared 50 facts with 17 saved pages: 42 matched, 8 were overstated, and all 8 were changed. Whittier's card, which changed most, was checked again in its final wording: 15 facts, 12 matched. The other 3 are its 5–99 ages (the question below).
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `pensym`, `whittier-rs` | Ages of the whole listing (2 facts) | "5–99", with no comment | each description says that no page gives a youngest age |
+| `whittier-rs` | Young Adult Artists' Competition, as a group and as an audition (2 facts) | "Ages 5–99", and "the page gives no age limits" at the end | starts with the ages: none on the page; it is called a Young Adult competition, so ask whether your child's age fits |
+| `whittier-rs` | January 17 concert, place | "12417 E. Philadelphia St." | the auditorium is at the end of Bailey on Whittier Ave., not on Philadelphia St. (the school's official address); free parking next to it |
+| `downey-so` | Description and the orchestra's line (2 facts) | "Its pages don't say who plays in it or how to join" | "Check their site for who plays in it and how to join": its Musicians page couldn't be opened |
+| `corona-so` | Description | "its pages give no ages, times or prices" for the Youth Conservatory | "check their site": its Conservatory page was never opened (no search returned it) |
+
+- A side note from the re-check, also acted on: Whittier's description now says its concerts start at 3 PM, with one intermission, and end around 5 PM (its About page).
+- Side notes left as they are: Whittier's Membership and Volunteer pages weren't opened (the About page says membership is in the Symphony Association, with donations), and Peninsula's competition closes December 31 (in the pull request, for Milai).
+
+**Question for Milai: ages for a competition whose page gives none.** Whittier's Young Adult Artists' Competition states no age limits at all, only that applicants under 18 give a parent's or guardian's details. Every card needs a youngest and an oldest age, so it shows 5–99 (the floor used before, and 99 for "no limit"), and its text says the page gives none and to ask. Both checkers would rather the ages said "Check their site", which a card can't show today. Keep 5–99 with the text, or another rule? The card has the careful text until she says.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `pensym` | Its office, 916 Silver Spur Road #303, Rolling Hills Estates (on its home, season, About and Youth Orchestra pages) | Mapcarta's page for the Regal Promenade movie theater nearby (33.77194, -118.37249), settled on 2026-12-21 |
+| `downey-so` | Downey Theatre, 8435 Firestone Blvd, Downey, where its concerts page says all 2026–27 concerts are | overlookmaps.com's page for the Downey Theatre at that address. The page doesn't label coordinates; these are the map center in its events link (33.93904, -118.12931). No Mapcarta page came up for the theater. Worth a look on the map. |
+| `whittier-rs` | Vic Lopez Auditorium on the Whittier High School campus, where it rehearses and plays (its Maps & Directions page) | Mapcarta's page for the Vic Lopez Auditorium (33.98091, -118.04365), which puts it 410 feet east of Whittier High School |
+| `corona-so` | Northpoint Church, 988 West Ontario Avenue, Corona, where its next concert is | the map embedded in the church's own Location page (about 33.857516, -117.58255). No Mapcarta page came up for the church. |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **All four are typed community,** the queue's guess. No page of theirs says whether players are paid. Downey's site calls it "one of the best metropolitan orchestras in Southern California", so professional would also be fair there; its level is Advanced.
+2. **Peninsula Symphony's pin is its office, not its concert hall.** Its concerts are at Redondo Union High School, where Beach Cities Symphony is pinned; the office (settled 2026-12-21) keeps the two pins apart, and the card says where the concerts are.
+3. **Peninsula Symphony's youth orchestra is in the description only.** Its page (young musicians through age 18 who play an orchestral instrument; a Los Angeles Harbor College Extended Education course) gives no dates, so it isn't listed as a group, and the card says to ask whether it is running this year.
+4. **Competitions as groups,** as for Thousand Oaks Philharmonic and Burbank: Peninsula's Edith Knox competition shows 5–24 (under 25 on June 1, 2027; 5 is the floor used before), Whittier's Young Adult Artists' Competition 5–99 (the question above).
+5. **Ages 18–99** for Downey and Corona, and for the orchestras themselves at Peninsula and Whittier: no page gives a minimum age, and each card says so (Downey's: check their site for any age limits).
+6. **Instruments.** Peninsula shows strings, winds, brass and percussion (it grew to "a full symphonic ensemble"; its youth orchestra is for anyone who plays "an orchestral instrument"). Downey, Whittier and Corona show none, because their pages don't name sections. Whittier's 2027 competition is for strings and voice, and its audition line says so; its Instruments row stays empty, as for the Southern California Philharmonic (Milai's open question from 2026-12-18).
+7. **No soloists' names.** Young competition winners aren't named (Whittier's January soloist), and neither are guest soloists whose pages don't say they are adults (Peninsula's February 28 violinist, Downey's April 10 pianist).
+8. **Corona's only concert has no title, time or price yet.** The card calls it "Concert (details to come)" and points to its concerts page; its season line is the "save the date".
+9. **Whittier's rehearsal line is a place only:** the Vic Lopez Auditorium, unless noted otherwise. Days and times aren't posted.
+10. **Downey's title for April 10** ("Beethoven's Fifth and Chopin's Second Piano Concerto") describes the program; its page gives the concert no title.
+11. **Corona's Youth Conservatory sign-up site** (coronasymphonyorchestra.coursestorm.com) counts as its own page: the orchestra's site links its Youth Conservatory, and the sign-up site is the Corona Symphony Conservatory's, linking back to the orchestra.
+
+**Where pages are old or disagree**
+
+- **Four pages could only be read as copies saved on 2026-12-21:** Downey's concerts page, Whittier's competition and concerts pages, and Peninsula's Youth Orchestra page.
+- **Downey's concerts page** says all 2026–27 concerts are at the Downey Theatre, but lists its August 5 concert in Furman Park. The season picture on its home page is still labeled "25-26".
+- **Downey's Musicians page** couldn't be opened: its address sends the reader back and forth between http and https.
+- **Downey's daytime concerts** for third graders (October 22) and fifth graders (April 8, 2027, joined by students of Downey and Warren high schools) are not open to the public; the card mentions them without dates.
+- **Whittier's Upcoming Concerts page** still shows January 26, 2025 (and a May 3, 2026 garden tour); its home page has the 2026–27 concerts. The card follows the home page.
+- **Whittier's About page** says it has given free concerts for "more than 95 years", but dates its start to 1932. The card gives the founding story, not the number.
+- **Peninsula's Youth Orchestra page** calls the group both "Peninsula Symphony Youth Orchestra" and "Peninsula Youth Symphony Orchestra".
+- **Corona's home page** describes an October 12, 2024 concert as its newest; the "save the date" for March 20, 2027 is newer (page changed December 13, 2026). Its concert archive needs JavaScript and couldn't be read.
+- **Corona's sign-up site** lists a "September 2026" course, but that page failed to open, and no search returned the orchestra's /conservatory/ page.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Peninsula Symphony** — rehearsals; commitment; dues; how to join; financial aid; whether its youth orchestra runs this year, and when.
+- **Downey Symphony Orchestra** — who plays and how to join; rehearsals; commitment; dues; financial aid.
+- **Whittier Regional Symphony** — rehearsal days and times; how to join; commitment; dues; financial aid; the competition's age limits.
+- **Corona Symphony Orchestra** — the March 20 concert's time, program and price; how to join; rehearsals; commitment; dues; financial aid; the Youth Conservatory's ages, times and prices.
+
+**Checked, not written up** (four is the day's limit)
+
+- **Sea Coast Symphony** — playing: [Pops Concert June 12, 2027](https://seacoastsymphony.com/), 7:30 PM at San Juan Hills High School. Now `next`.
+- **South Coast Symphony** — playing: [its season page](https://www.southcoastsymphony.org/season) says the 2026–2027 season "is already underway"; no dated concerts on that page. Now `next`.
+- **Moorpark Symphony Orchestra** — playing: [2026–27 season](https://www.moorparksymphony.com/tickets), with concerts March 13 and May 15, 2027 still to come. Now `next`.
+- **Hollywood Philharmonic** — still `next (check activity)`: two searches found no page of its own.
+
+**How the run went.** 55 web look-ups of the 85 allowed. No permission card came up. Searches limited to the group's own site found pages that plain searches missed (Downey, Whittier, Corona, and today's activity checks). For next runs: Temecula Valley Symphony and La Mirada Symphony are first in line, then Sea Coast, South Coast and Moorpark.
+
+### 2026-12-23 — 4 drafted, 1 on hold · waiting for Milai's "publish"
+
+**Temecula Valley Symphony** (`temecula-vs`), **La Mirada Symphony** (`la-mirada-symphony`), **Sea Coast Symphony** (`sea-coast-symphony`) and **South Coast Symphony** (`south-coast-symphony`). All four show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-23, except Sea Coast's season line, read from a copy of its home page saved on 2026-12-22, which carries that date.
+
+**The second check.** A separate Claude compared 39 facts with 21 saved pages: 37 matched, 1 was overstated and 1 was wrong, and both were changed to its wording. Checked again in the final wording: 39 of 39 matched.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `la-mirada-symphony` | Description (wrong) | "This season runs from chamber music in January" | "The rest of this season runs from…": the season opened with *The Phantom of the Opera* on October 22, 2026 |
+| `sea-coast-symphony` | Description (overstated) | "The only concert its site lists so far" | "The only upcoming concert on its home page": no other page of its site was read |
+
+- A side note, also acted on: Temecula's group line now says its 2022–23 audition page was for volunteer openings and asked new players to attend every rehearsal and concert.
+- Side notes left as they are: Temecula's ticket prices (judgment call 6) and its founding year (below).
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `temecula-vs` | Golden Bears Theater, Temecula Valley High School, 31555 Rancho Vista Road, Temecula: the first of the five halls on its Venue & Parking page. Its only address is a P.O. Box, and its rehearsal places move. | Mapcarta's page for Temecula Valley High School (33.50103, -117.11656) |
+| `la-mirada-symphony` | La Mirada Theatre for the Performing Arts, 14900 La Mirada Boulevard (the address on Cinema Treasures' page for it), where all its concerts are. Its only address is a P.O. Box. | Mapcarta's page for La Mirada Towne Center (33.89668, -118.00673) says the theatre is 860 feet west of it, so the pin is moved that far west (33.8967, -118.0096). No map page for the theatre itself came up. Worth a look on the map. |
+| `sea-coast-symphony` | San Juan Hills High School, 29211 Stallion Ridge, San Juan Capistrano (Wikipedia's address), where its only posted concert is. Its only address is a P.O. Box in Dana Point, a few miles away; the card's area says Dana Point. | Wikipedia's page for the school (33.50139, -117.62250, read as a copy saved 2026-11-23) |
+| `south-coast-symphony` | Coast Hills Auditorium, 5 Pursuit, Aliso Viejo, where its venue page says its 2026–27 concerts are | churcheslist.com's coordinates for Coast Hills Community Church, at the same address (33.552815, -117.72557) |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **South Coast Symphony is typed professional.** The queue had guessed community. Its Orchestra page says "Our professional 65-member orchestra", so tuition and financial aid are hidden, as for other professional orchestras.
+2. **The other three are typed community.** Temecula's and La Mirada's own pages call them community orchestras. Sea Coast's pages don't say whether its players are paid; community was the queue's guess.
+3. **All four are pinned where they play** (as Burbank, Downey and Corona were): none gives a street address of its own. Temecula's hall is one of five it uses.
+4. **Ages 18–99** for all four: no page gives a minimum age, and each group line says so.
+5. **Temecula's audition page is from the 2022–23 season.** Rehearsals and commitment show "Check their site" (pointing to that page); the group line says what the page said then (volunteer openings, Thursday-evening rehearsals in Temecula and Murrieta, every rehearsal and concert). Its instruments come from that page's list of openings, and the group line says so.
+6. **Temecula's ticket prices are not on the card.** Its Ticket Information page (changed October 29, 2025) lists $35 for adults, $30 for seniors and military, $20 for students under 25, and free entry for children under 12, but names no season. The concerts say "Check their site". The checker noted the prices too; showing them in words with that date would be the alternative.
+7. **Temecula's "Saturday, March 3" concert is not in the concert list** (March 3, 2027 is a Wednesday); the description mentions it and says to check the date.
+8. **Temecula's March 14 start time:** its home page prints "a5 2:00 PM" and its calendar gives none, so the card quotes it and says to check.
+9. **No soloists' names:** La Mirada's guitarist, South Coast's singers and guest conductor, and the young competition players are not named.
+10. **South Coast's Young STARS of the Future competition is not listed as a group or audition:** its page showed no text, so no ages, dates or rules were found. The March 20 concert carries its name, and the description says to check their site for how to enter. Its Koncerts for Kids (free November school concerts for fourth graders, through the schools) are in the description only.
+11. **La Mirada's May 16 concert** features winners of the MTAC Whittier Branch Concerto Competition, which another group runs; it is not listed as an audition.
+12. **The Temecula Valley Youth Symphony** (`tvys`, already live) stays its own listing; the Temecula Valley Symphony's description points to it.
+
+**Where pages are old or disagree**
+
+- **Temecula's About page** (changed December 12, 2025) says it started in 1999 as the Inland Valley Symphony, but its home page calls 2026–27 its 31st season, which would mean an earlier start. The card gives no founding year.
+- **Temecula's Venue & Parking page** (September 2025) lists five halls without saying which concert is where, and no 2027 concert names a place yet. Its events export page showed the same text as its home page.
+- **La Mirada's pages** give both 1963 and 1964 for its founding; the card says so. Its About page could only be read as a copy saved October 30, 2026; only its founding story is used.
+- **Sea Coast's home page** and **South Coast's Season page** could only be read as copies saved on 2026-12-22.
+- **South Coast's newer Venue and Young STARS pages** showed no text. Its older venue.html page has this season's hall and address. Its May 15 concert is marked "Date Change", without the earlier date.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Temecula Valley Symphony** — each concert's place, program and price; March 14's start time; the "March 3" date; rehearsals, commitment and how to join this season; dues; financial aid; the Young Artist Competition's 2027 dates and ages.
+- **La Mirada Symphony** — how to join; rehearsals; commitment; dues; financial aid.
+- **Sea Coast Symphony** — who plays and how to join; the June 12 program and ticket price; rehearsals; commitment; dues; financial aid.
+- **South Coast Symphony** — ticket prices; how players join; rehearsals; commitment; the Young STARS competition's ages, dates and rules.
+
+**Checked, not written up** (four is the day's limit)
+
+- **Orchestra Nova LA** — playing: [2027 concerts on its own site](https://www.orchnovala.org/concerts), February 20 and May 22 at Mt. Olive Lutheran Church in Santa Monica, April 10 at the Broad Stage. Its office address in Culver City looks like a mailbox. Now `next`.
+- **Tesserae Baroque** — playing: [2026–2027 concerts on its own site](https://tesseraebaroque.org/concerts/), February 13 in Pasadena, April 2 at the Colburn School's Zipper Hall, May 30 in Beverly Hills. An early-music group with no size given; check that it counts as an orchestra. Now `next`.
+- **Hollywood Philharmonic** — now `hold`: a third search found no page of its own; it appears only in the state association's member directory.
+- **Moorpark Symphony Orchestra** — not checked again (checked 2026-12-22); still `next`, first in line.
+
+**How the run went.** 56 web look-ups of the 85 allowed. **One permission card came up**, and it was withdrawn unanswered after a wait: a page opened from a search result (Wikipedia, for Temecula Valley High School) redirected from www.wikipedia.org to en.wikipedia.org, and opening the redirected address asked for permission. The pin came from Mapcarta instead. For next runs: never open an address that a redirect gives; search again for the page. Searches limited to the group's own site found every page used today. Only three `next` rows are left in Stage 1 (Moorpark, Orchestra Nova LA and Tesserae Baroque), so the next run will also sweep for new Southern California names (EXPANSION-PLAYBOOK.md §3), youth first.
+
+### 2026-12-24 — 3 drafted, 0 on hold · waiting for Milai's "publish"
+
+**Moorpark Symphony Orchestra** (`moorpark-so`), **Orchestra Nova LA** (`orchestra-nova-la`) and **Tesserae Baroque** (`tesserae-baroque`), the last three `next` rows in Stage 1. All three show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-24. Orchestra Nova LA's and Tesserae's concerts pages could only be read as copies saved on 2026-12-23; their concerts come from those pages, but no verified fact rests on them (their home pages, read today, list the same concerts).
+
+**The second check.** A separate Claude compared 33 facts with 13 saved pages: 27 matched and 6 were overstated, and all 6 were changed. A second look at the new wording found 4 more overstated (two group lines no longer said that no page gives a minimum age), and both lines were changed. A last look, after the guest performers' names came off (judgment call 9): 33 of 33 matched.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `moorpark-so` | Description | "Its recent concerts were at Moorpark Presbyterian Church (September 2025) and Walnut Canyon Auditorium (December 2024)" | "Event pages from earlier seasons list concerts at…": its October and December 2026 concerts came later, and no page says where they were |
+| `moorpark-so` | Description and the orchestra's line (2 facts) | "Its pages don't say who plays in it or how to join" | "Check their site for who plays in it and how to join": its Members and Musicians pages weren't opened. The orchestra's line now also says that its home, concerts and event pages give no minimum age (second look) |
+| `orchestra-nova-la` | How to join | "To ask for an audition, email…" | "To ask about joining, email…", with the page's own words: "Auditions may be requested on occasion" |
+| `orchestra-nova-la` | The orchestra's line | "its volunteer musicians include youth" | "its mission is to support volunteer musicians, 'including youth'" |
+| `tesserae-baroque` | Kind of group and place | Beverly Hills | Los Angeles: its pages call it "a Baroque ensemble in Los Angeles"; Beverly Hills is one of its halls (the pin stays there, below) |
+| `tesserae-baroque` | The ensemble's line | "Its pages don't say how players join or give a minimum age" | "Its home, concerts, contact and musicians pages give no minimum age; check their site for how players join": its About page wasn't opened (second look) |
+
+- Also cut for the same reason: Tesserae's description no longer says "Its pages don't give ticket prices"; each of its concerts says "Check their site" for the price.
+- Side notes left as they are: Orchestra Nova LA's About page speaks of "affordable concerts" while its home page says "free" (the card says "Its home page calls its concerts free; check their site for tickets"); its mission mentions youth, but the card shows 18–99 and says to ask about a teen (judgment call 8); Tesserae's annual fundraiser, March 20, 2027 in South Pasadena with details to come, isn't listed as a concert; Moorpark's October 3 and December 12, 2026 concerts have passed, and no page says where they were.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `moorpark-so` | Moorpark Presbyterian Church, 13950 Peach Hill Rd, Moorpark, where its newest concert with a place on its pages was (September 27, 2025). Its only address is a mailing address with a suite number in Camarillo (340 Rosewood Ave, Suite J), and its 2027 concerts have no place yet. | churcheslist.com's coordinates for that address (34.271927, -118.867529) |
+| `orchestra-nova-la` | Village Church, 343 South Church Lane, Los Angeles, where its Join page says it rehearses. Its office address in Culver City has a unit number (Unit 766), and its concerts are in Santa Monica. | devout.org's page for Village Church-Westwood Lutheran at that address. The page doesn't label coordinates; these are the destination in its "Get directions" link (34.0675157, -118.4627575). No Mapcarta page came up for the church. Worth a look on the map. |
+| `tesserae-baroque` | All Saints' Episcopal Church, Beverly Hills, where two of its 2026–27 concerts are (November 22 and May 30) | Mapcarta's page for All Saints Episcopal Church, which puts it near Beverly Hills and Rodeo Drive (34.07084, -118.40591). The page gives no street address. |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **Orchestra Nova LA is typed community.** The queue had guessed professional. Its About page calls it a community orchestra of volunteer and emerging professional musicians, so its card shows dues (no membership fee; a yearly tax-deductible donation is expected) and financial aid ("Check their site").
+2. **Moorpark is typed community** ("Your Community Orchestra", says its home page). **Tesserae is typed professional,** the queue's guess: its pages don't say whether its players are paid.
+3. **Tesserae Baroque counts as an orchestra.** Its pages call it a Baroque ensemble; its 2023–24 musicians page lists 17 players, and this season runs from Bach's Musical Offering, for a few players, to Monteverdi's 1610 Vespers. Same call as Bach Collegium San Diego (2026-12-21). Milai can drop it.
+4. **Tesserae is pinned where it plays, not at its contact address.** Its Contact page gives a street address in Altadena, with nothing to say that it rehearses or plays there, so a pin there could send a family to the wrong place. This season its halls are in Beverly Hills (two concerts), Pasadena and downtown Los Angeles.
+5. **Moorpark's pin is a church from last season,** as Burbank's was a hall from its March 2026 concert: no page gives a 2026–27 place, and its only address is a mailing address in Camarillo. Its description names both halls from earlier seasons. Its area says Moorpark (the queue had Camarillo).
+6. **Moorpark's ticket price shows "From $10"** on both 2027 concerts: its concerts page lists, with this season's dates, adults $20, seniors 65 and over and military or first responders $15, students with ID $10, and children 12 and under free. Each concert's line gives the whole list, as for Channel Islands, where kids also get in free. Its September 2025 event page had lower prices (adults $15, students 13–18 $5).
+7. **Orchestra Nova LA's audition line** shows "Dates: check their site": its Join page lists openings for viola, double bass, bass clarinet, oboe, English horn and harp and says "Auditions may be requested on occasion", with no dates. Its Instruments row is empty, because its pages name only the openings (as for the Southern California Philharmonic, Milai's open question from 2026-12-18).
+8. **Ages 18–99 for all three:** no page read gives a minimum age, and each card says so. Orchestra Nova LA's card says to ask about a teen, as Orchestra Santa Monica's does.
+9. **No guest performers' names,** as on the drafts of 2026-12-22 and 2026-12-23: Orchestra Nova LA's two singers and the host of its April concert, and Tesserae's two guest directors, aren't named (Tesserae's April title is shortened to "Music worth 1000 words" for that reason). Music directors and founders are named, as on other cards.
+10. **Moorpark's two concerts** are listed as "Concert (details to come)", as for Corona and Temecula.
+
+**Where pages are old or disagree**
+
+- **Moorpark's home page** has nothing newer than June 2026; its newest news post is from March 2024 and its poster gallery ends in 2025. Its concerts and Concert Program pages carry the 2026–27 dates, and its concerts page says "No events at the moment" where events would be listed.
+- **Moorpark's two event pages** used for the pin are from September 2025 and December 2024.
+- **Orchestra Nova LA's ticket links** all lead to a page named "inactive-tickets", and its April 10 program is "TBA".
+- **Tesserae's Contact and 2023–24 musicians pages** are older (© 2025; a 2023–24 roster). Only its address, founders and roster size come from them.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Moorpark Symphony Orchestra** — times, places and programs of the March 13 and May 15 concerts; who plays and how to join; rehearsals; commitment; dues; financial aid.
+- **Orchestra Nova LA** — ticket prices, or whether tickets are needed; audition dates; financial aid.
+- **Tesserae Baroque** — ticket prices; how players join; rehearsals; commitment.
+
+**The sweep for new Southern California names** (Stage 1's `next` rows ran out today; `EXPANSION-PLAYBOOK.md` §3, youth first). Twelve new rows, 44 to 55 in the queue:
+
+- **Activity-checked:** **Los Angeles Youth Philharmonic** (`next`: 2026–27 auditions on its own site, grades 5–12 and college students. It charges a $100 application fee and $450 per concert and takes players from anywhere, so the write-up should find out whether it is a standing orchestra or concerts players pay to join). **New Hope Orange County Orchestra** (a free, no-audition string orchestra for kids at New Hope Presbyterian Church in Anaheim; news stories from December 2024 give ages 9 to 20; no dated 2026–27 page yet). **Harmony Project** (free summer 2026 camps in Los Angeles; check that it runs an orchestra). **Jr. Philharmonic Orchestra of California** (its audition page couldn't be read).
+- **Names only, not yet checked:** LA Sinfonietta Junior & Youth Orchestra; from El Sistema USA's member list (May 2024), Angelica Center for Arts and Music, Watts Willowbrook Conservatory, Global Arts Corporation, the City of Oxnard's program, MUSICA! (Riverside) and Renaissance Institute of Music (Oceanside); and the Orchestra Collective of Orange County (community or professional; events in April 2026). The list's "Glendale Youth Symphony" is probably the Glendale Youth Orchestra already listed; its Riverside Arts Academy, San Diego Youth Symphony and YOLA are listed too.
+- **Searched, nothing new:** youth orchestras in Los Angeles, Orange County, San Diego County, the Inland Empire and Ventura County, the South Bay and Long Beach, north San Diego County, and El Sistema programs in Oxnard; fsyo.org turned out to be Florida's youth orchestras. **Not swept yet:** college orchestras that take community players, county arts council lists and school-district music pages.
+
+**How the run went.** 64 web look-ups of the 85 allowed. **One permission card came up, by mistake:** a news article's address was typed with an extra word ("open-to-all" instead of "open-all") instead of being copied from the search result. It was withdrawn unanswered after about five minutes; nothing else waited on it, and the page opened at once from its exact address after a new search. For next runs: copy every address exactly as the search gives it. One page (the Jr. Philharmonic's) sent the reader from https back to http; that redirect wasn't followed. Searches limited to the group's own site again found every page used for the three write-ups. Next in line: Los Angeles Youth Philharmonic, then the `next (check activity)` rows, youth first.
+
+### 2026-12-25 — 1 drafted, 6 on hold, 1 dropped · waiting for Milai's "publish"
+
+**Los Angeles Youth Philharmonic** (`la-youth-phil`), the only one of the eight rows checked today that shows this season on its own pages. `lastVerified` and every `asOf`: 2026-12-25. Its Rehearsal Schedule could only be read as a copy saved on 2026-12-14; it is for summer 2026 and is used only for where it rehearsed then (the description and the pin).
+
+**The second check.** A separate Claude compared 16 facts with 6 saved pages: 14 matched and 2 were overstated, and both were changed. A second look at the new wording and a last look after one more sentence changed: 16 of 16 matched.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `la-youth-phil` | Audition details | the lowest playing level wasn't given | "Players need at least its Playing Level 5–6 (its own scale) for the orchestras and bands; piano and organ take only levels 9–12" |
+| `la-youth-phil` | Orchestra 1 | ages 13–18 | ages 13–22, and "College students (typically 19–22) can audition for the orchestras too": its page says "mainly high school", with no upper age |
+
+- Side notes, also acted on: the commitment line says the choirs sing only the first two concerts; the description now names the chamber music series after the summer, at Carnegie Hall in New York and the Colburn School (dates "TBD after the Summer Season"), so families know it may mean travel; voice is off the audition line, because the Symphony Chorus takes adults and its dates are marked "or TBA".
+- Side note left as it is: the audition line doesn't list voice, though singers audition for its choirs. The card is for its orchestras; the description names the choirs.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `la-youth-phil` | Holliston United Methodist Church, 1305 E Colorado Blvd, Pasadena: one of its two rehearsal places in summer 2026 (for the August concert). Its pages give no street address of its own and no default rehearsal place ("typically a school or church in Pasadena or Downtown Los Angeles", sent only to accepted players), and its concerts are at Walt Disney Concert Hall, where the LA Phil's pin already is. Pasadena Christian School, 1492 N Garfield Ave, held more of the 2026 rehearsals, but the only coordinates found for it (TopoQuest's USGS place record, also on latlong.net: 34.181395, -118.160072) sit about a mile west of Garfield Avenue, so they weren't used. | Wikipedia's page for Holliston Church at 1305 East Colorado Boulevard (34.146618, -118.123264, read as a copy saved 2026-09-04) |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **It's a summer program, not a weekly orchestra: keep it or drop it?** Players audition by video, choose one or more of three summer concerts and pay $450 for each, plus a $100 application fee; each concert has its own few days of long rehearsals that week. It takes students from anywhere. Its About page calls it "an independent youth music organization", and its Donate page says it is a California nonprofit. It is written up so it's ready either way, and the card says plainly how it works. Milai can drop it.
+2. **Typed youth.** Its two orchestras are "mainly high school" and "mainly middle school and upper elementary"; college students can audition too.
+3. **No concerts listed.** All three 2027 concerts are "TBD" (June at Walt Disney Concert Hall, then July and August), so none can go on the concert board yet; the description names the months. No ticket prices were found.
+4. **Ages 10–22:** grades 5 to 12 become ages 10 to 18, and its audition page puts college students at "typically ages 19–22". Below grade 5, only piano, violin, cello and voice students at its top playing levels may apply; the audition note says so.
+5. **Financial aid shows "Available":** its audition page offers "Limited" aid and scholarships, case by case, as funds allow; the tuition line says so.
+6. **Its bands and choirs aren't listed as groups** (an orchestra map); the description names them. Its piano concerto competition (deadline December 23, 2026, results January 15, 2027) isn't listed either.
+7. **The orchestras' levels** (Advanced, Intermediate) are Tutti's labels for its own playing levels 9–12 and 6–12, which its Wind/Percussion page matches to RCM and ABRSM grades.
+
+**Where pages are old or disagree**
+
+- **Its Rehearsal Schedule** is for summer 2026 (page changed June 10, 2026) and was read as a copy saved December 14, 2026. Used only for the 2026 rehearsal places.
+- **Its Wind/Percussion page** was last changed April 2, 2024; only its list of sections (woodwind, brass, percussion) is used.
+- **Its Performing Ensemble page** (changed September 12, 2026) says to request "the audition package" through its Contact page, while its audition page (changed November 13, 2026) has the online forms; the card follows the audition page.
+
+**Not on the card yet** (nothing on it says "Check their site"; these simply aren't posted)
+
+- **Los Angeles Youth Philharmonic** — the 2027 concert dates, times and places (only the June concert's hall is named) and ticket prices; the 2027 rehearsal dates and places (sent to accepted players, "typically confirmed in April or May").
+
+**Checked, not written up** (eight checks is the day's limit)
+
+- **New Hope Orange County Orchestra** — now `hold`: [its page on the church's site](https://mynewhopepres.org/new-hope-orange-county-orchestra/) is still the December 2024 news post (it now also shows "November 27, 2026", with no dates of its own); two searches of the church's site found no rehearsal or concert dates, and its events page couldn't be read.
+- **Harmony Project** — now `hold`, for Milai: playing this year ([its sign-up page](https://www.harmony-project.org/signup) takes interest forms "for the 2026-2027 year"), but [its programs page](https://www.harmony-project.org/our-programs) and FAQ describe free lessons, an instrument to take home and "ensemble and solo performance opportunities" for K-12 students, without naming an orchestra a family can join. List it like YOLA, or wait until it names one?
+- **Jr. Philharmonic Orchestra of California** — now `hold`: a search finds its home, audition, contact and "meet us" pages, but its site sends the reader from https back to http, so none could be read (the redirect wasn't followed).
+- **LA Sinfonietta Junior & Youth Orchestra** — now `hold`: three searches found no site of its own; the Colburn School's calendar lists a "Hope Rising Christmas Concert" by its Debut, Youth and Junior orchestras (not opened).
+- **Angelica Center for Arts and Music** — now `hold`: [its own site](https://angelicacenterforartsandmusic.squarespace.com/about) describes a free after-school and summer arts program in Pico-Union (dance, music, theatre, computer art; founded in 2010 on the El Sistema model) with spring 2026 showcases, but names no orchestra and gives no 2026–27 dates.
+- **Watts Willowbrook Conservatory** — `dropped`, unless it confirms a current season: two searches found no site of its own; the newest item was an August 2023 news story (not opened).
+- **Global Arts Corporation** — now `hold`: no site of its own; a search found only a fundraising page, a GuideStar profile and state arts grant records (none opened).
+
+**How the run went.** 36 web look-ups of the 85 allowed; no permission card came up. One redirect wasn't followed (the Jr. Philharmonic's site, https back to http), and one page failed at its own site (New Hope's events page). Only one write-up today: the other seven rows had no current season on their own pages or no page of their own. Next in line: rows 52–55 (the City of Oxnard's program, MUSICA!, Renaissance Institute of Music and the Orchestra Collective of Orange County), all `next (check activity)`. After them Stage 1 has no `next` rows left, so that run sweeps the parts of `EXPANSION-PLAYBOOK.md` §3 not swept yet (college orchestras that take community players, county arts council lists, school-district music pages), youth first.
