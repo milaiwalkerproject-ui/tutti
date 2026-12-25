@@ -592,3 +592,55 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 - **Searched, nothing new:** youth orchestras in Los Angeles, Orange County, San Diego County, the Inland Empire and Ventura County, the South Bay and Long Beach, north San Diego County, and El Sistema programs in Oxnard; fsyo.org turned out to be Florida's youth orchestras. **Not swept yet:** college orchestras that take community players, county arts council lists and school-district music pages.
 
 **How the run went.** 64 web look-ups of the 85 allowed. **One permission card came up, by mistake:** a news article's address was typed with an extra word ("open-to-all" instead of "open-all") instead of being copied from the search result. It was withdrawn unanswered after about five minutes; nothing else waited on it, and the page opened at once from its exact address after a new search. For next runs: copy every address exactly as the search gives it. One page (the Jr. Philharmonic's) sent the reader from https back to http; that redirect wasn't followed. Searches limited to the group's own site again found every page used for the three write-ups. Next in line: Los Angeles Youth Philharmonic, then the `next (check activity)` rows, youth first.
+
+### 2026-12-25 — 1 drafted, 6 on hold, 1 dropped · waiting for Milai's "publish"
+
+**Los Angeles Youth Philharmonic** (`la-youth-phil`), the only one of the eight rows checked today that shows this season on its own pages. `lastVerified` and every `asOf`: 2026-12-25. Its Rehearsal Schedule could only be read as a copy saved on 2026-12-14; it is for summer 2026 and is used only for where it rehearsed then (the description and the pin).
+
+**The second check.** A separate Claude compared 16 facts with 6 saved pages: 14 matched and 2 were overstated, and both were changed. A second look at the new wording and a last look after one more sentence changed: 16 of 16 matched.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `la-youth-phil` | Audition details | the lowest playing level wasn't given | "Players need at least its Playing Level 5–6 (its own scale) for the orchestras and bands; piano and organ take only levels 9–12" |
+| `la-youth-phil` | Orchestra 1 | ages 13–18 | ages 13–22, and "College students (typically 19–22) can audition for the orchestras too": its page says "mainly high school", with no upper age |
+
+- Side notes, also acted on: the commitment line says the choirs sing only the first two concerts; the description now names the chamber music series after the summer, at Carnegie Hall in New York and the Colburn School (dates "TBD after the Summer Season"), so families know it may mean travel; voice is off the audition line, because the Symphony Chorus takes adults and its dates are marked "or TBA".
+- Side note left as it is: the audition line doesn't list voice, though singers audition for its choirs. The card is for its orchestras; the description names the choirs.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `la-youth-phil` | Holliston United Methodist Church, 1305 E Colorado Blvd, Pasadena: one of its two rehearsal places in summer 2026 (for the August concert). Its pages give no street address of its own and no default rehearsal place ("typically a school or church in Pasadena or Downtown Los Angeles", sent only to accepted players), and its concerts are at Walt Disney Concert Hall, where the LA Phil's pin already is. Pasadena Christian School, 1492 N Garfield Ave, held more of the 2026 rehearsals, but the only coordinates found for it (TopoQuest's USGS place record, also on latlong.net: 34.181395, -118.160072) sit about a mile west of Garfield Avenue, so they weren't used. | Wikipedia's page for Holliston Church at 1305 East Colorado Boulevard (34.146618, -118.123264, read as a copy saved 2026-09-04) |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **It's a summer program, not a weekly orchestra: keep it or drop it?** Players audition by video, choose one or more of three summer concerts and pay $450 for each, plus a $100 application fee; each concert has its own few days of long rehearsals that week. It takes students from anywhere. Its About page calls it "an independent youth music organization", and its Donate page says it is a California nonprofit. It is written up so it's ready either way, and the card says plainly how it works. Milai can drop it.
+2. **Typed youth.** Its two orchestras are "mainly high school" and "mainly middle school and upper elementary"; college students can audition too.
+3. **No concerts listed.** All three 2027 concerts are "TBD" (June at Walt Disney Concert Hall, then July and August), so none can go on the concert board yet; the description names the months. No ticket prices were found.
+4. **Ages 10–22:** grades 5 to 12 become ages 10 to 18, and its audition page puts college students at "typically ages 19–22". Below grade 5, only piano, violin, cello and voice students at its top playing levels may apply; the audition note says so.
+5. **Financial aid shows "Available":** its audition page offers "Limited" aid and scholarships, case by case, as funds allow; the tuition line says so.
+6. **Its bands and choirs aren't listed as groups** (an orchestra map); the description names them. Its piano concerto competition (deadline December 23, 2026, results January 15, 2027) isn't listed either.
+7. **The orchestras' levels** (Advanced, Intermediate) are Tutti's labels for its own playing levels 9–12 and 6–12, which its Wind/Percussion page matches to RCM and ABRSM grades.
+
+**Where pages are old or disagree**
+
+- **Its Rehearsal Schedule** is for summer 2026 (page changed June 10, 2026) and was read as a copy saved December 14, 2026. Used only for the 2026 rehearsal places.
+- **Its Wind/Percussion page** was last changed April 2, 2024; only its list of sections (woodwind, brass, percussion) is used.
+- **Its Performing Ensemble page** (changed September 12, 2026) says to request "the audition package" through its Contact page, while its audition page (changed November 13, 2026) has the online forms; the card follows the audition page.
+
+**Not on the card yet** (nothing on it says "Check their site"; these simply aren't posted)
+
+- **Los Angeles Youth Philharmonic** — the 2027 concert dates, times and places (only the June concert's hall is named) and ticket prices; the 2027 rehearsal dates and places (sent to accepted players, "typically confirmed in April or May").
+
+**Checked, not written up** (eight checks is the day's limit)
+
+- **New Hope Orange County Orchestra** — now `hold`: [its page on the church's site](https://mynewhopepres.org/new-hope-orange-county-orchestra/) is still the December 2024 news post (it now also shows "November 27, 2026", with no dates of its own); two searches of the church's site found no rehearsal or concert dates, and its events page couldn't be read.
+- **Harmony Project** — now `hold`, for Milai: playing this year ([its sign-up page](https://www.harmony-project.org/signup) takes interest forms "for the 2026-2027 year"), but [its programs page](https://www.harmony-project.org/our-programs) and FAQ describe free lessons, an instrument to take home and "ensemble and solo performance opportunities" for K-12 students, without naming an orchestra a family can join. List it like YOLA, or wait until it names one?
+- **Jr. Philharmonic Orchestra of California** — now `hold`: a search finds its home, audition, contact and "meet us" pages, but its site sends the reader from https back to http, so none could be read (the redirect wasn't followed).
+- **LA Sinfonietta Junior & Youth Orchestra** — now `hold`: three searches found no site of its own; the Colburn School's calendar lists a "Hope Rising Christmas Concert" by its Debut, Youth and Junior orchestras (not opened).
+- **Angelica Center for Arts and Music** — now `hold`: [its own site](https://angelicacenterforartsandmusic.squarespace.com/about) describes a free after-school and summer arts program in Pico-Union (dance, music, theatre, computer art; founded in 2010 on the El Sistema model) with spring 2026 showcases, but names no orchestra and gives no 2026–27 dates.
+- **Watts Willowbrook Conservatory** — `dropped`, unless it confirms a current season: two searches found no site of its own; the newest item was an August 2023 news story (not opened).
+- **Global Arts Corporation** — now `hold`: no site of its own; a search found only a fundraising page, a GuideStar profile and state arts grant records (none opened).
+
+**How the run went.** 36 web look-ups of the 85 allowed; no permission card came up. One redirect wasn't followed (the Jr. Philharmonic's site, https back to http), and one page failed at its own site (New Hope's events page). Only one write-up today: the other seven rows had no current season on their own pages or no page of their own. Next in line: rows 52–55 (the City of Oxnard's program, MUSICA!, Renaissance Institute of Music and the Orchestra Collective of Orange County), all `next (check activity)`. After them Stage 1 has no `next` rows left, so that run sweeps the parts of `EXPANSION-PLAYBOOK.md` §3 not swept yet (college orchestras that take community players, county arts council lists, school-district music pages), youth first.
