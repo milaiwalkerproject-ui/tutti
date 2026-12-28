@@ -644,3 +644,55 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 - **Global Arts Corporation** — now `hold`: no site of its own; a search found only a fundraising page, a GuideStar profile and state arts grant records (none opened).
 
 **How the run went.** 36 web look-ups of the 85 allowed; no permission card came up. One redirect wasn't followed (the Jr. Philharmonic's site, https back to http), and one page failed at its own site (New Hope's events page). Only one write-up today: the other seven rows had no current season on their own pages or no page of their own. Next in line: rows 52–55 (the City of Oxnard's program, MUSICA!, Renaissance Institute of Music and the Orchestra Collective of Orange County), all `next (check activity)`. After them Stage 1 has no `next` rows left, so that run sweeps the parts of `EXPANSION-PLAYBOOK.md` §3 not swept yet (college orchestras that take community players, county arts council lists, school-district music pages), youth first.
+
+### 2026-12-28 — 1 drafted, 3 on hold, 3 dropped · waiting for Milai's "publish"
+
+**Grossmont Symphony Orchestra** (`grossmont-so`), the only one of the eight rows checked today that shows this season on its own pages. `lastVerified` and every `asOf`: 2026-12-28. Its audition page could only be read as a copy saved on 2026-10-24; the card uses it only for the audition note ("by audition only", which its main page, read today, also says, and its older deadline).
+
+**The second check.** A separate Claude compared 7 facts with 4 saved pages: all 7 matched, so nothing on the card changed. Its two side notes were already handled: the audition page was read as a saved copy (its source line says so), and the music department's concerts page is headed "Spring 2026 concert series" over fall 2026 dates (the card follows the orchestra's own season page).
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `grossmont-so` | Grossmont College, 8800 Grossmont College Drive, El Cajon, where all its concerts are (the Performing & Visual Arts Center, Building 22, is on that campus). Its pages give no rehearsal place. | Mapcarta's page for Grossmont College at that address (32.816317, -117.006011). A Wikipedia address from a search moved to another host and wasn't followed; a Wikipedia mirror showed no coordinates. |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **Typed collegiate.** A community college orchestra whose main page says its members are "music and non-music majors, music teachers, and talented musicians from the community". Same call as Palomar.
+2. **No concerts on the card.** Its three fall 2026 concerts (September 18, October 30, December 18) are over, and neither its own concert page (dated October 6, 2026) nor the department's (dated November 10, 2026) lists spring 2027 yet. The description names the fall dates as past.
+3. **The season row says "Fall 2026 concert season",** its own page's words; the description adds that no spring 2027 concerts are posted yet.
+4. **Ages 18–99:** no page gives a minimum age; the group line says to ask the director about a teen, as on Palomar's card.
+5. **Audition dates say "Check their site":** its audition page still reads "Video auditions for new members will be due on or before January 29, 2025". The note gives that date as an older round and sends families to the music director, Hernan Constantino. His address on that page is a personal Gmail, so the card says "contact on that page" instead of printing it.
+6. **Instruments row left empty:** its pages don't name the orchestra's sections (the same open question as Milai's #14 in the pull request).
+7. **Its "String Outreach Program"** is named on its main page with no details, so it isn't on the card. Worth a look in a later run: it may be for young players.
+
+**Where pages are old or disagree**
+
+- **Its audition page** still shows the January 2025 deadline (footer © 10/6/26), read as a copy saved October 24, 2026.
+- **The department's concerts page** is headed "Spring 2026 concert series" but lists September to December 2026.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Grossmont Symphony Orchestra** — rehearsals; commitment; tuition or class fees; financial aid; audition dates; instruments. Not posted yet: spring 2027 concerts.
+
+**Checked, not written up** (eight checks is the day's limit)
+
+- **El Sistema program of the City of Oxnard** — `dropped`, unless it confirms a current season: one search on 2026-12-24 and two today found no page for it.
+- **MUSICA!** — now `hold`: three searches found only fundraising pages on gofundme ("MUSICA! Small Towns Big Expectations", "Makingmusica Inc") and an Idyllwild Town Crier story, none opened. Still unknown what it runs and where.
+- **Renaissance Institute of Music** — `dropped`, unless it confirms a current season: three searches found no page for it.
+- **Orchestra Collective of Orange County** — now `hold`: no page of its own that a search returns (four searches). The state arts council's [grantee page](https://arts.ca.gov/grantee/orchestra-collective-of-orange-county/) (one grant, 2019–20) describes a collectively run orchestra giving 5–8 concerts a year, with a mailing address in Covina and an email at ocofoc.org. A search for ocofoc.org didn't return it, so it wasn't opened. Milai could look at it in a browser.
+- **Pacific Vision Youth Symphony** (new, row 56; the Asia America Youth Orchestra's name since 2019) — `hold`: two searches found no site of its own, only the City of Torrance's event calendar and Discover Torrance listings for its concerts there (not opened).
+- **Pasadena Conservatory of Music** (new, row 57) — `next (check activity)`: [its strings page](https://pasadenaconservatory.org/departments/strings/) (changed October 27, 2026) lists 2026–27 Suzuki group classes from age 4 and two adult string ensembles, but no orchestra for young players. Its chamber music page (not opened) is next.
+- **CSUB High School Honor Orchestra** (new, row 58) — `dropped`, Milai can flip it: [its page](https://www.csub.edu/music/csub-high-school-honor-orchestra.shtml) describes a yearly three-day honor orchestra (the 4th was October 1–3, 2026; $35) for high school string players in good standing with their school music program and recommended by their orchestra director.
+
+**The sweep for new Southern California names** (Stage 1's `next` rows ran out today; `EXPANSION-PLAYBOOK.md` §3, the parts not swept before, youth first). Eighteen new rows, 56 to 73 in the queue:
+
+- **Youth:** Pacific Vision Youth Symphony, Pasadena Conservatory of Music and the CSUB High School Honor Orchestra (all three checked, above).
+- **Colleges that may take community players:** Grossmont (drafted), then, names only (search results, not opened): El Camino College ("a college and community orchestra"), Santa Monica College, Glendale Community College's Symphony of the Verdugos, MiraCosta College, Santa Ana College, UC Irvine, Occidental College, Cal State Fullerton, Irvine Valley College, Pomona College, UC Riverside and CSU Bakersfield.
+- **Community or professional** (names only): the San Gabriel Valley Symphony (its site has a page for a 2025 inaugural concert) and New City Sinfonia (a KPBS listing for October 18, 2026; probably San Diego).
+- **Leads on listings already live** (not new rows): the Bakersfield Symphony's "Academy Fellowship" and "BSO Next" pages came up in a search (not opened). If either is for young players, it would be a line on its live listing, which needs Milai's OK first.
+- **Searched, nothing new:** Kern County youth orchestras (only the honor orchestra above and the Bakersfield Symphony's own education pages came up); county arts council lists (only state grant pages came up); school-district music pages (only job postings came up); youth orchestras in the San Gabriel Valley and in Simi Valley, Camarillo, Huntington Beach, Fullerton, Chino Hills and Rancho Cucamonga; university preparatory divisions (only programs already listed). bkcm.org's youth orchestras are Brooklyn's (a look-alike).
+- **Not swept yet:** the League of American Orchestras directory, and arts council directories that list member groups by name (no search found one).
+
+**How the run went.** 40 web look-ups of the 85 allowed; no permission card came up. One redirect wasn't followed (a Wikipedia address that moved to another host), and the Orchestra Collective's likely site wasn't opened because no search returned it. Next in line: Pasadena Conservatory of Music (row 57), then the college rows 60–71, then the San Gabriel Valley Symphony and New City Sinfonia.
