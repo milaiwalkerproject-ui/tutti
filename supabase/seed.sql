@@ -1,6 +1,6 @@
 -- GENERATED FILE — do not edit by hand.
 -- Source: data.json   Regenerate: node scripts/sync-data.mjs
--- Dataset version 3.2.0 · metro "Southern California" · generated 2026-12-25
+-- Dataset version 3.2.0 · metro "Southern California" · generated 2026-12-28
 
 begin;
 
@@ -1592,5 +1592,25 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('la-youth-phil', 3, 'https://layouthphilharmonic.com/rehearsal-calendar/', 'Rehearsal Schedule for summer 2026 (last season: rehearsal places in Pasadena; read as a copy saved December 14, 2026)', '2026-12-25'::date);
 insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('la-youth-phil', 4, 'https://layouthphilharmonic.com/band-2/', 'Wind/Percussion audition requirements (woodwind, brass and percussion; page changed April 2, 2024)', '2026-12-25'::date);
 insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('la-youth-phil', 5, 'https://layouthphilharmonic.com/donate/', 'Donate (a California nonprofit, 501(c)(3); scholarships and financial aid)', '2026-12-25'::date);
+
+-- grossmont-so — Grossmont Symphony Orchestra
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'grossmont-so', 'Grossmont Symphony Orchestra', 'collegiate', 32.8163, -117.006, 'El Cajon (Grossmont College)', 'San Diego County',
+  'https://grossmont.edu/academics/programs/music/grossmont-symphony-orchestra-and-master-chorale/', NULL, 'Grossmont College''s symphony orchestra in El Cajon, which also plays concerts with the college''s Grossmont Master Chorale. Its members are "music and non-music majors, music teachers, and talented musicians from the community", and new players join by audition only. Its fall 2026 season had three concerts (September 18, October 30 and December 18) at the college''s Performing & Visual Arts Center; no spring 2027 concerts are posted yet. Its pages give no minimum age, rehearsal times, or what it costs to join.',
+  '{"status":"verified","value":"Fall 2026 concert season","source":"https://grossmont.edu/academics/programs/music/grossmont-symphony-orchestra-and-master-chorale/concertseries.php","asOf":"2026-12-28"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
+  '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
+  'Good fit if you''re a college student, a music teacher or an experienced adult player in East County San Diego who wants to play in a symphony orchestra, by audition.', NULL, '2026-12-28'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('grossmont-so', 0, 'Grossmont Symphony Orchestra', 'Advanced', '{18,99}'::int[], 'One symphony orchestra, led by music director Hernan Constantino, that also plays concerts with the Grossmont Master Chorale. Music and non-music majors, music teachers and musicians from the community play in it, by audition only. Its pages give no minimum age, so ask the director if your teen is interested.');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('grossmont-so', 0, 'Advanced', 'Orchestra instruments; its pages don''t say which', '{"status":"unverified","source":"https://grossmont.edu/academics/programs/music/grossmont-symphony-orchestra-and-master-chorale/gso-audition.php"}'::jsonb, 'upcoming', NULL, NULL, '{18,99}'::int[], 'Entrance is by audition only. Its audition page still shows a deadline from an older round (video auditions for new members were due January 29, 2025), so ask the music director, Hernan Constantino (contact on that page), about the next one. Its pages give no minimum age and don''t say whether you sign up for it as a college class.', 'https://grossmont.edu/academics/programs/music/grossmont-symphony-orchestra-and-master-chorale/gso-audition.php');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('grossmont-so', 0, 'https://grossmont.edu/academics/programs/music/grossmont-symphony-orchestra-and-master-chorale/concertseries.php', 'Concert Season (fall 2026: September 18, October 30 and December 18 at the Performing & Visual Arts Center; page dated October 6, 2026)', '2026-12-28'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('grossmont-so', 1, 'https://grossmont.edu/academics/programs/music/grossmont-symphony-orchestra-and-master-chorale/', 'Grossmont Symphony Orchestra & Master Chorale (who plays in it; by audition only; music directors)', '2026-12-28'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('grossmont-so', 2, 'https://grossmont.edu/academics/programs/music/grossmont-symphony-orchestra-and-master-chorale/gso-audition.php', 'GSO Audition (by audition only; its deadline is from an older round, January 29, 2025; read as a copy saved October 24, 2026)', '2026-12-28'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('grossmont-so', 3, 'https://grossmont.edu/academics/programs/music/concerts.php', 'Music department concerts (fall 2026 only, no spring 2027 dates yet; page dated November 10, 2026)', '2026-12-28'::date);
 
 commit;
