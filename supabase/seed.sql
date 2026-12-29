@@ -1,6 +1,6 @@
 -- GENERATED FILE — do not edit by hand.
 -- Source: data.json   Regenerate: node scripts/sync-data.mjs
--- Dataset version 3.2.0 · metro "Southern California" · generated 2026-12-29
+-- Dataset version 3.3.0 · metro "California" · generated 2026-12-29
 
 begin;
 
@@ -11,11 +11,11 @@ truncate table public.organizations restart identity cascade;
 
 -- yola — Youth Orchestra Los Angeles (YOLA)
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'yola', 'Youth Orchestra Los Angeles (YOLA)', 'youth', 33.9596, -118.3517, 'Inglewood', 'Greater Los Angeles',
+  'yola', 'Youth Orchestra Los Angeles (YOLA)', 'youth', 33.9596, -118.3517, 'Inglewood', 'Greater Los Angeles', 'CA',
   'https://www.laphil.com/learn/yola', NULL, 'The LA Phil''s free music program: instruments, instruction, and orchestras for young musicians aged 6–18 across five LA County sites, including the Beckmen YOLA Center in Inglewood.',
   '{"status":"unverified","source":"https://www.laphil.com/learn/yola/youth-orchestra-los-angeles"}'::jsonb, '{6,18}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"unverified","source":"https://www.laphil.com/learn/yola/youth-orchestra-los-angeles"}'::jsonb, '{"status":"verified","value":"Several hours per week, after school","source":"https://heartofla.org/yola/","asOf":"2026-06-22"}'::jsonb, '{"status":"unverified","source":"https://www.laphil.com/learn/yola/youth-orchestra-los-angeles"}'::jsonb, '{"status":"verified","value":"Free — instruments and instruction provided","source":"https://www.laphil.com/learn/yola","asOf":"2026-06-22"}'::jsonb,
@@ -33,11 +33,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- colburn — Colburn Community School of Performing Arts — Youth Orchestras
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'colburn', 'Colburn Community School of Performing Arts — Youth Orchestras', 'youth', 34.0537, -118.2497, 'Downtown LA', 'Greater Los Angeles',
+  'colburn', 'Colburn Community School of Performing Arts — Youth Orchestras', 'youth', 34.0537, -118.2497, 'Downtown LA', 'Greater Los Angeles', 'CA',
   'https://www.colburnschool.edu', 'https://colburnschool.edu/community-school/by-program/ensembles/', 'The Community School of Performing Arts at Colburn runs graded youth orchestras and a new advanced performance program feeding its renowned conservatory, in the Music Center district.',
   '{"status":"unverified","source":"https://colburnschool.edu/community-school/by-program/ensembles/"}'::jsonb, '{8,18}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"unverified","source":"https://colburnschool.edu/community-school/by-program/ensembles/"}'::jsonb, '{"status":"unverified","source":"https://colburnschool.edu/community-school/by-program/ensembles/"}'::jsonb, '{"status":"verified","value":true,"source":"https://colburnschool.edu/community-school/by-program/ensembles/","asOf":"2026-06-22"}'::jsonb, '{"status":"unverified","source":"https://colburnschool.edu/community-school/register/"}'::jsonb,
@@ -57,11 +57,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- layo — Los Angeles Youth Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'layo', 'Los Angeles Youth Orchestra', 'youth', 34.1718, -118.5125, 'Encino', 'Greater Los Angeles',
+  'layo', 'Los Angeles Youth Orchestra', 'youth', 34.1718, -118.5125, 'Encino', 'Greater Los Angeles', 'CA',
   'https://losangelesyouthorchestra.org', 'https://losangelesyouthorchestra.org/audition-information/', 'A welcoming youth orchestra rehearsing Sunday afternoons in Encino, with an intermediate and an advanced ensemble and two concerts each semester.',
   '{"status":"verified","value":"2026–27 season","source":"https://losangelesyouthorchestra.org/audition-information/","asOf":"2026-06-22"}'::jsonb, '{8,18}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Sunday afternoons, 1:30–5:00 PM (Encino)","source":"https://losangelesyouthorchestra.org/audition-information/","asOf":"2026-06-22"}'::jsonb, '{"status":"verified","value":"Weekly rehearsals; two fall and two spring concerts","source":"https://losangelesyouthorchestra.org/audition-information/","asOf":"2026-06-22"}'::jsonb, '{"status":"verified","value":true,"source":"https://losangelesyouthorchestra.org/audition-information/","asOf":"2026-06-22"}'::jsonb, '{"status":"verified","value":"$750 per semester (or $1,400 paid in full for the year)","source":"https://losangelesyouthorchestra.org/audition-information/","asOf":"2026-06-22"}'::jsonb,
@@ -76,11 +76,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- pyso — Pasadena Youth Symphony Orchestras
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'pyso', 'Pasadena Youth Symphony Orchestras', 'youth', 34.1478, -118.1445, 'Pasadena', 'Greater Los Angeles',
+  'pyso', 'Pasadena Youth Symphony Orchestras', 'youth', 34.1478, -118.1445, 'Pasadena', 'Greater Los Angeles', 'CA',
   'https://pasadenasymphony-pops.org/education/pyso/', 'https://pasadenasymphony-pops.org/education/pyso/auditions/', 'The Pasadena Symphony Association''s youth program: seven ensembles for grades 4–12, serving 400+ students from across Southern California, with weekly rehearsals and at least two concerts a year.',
   '{"status":"unverified","source":"https://pasadenasymphony-pops.org/education/pyso/auditions/"}'::jsonb, '{9,18}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Weekly throughout the season","source":"https://pasadenasymphony-pops.org/education/pyso/auditions/","asOf":"2026-06-22"}'::jsonb, '{"status":"verified","value":"Weekly; students perform in at least two concerts each year","source":"https://pasadenasymphony-pops.org/education/pyso/auditions/","asOf":"2026-06-22"}'::jsonb, '{"status":"verified","value":true,"source":"https://pasadenasymphony-pops.org/education/pyso/auditions/","asOf":"2026-06-22"}'::jsonb, '{"status":"unverified","source":"https://pasadenasymphony-pops.org/education/pyso/auditions/"}'::jsonb,
@@ -96,11 +96,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- gyo — Glendale Youth Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'gyo', 'Glendale Youth Orchestra', 'youth', 34.1466, -118.2551, 'Glendale', 'Greater Los Angeles',
+  'gyo', 'Glendale Youth Orchestra', 'youth', 34.1466, -118.2551, 'Glendale', 'Greater Los Angeles', 'CA',
   'https://www.glendaleyouthorchestra.com', 'https://www.glendaleyouthorchestra.com/auditions', 'An advanced, audition-based youth orchestra founded in 1989, performing three concerts each season at the Alex Theatre, with a members'' concerto competition.',
   '{"status":"unverified","source":"https://www.glendaleyouthorchestra.com/auditions"}'::jsonb, '{12,23}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.glendaleyouthorchestra.com/auditions","asOf":"2026-06-22"}'::jsonb, '{"status":"verified","value":"$875 per year (includes 5 concert tickets per concert)","source":"https://www.glendaleyouthorchestra.com/auditions","asOf":"2026-06-22"}'::jsonb,
@@ -114,11 +114,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- smyo — Santa Monica Youth Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'smyo', 'Santa Monica Youth Orchestra', 'youth', 34.0287, -118.479, 'Santa Monica', 'Greater Los Angeles',
+  'smyo', 'Santa Monica Youth Orchestra', 'youth', 34.0287, -118.479, 'Santa Monica', 'Greater Los Angeles', 'CA',
   'https://soundslikela.org/programs/santa-monica-youth-orchestra/', NULL, 'A tuition-free, audition-free Sunday music program (part of Sounds Like LA) for ages 6–18, with three orchestra levels and a culturally diverse repertoire, rehearsing at Virginia Avenue Park.',
   '{"status":"unverified"}'::jsonb, '{6,18}'::int[], '{"Strings","Winds"}'::public.instrument[],
   '{"status":"verified","value":"Sunday afternoons, roughly 30 weeks Sept–June (Virginia Avenue Park)","source":"https://arts.ca.gov/grantee/santa-monica-youth-orchestra-2/","asOf":"2026-06-22"}'::jsonb, '{"status":"verified","value":"Weekly (Sundays); open to any student who can commit to rehearsals","source":"https://soundslikela.org/programs/santa-monica-youth-orchestra/","asOf":"2026-06-22"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"Free — tuition-free","source":"https://soundslikela.org/programs/santa-monica-youth-orchestra/","asOf":"2026-06-22"}'::jsonb,
@@ -134,11 +134,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- laphil — Los Angeles Philharmonic
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'laphil', 'Los Angeles Philharmonic', 'professional', 34.0556, -118.2497, 'Downtown LA', 'Greater Los Angeles',
+  'laphil', 'Los Angeles Philharmonic', 'professional', 34.0556, -118.2497, 'Downtown LA', 'Greater Los Angeles', 'CA',
   'https://www.laphil.com', NULL, 'One of the world''s leading orchestras, resident at Walt Disney Concert Hall and the Hollywood Bowl.',
   '{"status":"unverified","source":"https://www.laphil.com/campaigns/202627-welcome"}'::jsonb, '{22,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"not_applicable"}'::jsonb, '{"status":"verified","value":"Full-time professional","source":"https://www.laphil.com","asOf":"2026-06-22"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -152,11 +152,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- laco — Los Angeles Chamber Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'laco', 'Los Angeles Chamber Orchestra', 'professional', 34.0556, -118.2468, 'Downtown LA', 'Greater Los Angeles',
+  'laco', 'Los Angeles Chamber Orchestra', 'professional', 34.0556, -118.2468, 'Downtown LA', 'Greater Los Angeles', 'CA',
   'https://www.laco.org', NULL, 'Founded in 1968, a preeminent professional chamber orchestra performing orchestral, chamber, and Baroque programs across greater Los Angeles, led by Music Director Jaime Martín.',
   '{"status":"verified","value":"2026/27 season","source":"https://www.laco.org/2627season/","asOf":"2026-06-22"}'::jsonb, '{22,99}'::int[], '{"Strings","Winds","Brass"}'::public.instrument[],
   '{"status":"not_applicable"}'::jsonb, '{"status":"verified","value":"Full-time professional","source":"https://www.laco.org","asOf":"2026-06-22"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -174,11 +174,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- passym — Pasadena Symphony and POPS
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'passym', 'Pasadena Symphony and POPS', 'professional', 34.1452, -118.139, 'Pasadena', 'Greater Los Angeles',
+  'passym', 'Pasadena Symphony and POPS', 'professional', 34.1452, -118.139, 'Pasadena', 'Greater Los Angeles', 'CA',
   'https://pasadenasymphony-pops.org', NULL, 'The San Gabriel Valley''s professional orchestra: a classical season (Oct–May) at Ambassador Auditorium and a summer POPS series at the LA County Arboretum.',
   '{"status":"verified","value":"Classical season Oct–May at Ambassador Auditorium; POPS Jun–Sep at the LA County Arboretum","source":"https://pasadenasymphony-pops.org","asOf":"2026-06-22"}'::jsonb, '{22,99}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"not_applicable"}'::jsonb, '{"status":"verified","value":"Per-service professional","source":"https://pasadenasymphony-pops.org","asOf":"2026-06-22"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -191,11 +191,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- lbso — Long Beach Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'lbso', 'Long Beach Symphony', 'professional', 33.7686, -118.1923, 'Long Beach', 'Greater Los Angeles',
+  'lbso', 'Long Beach Symphony', 'professional', 33.7686, -118.1923, 'Long Beach', 'Greater Los Angeles', 'CA',
   'https://longbeachsymphony.org', NULL, 'Long Beach''s professional orchestra since 1934, led by Music Director Eckart Preu, with a five-concert Classical Series at the Terrace Theater plus a POPS series and youth concerts.',
   '{"status":"verified","value":"2026–27 Classical Series — five concerts at the Terrace Theater","source":"https://longbeachsymphony.org/classical-2026-27/","asOf":"2026-06-22"}'::jsonb, '{22,99}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"not_applicable"}'::jsonb, '{"status":"verified","value":"Per-service professional","source":"https://longbeachsymphony.org","asOf":"2026-06-22"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -212,11 +212,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- culver — Culver City Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'culver', 'Culver City Symphony Orchestra', 'community', 34.0211, -118.3965, 'Culver City', 'Greater Los Angeles',
+  'culver', 'Culver City Symphony Orchestra', 'community', 34.0211, -118.3965, 'Culver City', 'Greater Los Angeles', 'CA',
   'https://www.culvercitysymphony.org', NULL, 'Founded in 1964 (originally the Westchester String Symphony), an orchestra that pairs professional players with talented amateurs and students, presenting free concerts in Culver City and a summer series as the Marina del Rey Summer Symphony.',
   '{"status":"verified","value":"3–4 free concerts each season in Culver City; summers as the Marina del Rey Summer Symphony at Burton Chace Park","source":"https://www.culvercitysymphony.org","asOf":"2026-06-22"}'::jsonb, '{16,99}'::int[], '{"Strings","Winds","Brass"}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -230,11 +230,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- icyola — Inner City Youth Orchestra of Los Angeles
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'icyola', 'Inner City Youth Orchestra of Los Angeles', 'youth', 33.9789, -118.372, 'South Los Angeles', 'Greater Los Angeles',
+  'icyola', 'Inner City Youth Orchestra of Los Angeles', 'youth', 33.9789, -118.372, 'South Los Angeles', 'Greater Los Angeles', 'CA',
   'https://icyola.org/', 'https://icyola.org/join-our-orchestra/', 'Tuition-free, no-audition orchestra of roughly 125 young musicians rooted in South Los Angeles, widely described as the largest majority-Black youth orchestra in the country. Players rehearse weekly alongside professional mentor-artists and close each season on the Walt Disney Concert Hall stage.',
   '{"status":"verified","value":"2025–26 concert season (theme: ''I, Too, Sing America''; season finale July 12, 2026)","source":"https://icyola.org/2025-26-season/","asOf":"2026-07-06"}'::jsonb, '{10,25}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"Weekly rehearsals; 12–15 concerts annually","source":"https://icyola.org/our-orchestra/","asOf":"2026-07-06"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"Free — no tuition, no auditions, no competition for seats","source":"https://icyola.org/join-our-orchestra/","asOf":"2026-07-06"}'::jsonb,
@@ -251,11 +251,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- cymo — Claremont Young Musicians Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'cymo', 'Claremont Young Musicians Orchestra', 'youth', 34.111, -117.719, 'Claremont', 'Greater Los Angeles',
+  'cymo', 'Claremont Young Musicians Orchestra', 'youth', 34.111, -117.719, 'Claremont', 'Greater Los Angeles', 'CA',
   'https://www.cymo.org/', 'https://www.cymo.org/audition.html', 'Auditioned youth orchestra program founded in 1989, with three Sunday-rehearsal ensembles running from beginning strings through a full symphony that has performed at Walt Disney Concert Hall and toured Europe. A Los Angeles Philharmonic member appears as soloist with the orchestra each January.',
   '{"status":"verified","value":"2026–27 season","source":"https://www.cymo.org/audition.html","asOf":"2026-07-06"}'::jsonb, '{8,20}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Sundays at Claremont High School, September through May: Overture Strings 2:00–3:00 PM, Intermezzo Orchestra 3:30–5:30 PM, CYMO 6:30–9:15 PM","source":"https://www.cymo.org/orchestra-bio.html","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Weekly Sunday rehearsals, September through May","source":"https://www.cymo.org/orchestra-bio.html","asOf":"2026-07-06"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -274,11 +274,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- scvyo — Santa Clarita Valley Youth Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'scvyo', 'Santa Clarita Valley Youth Orchestra', 'youth', 34.3995, -118.587, 'Santa Clarita', 'Greater Los Angeles',
+  'scvyo', 'Santa Clarita Valley Youth Orchestra', 'youth', 34.3995, -118.587, 'Santa Clarita', 'Greater Los Angeles', 'CA',
   'https://www.scvyo.org/', 'https://www.scvyo.org/enroll-in-scvyo', 'Santa Clarita''s youth orchestra for nearly 40 years, with a beginner-to-advanced ensemble ladder and unusually adventurous programming that pairs classical repertoire with dancers, animators and cross-cultural works. Students can also join honors chamber music, a conducting program and travel opportunities.',
   '{"status":"verified","value":"Fall 2026 (semester-based; new members register by August 15, 2026)","source":"https://www.scvyo.org/enroll-in-scvyo","asOf":"2026-07-06"}'::jsonb, '{8,18}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Symphony Orchestra: Sundays 1:00–2:30 PM, Rancho Pico Jr. High School band room","source":"https://www.scvyo.org/orchestra","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Semester-based enrollment; all students except continuing Prelude members re-audition each fall","source":"https://www.scvyo.org/enroll-in-scvyo","asOf":"2026-07-06"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"$420 per-semester ensemble fee (Symphony Orchestra, Spring 2026) plus $13 online processing fee; 10% sibling discount; payment plans available","source":"https://www.scvyo.org/payments/symphony-orchestra","asOf":"2026-07-06"}'::jsonb,
@@ -300,11 +300,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- csun-yo — CSUN Youth Orchestras
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'csun-yo', 'CSUN Youth Orchestras', 'youth', 34.24, -118.529, 'Northridge', 'Greater Los Angeles',
+  'csun-yo', 'CSUN Youth Orchestras', 'youth', 34.24, -118.529, 'Northridge', 'Greater Los Angeles', 'CA',
   'https://www.csun.edu/csun-youth-orchestras', 'https://www.csun.edu/csun-youth-orchestras/application-audition', 'Multi-orchestra program for school-age musicians in residence at Cal State Northridge since the mid-1970s, serving the San Fernando Valley with three ensembles from intermediate strings up to the Youth Philharmonic. The program traces its roots to the Valley Young People''s Orchestra founded in 1970.',
   '{"status":"verified","value":"2025–2026 (first rehearsals September 13–14, 2025)","source":"https://www.csun.edu/csun-youth-orchestras","asOf":"2026-07-06"}'::jsonb, '{7,17}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -323,11 +323,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- claremont-so — Claremont Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'claremont-so', 'Claremont Symphony Orchestra', 'community', 34.0975, -117.714, 'Claremont', 'Greater Los Angeles',
+  'claremont-so', 'Claremont Symphony Orchestra', 'community', 34.0975, -117.714, 'Claremont', 'Greater Los Angeles', 'CA',
   'https://www.claremontso.org/', 'https://www.claremontso.org/auditions.html', 'All-volunteer community symphony entering its 74th season, performing free concerts at Bridges Hall of Music on the Pomona College campus. The orchestra''s association also sponsors the Claremont Youth Symphony Orchestra.',
   '{"status":"verified","value":"2026–2027 (74th season); dates and programming to be posted","source":"https://www.claremontso.org/","asOf":"2026-07-06"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Monday evenings 7:30–10:00 PM at Bryant Rehearsal Hall, Thatcher Music Building, Pomona College","source":"https://www.claremontso.org/auditions.html","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Volunteer membership; attendance at weekly rehearsals expected","source":"https://www.claremontso.org/auditions.html","asOf":"2026-07-06"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -341,11 +341,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- mslm-yo — Musique Sur La Mer Youth Orchestras
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'mslm-yo', 'Musique Sur La Mer Youth Orchestras', 'youth', 33.7607, -118.1889, 'Long Beach', 'Greater Los Angeles',
+  'mslm-yo', 'Musique Sur La Mer Youth Orchestras', 'youth', 33.7607, -118.1889, 'Long Beach', 'Greater Los Angeles', 'CA',
   'https://www.mslmorchestra.com/', 'https://www.mslmorchestra.com/audition/', 'Long Beach youth orchestra family founded in 2000 by Marcy Sudock, running from beginner strings and a youth mariachi ensemble up to a touring youth symphony that has played the Sydney Opera House and Vienna''s Musikverein. Rehearsals happen at the group''s own waterfront studio at Shoreline Village.',
   '{"status":"verified","value":"Concert season runs late August through May, with four major concerts per season","source":"https://www.mslmorchestra.com/audition/","asOf":"2026-07-06"}'::jsonb, '{7,18}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"verified","value":"At the Musique Sur La Mer studio, 423 Shoreline Village Drive, Suite CD, Long Beach","source":"https://www.mslmorchestra.com/audition/","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Four major concerts per season (late August–May) plus community performances; school music program participation (where available) and private lessons required for youth members","source":"https://www.mslmorchestra.com/audition/","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.mslmorchestra.com/audition/","asOf":"2026-07-06"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -366,11 +366,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- pacsym — Pacific Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'pacsym', 'Pacific Symphony', 'professional', 33.6889, -117.8859, 'Costa Mesa', 'Orange County',
+  'pacsym', 'Pacific Symphony', 'professional', 33.6889, -117.8859, 'Costa Mesa', 'Orange County', 'CA',
   'https://www.pacificsymphony.org/', 'https://www.pacificsymphony.org/orchestra-auditions', 'Orange County''s resident professional orchestra performs classical, pops, family, and summer series at the Renée and Henry Segerstrom Concert Hall in Costa Mesa and Great Park Live in Irvine, with Artistic and Music Director Designate Alexander Shelley taking the podium.',
   '{"status":"verified","value":"2026–27 season (concerts listed September 2026 through June 2027)","source":"https://www.pacificsymphony.org/get-tickets","asOf":"2026-07-06"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"not_applicable"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -390,11 +390,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- psye — Pacific Symphony Youth Ensembles
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'psye', 'Pacific Symphony Youth Ensembles', 'youth', 33.6405, -117.8443, 'Irvine (UC Irvine)', 'Orange County',
+  'psye', 'Pacific Symphony Youth Ensembles', 'youth', 33.6405, -117.8443, 'Irvine (UC Irvine)', 'Orange County', 'CA',
   'https://www.pacificsymphony.org/psye', 'https://www.pacificsymphony.org/auditions', 'Pacific Symphony''s pre-professional training program for musicians in grades 6–12, with four ensembles that rehearse weekly at UC Irvine, receive coaching from Pacific Symphony musicians, and perform free concerts at the Renée and Henry Segerstrom Concert Hall.',
   '{"status":"verified","value":"2026–27","source":"https://www.pacificsymphony.org/auditions","asOf":"2026-07-06"}'::jsonb, '{10,18}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"verified","value":"Weekly, September through May, at UC Irvine: Youth Wind Ensemble & Youth Orchestra Sundays 1–4 PM; Youth Concert Band & Santiago Strings Sundays 5–7 PM","source":"https://www.pacificsymphony.org/psye-general-program-information","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Members must actively participate in their school music program and study with a private teacher for the duration of the season; all members re-audition each year","source":"https://www.pacificsymphony.org/auditions","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.pacificsymphony.org/psye-general-program-information","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"$1,250 per season (Santiago Strings, Youth Concert Band); $1,500 per season (Youth Orchestra, Youth Wind Ensemble)","source":"https://www.pacificsymphony.org/psye-general-program-information","asOf":"2026-07-06"}'::jsonb,
@@ -414,11 +414,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- ocys — Orange County Youth Symphony and String Ensemble
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'ocys', 'Orange County Youth Symphony and String Ensemble', 'youth', 33.6875, -117.791, 'Irvine', 'Orange County',
+  'ocys', 'Orange County Youth Symphony and String Ensemble', 'youth', 33.6875, -117.791, 'Irvine', 'Orange County', 'CA',
   'https://www.philharmonicsociety.org/education-community/orange-county-youth-symphony', 'https://www.philharmonicsociety.org/education-community/orange-county-youth-symphony/audition-information', 'Founded in 1970 and run by the Philharmonic Society of Orange County, the county''s official youth orchestra pairs an advanced full symphony (OCYS) with an intermediate string ensemble (OCYSE), rehearsing Sunday afternoons at Irvine Valley College and performing in halls like the Segerstrom Concert Hall and Soka Performing Arts Center.',
   '{"status":"verified","value":"2026–27 season runs late August 2026 through mid-May 2027","source":"https://www.philharmonicsociety.org/education-community/orange-county-youth-symphony/audition-information","asOf":"2026-07-06"}'::jsonb, '{11,19}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"verified","value":"Sunday afternoons, 1:00–3:30 PM, Irvine Valley College Music & Dance Building","source":"https://www.philharmonicsociety.org/education-community/orange-county-youth-symphony/audition-information","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Active participation in your school music program is expected (verified with teachers each semester); three major concerts per season, with OCYS adding winter community concerts and a fall retreat","source":"https://www.philharmonicsociety.org/education-community/orange-county-youth-symphony/audition-information","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.philharmonicsociety.org/education-community/orange-county-youth-symphony/audition-information","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"2026–27: OCYS $1,500; OCYSE $1,300","source":"https://www.philharmonicsociety.org/education-community/orange-county-youth-symphony/audition-information","asOf":"2026-07-06"}'::jsonb,
@@ -434,11 +434,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- scyso — South Coast Youth Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'scyso', 'South Coast Youth Symphony Orchestra', 'youth', 33.5985, -117.66, 'Mission Viejo', 'Orange County',
+  'scyso', 'South Coast Youth Symphony Orchestra', 'youth', 33.5985, -117.66, 'Mission Viejo', 'Orange County', 'CA',
   'https://www.scysomusic.org/', 'https://www.scysomusic.org/registration-audition', 'A registration-based youth orchestra founded in 2001 that welcomes players of all abilities, with a choice of weekly rehearsal sites in Mission Viejo, Garden Grove, and Ontario, monthly combined workshops, and a history of international touring — including a Carnegie Hall invitational tour planned for summer 2027.',
   '{"status":"verified","value":"2026–2027 season","source":"https://www.scysomusic.org/","asOf":"2026-07-06"}'::jsonb, '{8,18}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Weekly by location: Ontario Mondays 5–7 PM; Garden Grove Tuesdays 7–9 PM; Mission Viejo Wednesdays 7–9 PM; plus Saturday combined workshops at La Paz Intermediate School, Mission Viejo","source":"https://www.scysomusic.org/season-schedule-fall","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Previous training on your instrument and enrollment in your school instrumental music program (if available) are required; registration includes a season obligation and commitment form","source":"https://www.scysomusic.org/registration-audition","asOf":"2026-07-06"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -454,11 +454,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- cyosc — Community Youth Orchestra of Southern California
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'cyosc', 'Community Youth Orchestra of Southern California', 'youth', 33.6846, -117.8265, 'Irvine/Tustin', 'Orange County',
+  'cyosc', 'Community Youth Orchestra of Southern California', 'youth', 33.6846, -117.8265, 'Irvine/Tustin', 'Orange County', 'CA',
   'https://www.cyosc.org/', 'https://www.cyosc.org/apply.html', 'A nonprofit founded in 1990 that serves students of all ages and ability levels — preschool through college — placing them by audition into one of four ensembles, with Friday evening rehearsals in the Irvine/Tustin area, three concerts a season, and economical tuition.',
   '{"status":"verified","value":"2026–2027 season; rehearsals begin September 11, 2026","source":"https://www.cyosc.org/apply.html","asOf":"2026-07-06"}'::jsonb, '{4,22}'::int[], '{"Strings","Winds","Brass","Harp"}'::public.instrument[],
   '{"status":"verified","value":"Once a week on Friday evenings, one to two hours depending on ensemble; 2026–27 rehearsal space not yet confirmed but will be in the Irvine/Tustin area","source":"https://www.cyosc.org/faqs.html","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Signed attendance and behavior contract; students who miss more than 5 rehearsals during the season cannot play concerts and risk removal from their ensemble","source":"https://www.cyosc.org/apply.html","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.cyosc.org/faqs.html","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"2026–27: $875 per student ($850 if paying by check/Zelle); 10% sibling discount; 20% discount for qualifying viola and brass students","source":"https://www.cyosc.org/faqs.html","asOf":"2026-07-06"}'::jsonb,
@@ -477,11 +477,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- sdsym — San Diego Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'sdsym', 'San Diego Symphony', 'professional', 32.7178, -117.1583, 'Downtown San Diego', 'San Diego County',
+  'sdsym', 'San Diego Symphony', 'professional', 32.7178, -117.1583, 'Downtown San Diego', 'San Diego County', 'CA',
   'https://www.sandiegosymphony.org/', 'https://www.sandiegosymphony.org/about/san-diego-symphony-orchestra/auditions-san-diego-symphony/', 'San Diego''s professional orchestra under music director Rafael Payare, performing downtown at the Jacobs Music Center and outdoors at The Rady Shell at Jacobs Park.',
   '{"status":"verified","value":"2026–27 season at Jacobs Music Center, plus a summer season at The Rady Shell at Jacobs Park","source":"https://www.sandiegosymphony.org/","asOf":"2026-07-06"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"not_applicable"}'::jsonb, '{"status":"verified","value":"Full-time professional: 42-week contract (37 playing weeks plus 5 vacation weeks) for the 2026–27 season","source":"https://www.sandiegosymphony.org/about/san-diego-symphony-orchestra/auditions-san-diego-symphony/","asOf":"2026-07-06"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -499,11 +499,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- sdys — San Diego Youth Symphony and Conservatory
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'sdys', 'San Diego Youth Symphony and Conservatory', 'youth', 32.7316, -117.1476, 'Balboa Park, San Diego', 'San Diego County',
+  'sdys', 'San Diego Youth Symphony and Conservatory', 'youth', 32.7316, -117.1476, 'Balboa Park, San Diego', 'San Diego County', 'CA',
   'https://www.keynote-music.org/sdys/', 'https://www.keynote-music.org/sdys/how-to-join/', 'Founded in 1945 and based in Balboa Park, SDYS runs 13+ orchestras and wind ensembles with a clear ladder from first-time beginners to an advanced Symphony Orchestra, and tuition assistance for families who need it.',
   '{"status":"verified","value":"2026–27 season; new-student registration re-opens July 6 and ends July 30, 2026, with auditions closing July 31, 2026","source":"https://www.keynote-music.org/sdys/how-to-join/","asOf":"2026-07-06"}'::jsonb, '{7,18}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Weekly weekend rehearsals by ensemble — Saturdays or Sundays at Balboa Park or Liberty Station (e.g. Symphony Orchestra: Sundays 3:30–6:30 PM)","source":"https://www.keynote-music.org/sdys/who-we-are/","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Full-season commitment: all students, including marching band students, join in the fall — no mid-year entry","source":"https://www.keynote-music.org/sdys/how-to-join/","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.keynote-music.org/sdys/how-to-join/","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"$900–$1,450 per season depending on ensemble (Beginning ensembles $900; Symphony Orchestra $1,450)","source":"https://www.keynote-music.org/sdys/who-we-are/","asOf":"2026-07-06"}'::jsonb,
@@ -525,11 +525,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- sdcyo — San Diego Civic Youth Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'sdcyo', 'San Diego Civic Youth Orchestra', 'youth', 33.132, -117.086, 'Escondido (North County)', 'San Diego County',
+  'sdcyo', 'San Diego Civic Youth Orchestra', 'youth', 33.132, -117.086, 'Escondido (North County)', 'San Diego County', 'CA',
   'https://www.civicyouthorchestra.org/', 'https://www.civicyouthorchestra.org/audition-information', 'Seven graded Saturday-morning ensembles in Escondido, from a first-time Prelude Orchestra up to a full Symphony Orchestra that performs at the California Center for the Arts, Escondido.',
   '{"status":"verified","value":"2026–27 performance season; tuition and registration due July 31, 2026","source":"https://www.civicyouthorchestra.org/tuition-and-registration","asOf":"2026-07-06"}'::jsonb, '{5,22}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Saturdays 9:00 AM–noon (Prelude 9–11 AM) at Classical Academy High School — PLC, 130 Woodward Avenue, Escondido","source":"https://www.civicyouthorchestra.org/tuition-and-registration","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Weekly Saturday rehearsals with roughly 3–4 performances per season; summer workshop required for Prelude–Wind ensembles and Labor Day retreat required for Symphonic and Symphony members","source":"https://www.civicyouthorchestra.org/our-ensembles","asOf":"2026-07-06"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"$725–$975 per season by ensemble (Prelude $725; Symphony Orchestra $975); $85 registration fee included; due July 31, 2026","source":"https://www.civicyouthorchestra.org/tuition-and-registration","asOf":"2026-07-06"}'::jsonb,
@@ -550,11 +550,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- mmyo — Mainly Mozart Youth Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'mmyo', 'Mainly Mozart Youth Orchestra', 'youth', 32.9808, -117.2617, 'Solana Beach', 'San Diego County',
+  'mmyo', 'Mainly Mozart Youth Orchestra', 'youth', 32.9808, -117.2617, 'Solana Beach', 'San Diego County', 'CA',
   'https://www.mmyo.org/', 'https://www.mmyo.org/summer-auditions', 'Mainly Mozart''s youth program rehearses Saturdays in Solana Beach, with ensembles from entry-level strings to an advanced full orchestra and the chance to work alongside the festival''s professional All-Star players.',
   '{"status":"verified","value":"Season typically runs September through May; 2026/27 summer auditions open July 1–31, 2026","source":"https://www.mmyo.org/faq","asOf":"2026-07-06"}'::jsonb, '{5,18}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"verified","value":"Saturdays at Calvary Lutheran Church, Solana Beach; times by ensemble (Suzuki Stars 8:30–9:15 AM through Advanced Orchestra 9:30 AM–12:30 PM)","source":"https://www.mmyo.org/faq","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Weekly Saturday rehearsals, at least two concerts per season; max 4 excused / 2 unexcused absences per semester; private lessons required above the Suzuki Stars level","source":"https://www.mmyo.org/faq","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.mmyo.org/faq","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"$725–$900 per student per season, depending on ensemble placement","source":"https://www.mmyo.org/faq","asOf":"2026-07-06"}'::jsonb,
@@ -576,11 +576,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- ecys — East County Youth Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'ecys', 'East County Youth Symphony', 'youth', 32.726, -117.01, 'Spring Valley / El Cajon (East County)', 'San Diego County',
+  'ecys', 'East County Youth Symphony', 'youth', 32.726, -117.01, 'Spring Valley / El Cajon (East County)', 'San Diego County', 'CA',
   'https://ecysymphony.com/', 'https://www.ecysymphony.com/auditions.php', 'A tuition-free East County program where young beginners start in the Pre-Orchestra Division and advanced players join a stipend-supported pre-professional orchestra, with two big concerts a year at the Joan B. Kroc Theatre.',
   '{"status":"verified","value":"Spring term January–May and fall term August–December (Pre-Orchestra Division)","source":"https://www.ecysymphony.com/podiv.php","asOf":"2026-07-06"}'::jsonb, '{6,28}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Advanced Division: Fridays 6:00–8:50 PM at 7997 Paradise Valley Road, San Diego; Pre-Orchestra Division: Saturdays, one hour between 8:00 AM–12:30 PM at 2300 Bancroft Drive (Spring Valley)","source":"https://www.ecysymphony.com/auditions.php","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"All students perform twice a year at the Joan B. Kroc Theatre, plus weekly rehearsals","source":"https://www.ecysymphony.com/events.php","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.ecysymphony.com/adivi.php","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Free — tuition-free participation is the organization''s mission","source":"https://ecysymphony.com/","asOf":"2026-07-06"}'::jsonb,
@@ -600,11 +600,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- newwest — New West Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'newwest', 'New West Symphony', 'professional', 34.1772, -118.8235, 'Thousand Oaks', 'Ventura County',
+  'newwest', 'New West Symphony', 'professional', 34.1772, -118.8235, 'Thousand Oaks', 'Ventura County', 'CA',
   'https://newwestsymphony.org/', 'https://newwestsymphony.org/about/careers-auditions/', 'Ventura County''s professional orchestra, led by artistic and music director Michael Christie, performing its Masterpiece Series in Thousand Oaks (BAPAC) and Camarillo (RCPAC). Its education wing runs student concerts, a traveling Music Van, and the tuition-free Laby Harmony Project in Ventura.',
   '{"status":"verified","value":"2026 Masterpiece Series (calendar-year 2026 season celebrating the U.S. semiquincentennial)","source":"https://newwestsymphony.org/","asOf":"2026-07-06"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"not_applicable"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -621,11 +621,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- loyo — Lyceum Oaks Youth Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'loyo', 'Lyceum Oaks Youth Orchestra', 'youth', 34.19, -118.93, 'Newbury Park (Thousand Oaks)', 'Ventura County',
+  'loyo', 'Lyceum Oaks Youth Orchestra', 'youth', 34.19, -118.93, 'Newbury Park (Thousand Oaks)', 'Ventura County', 'CA',
   'https://loyo.lyceumoaks.org/', 'https://loyo.lyceumoaks.org/auditions/', 'Formerly the Conejo Valley Youth Orchestra, LOYO is a six-ensemble youth orchestra program entering its 66th season, rehearsing Mondays in Newbury Park with satellite campuses in Simi Valley and Ventura. Students climb a clear ladder from beginning strings and band to an advanced Symphony Orchestra and the invitation-only Virtuosi chamber orchestra.',
   '{"status":"verified","value":"2026–27 season (LOYO''s 66th); season begins September 11, 2026","source":"https://loyo.lyceumoaks.org/","asOf":"2026-07-06"}'::jsonb, '{6,18}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Mondays at Godspeak Church, 320 Via Las Brisas, Newbury Park; ensemble blocks between 3:45 and 9:00 PM (Youth Strings 3:45–4:30, Preparatory 4:45–6:15, Symphony 6:30–8:15, Virtuosi 8:15–9:00)","source":"https://loyo.lyceumoaks.org/schedule/","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Two-semester season of weekly Monday rehearsals (Sept 14, 2026 – Jun 4, 2027); Gala concerts and their dress rehearsals are mandatory","source":"https://loyo.lyceumoaks.org/schedule/","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":true,"source":"https://loyo.lyceumoaks.org/schedule/","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"$1,000 per season or $700 per single semester (payment plans available; $20 discount for single September payment)","source":"https://loyo.lyceumoaks.org/schedule/","asOf":"2026-07-06"}'::jsonb,
@@ -651,11 +651,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- baksym — Bakersfield Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'baksym', 'Bakersfield Symphony Orchestra', 'professional', 35.3722, -119.0203, 'Downtown Bakersfield', 'Kern County',
+  'baksym', 'Bakersfield Symphony Orchestra', 'professional', 35.3722, -119.0203, 'Downtown Bakersfield', 'Kern County', 'CA',
   'https://www.bsonow.org/', 'https://www.bsonow.org/auditions', 'Kern County''s professional orchestra, enriching Bakersfield since 1932 and performing its season at the Dignity Health Theater downtown. Education programs like Young People''s Concerts and BSO NEXT serve students across the county.',
   '{"status":"verified","value":"2026/27 season — ''A Season in Motion'' (season tickets on sale now)","source":"https://www.bsonow.org/","asOf":"2026-07-06"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"not_applicable"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -672,11 +672,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- byso — Bakersfield Youth Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'byso', 'Bakersfield Youth Symphony Orchestra', 'youth', 35.3489, -119.104, 'Bakersfield (CSUB campus)', 'Kern County',
+  'byso', 'Bakersfield Youth Symphony Orchestra', 'youth', 35.3489, -119.104, 'Bakersfield (CSUB campus)', 'Kern County', 'CA',
   'https://www.bysorocks.org/', 'https://www.bysorocks.org/audition', 'An audition-only youth orchestra affiliated with the Bakersfield Symphony, open to students from 7th grade through age 19. Members rehearse Sunday evenings at CSU Bakersfield under music director Dr. Leo Sakomoto and perform three concerts a year.',
   '{"status":"verified","value":"2026–27 season (calendar published; auditions September 12, 2026)","source":"https://www.bysorocks.org/audition","asOf":"2026-07-06"}'::jsonb, '{12,19}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"verified","value":"Sundays 5:30–8:00 PM at CSU Bakersfield (except three-day weekends)","source":"https://www.bysorocks.org/audition","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Attendance at all rehearsals and concerts is mandatory for members","source":"https://www.bysorocks.org/audition","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.bysorocks.org/audition","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"$275 per year ($25 application fee applies toward tuition; financial aid available based on need)","source":"https://www.bysorocks.org/audition","asOf":"2026-07-06"}'::jsonb,
@@ -691,11 +691,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- sbsyo — San Bernardino Symphony Youth Orchestras
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'sbsyo', 'San Bernardino Symphony Youth Orchestras', 'youth', 34.081, -117.316, 'San Bernardino', 'Inland Empire',
+  'sbsyo', 'San Bernardino Symphony Youth Orchestras', 'youth', 34.081, -117.316, 'San Bernardino', 'Inland Empire', 'CA',
   'https://www.sanbernardinosymphony.org/symphony-youth-orchestras', 'https://www.sanbernardinosymphony.org/symphony-youth-orchestras', 'The San Bernardino Symphony''s youth program fields two full orchestras — the Symphony Youth Orchestra for high schoolers and the Overture Orchestra for middle schoolers — with Sunday rehearsals, fall and spring concerts, and chances to share the stage with the professional symphony.',
   '{"status":"verified","value":"2025–2026 season (fall and spring semesters; full calendar posted)","source":"https://www.sanbernardinosymphony.org/symphony-youth-orchestras","asOf":"2026-07-06"}'::jsonb, '{11,18}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"verified","value":"SBSYO: Sundays 2:00–5:00 PM at San Bernardino Valley College (North Hall 164); SBSOO: Sundays 3:00–4:30 PM at Wilmer Amina Carter High School","source":"https://www.sanbernardinosymphony.org/symphony-youth-orchestras","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Weekly Sunday rehearsals September–May with fall and spring concerts; attendance policy per program handbook","source":"https://www.sanbernardinosymphony.org/symphony-youth-orchestras","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.sanbernardinosymphony.org/symphony-youth-orchestras","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"2025–26: SBSYO $200/semester ($400/year, or $350 if paid in full by Sept 7); SBSOO $100/semester ($200/year, or $175 in full); prorated for mid-year joins","source":"https://www.sanbernardinosymphony.org/symphony-youth-orchestras","asOf":"2026-07-06"}'::jsonb,
@@ -711,11 +711,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- riverside-arts — Riverside Arts Academy
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'riverside-arts', 'Riverside Arts Academy', 'youth', 33.9737, -117.3281, 'Riverside', 'Inland Empire',
+  'riverside-arts', 'Riverside Arts Academy', 'youth', 33.9737, -117.3281, 'Riverside', 'Inland Empire', 'CA',
   'https://www.riversideartsacademy.com', 'https://www.riversideartsacademy.com/overview', 'Riverside''s nonprofit music academy runs a full ladder of ensembles — from no-audition beginner strings through the auditioned Riverside Youth Orchestra, which rehearses Sunday evenings at UC Riverside — and full or partial need-based scholarships are available.',
   '{"status":"verified","value":"2026–27 season; registration open","source":"https://www.riversideartsacademy.com/overview","asOf":"2026-07-06"}'::jsonb, '{7,18}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Riverside Youth Orchestra: Sundays 6:00–9:00 PM at UC Riverside; Overture Orchestra and beginner strings: Saturday mornings at the Arlanza Community Center, Riverside","source":"https://www.riversideartsacademy.com/overview","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Rehearsal attendance mandatory; up to 2 absences per semester (excluding dress rehearsals and concerts) under the RYO policy","source":"https://www.riversideartsacademy.com/ryo","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.riversideartsacademy.com/overview","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Riverside Youth Orchestra: $1,200 per school year (3 units) before financial aid, payable in one sum or monthly; beginner strings classes are 1.5 units","source":"https://www.riversideartsacademy.com/ryo","asOf":"2026-07-06"}'::jsonb,
@@ -732,11 +732,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- tvys — Temecula Valley Youth Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'tvys', 'Temecula Valley Youth Symphony', 'youth', 33.5539, -117.2139, 'Temecula / Murrieta', 'Inland Empire',
+  'tvys', 'Temecula Valley Youth Symphony', 'youth', 33.5539, -117.2139, 'Temecula / Murrieta', 'Inland Empire', 'CA',
   'https://temeculavalleysymphony.org/youth-symphony/', 'https://temeculavalleysymphony.org/youth-symphony/apply/', 'The Temecula Valley Symphony''s youth division for student musicians in southwest Riverside County, with tiered ensembles from beginning strings to a full symphonic orchestra, weekly Monday-night rehearsals, and coaching from professional musicians.',
   '{"status":"verified","value":"Fall and spring semesters plus a summer session","source":"https://temeculavalleysymphony.org/youth-symphony/","asOf":"2026-07-06"}'::jsonb, '{8,18}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Weekly Monday night rehearsals","source":"https://temeculavalleysymphony.org/youth-symphony/","asOf":"2026-07-06"}'::jsonb, '{"status":"verified","value":"Weekly rehearsals; 3–4 concerts per season plus community recital and chamber opportunities","source":"https://temeculavalleysymphony.org/youth-symphony/","asOf":"2026-07-06"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -752,11 +752,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- redsym — Redlands Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'redsym', 'Redlands Symphony', 'professional', 34.064, -117.165, 'Redlands (University of Redlands)', 'Inland Empire',
+  'redsym', 'Redlands Symphony', 'professional', 34.064, -117.165, 'Redlands (University of Redlands)', 'Inland Empire', 'CA',
   'https://www.redlandssymphony.com', 'https://www.redlandssymphony.com/careers', 'A professional orchestra that has entertained the Inland Empire since 1950, performing its series at Memorial Chapel on the University of Redlands campus; 2026–27 is its 75th anniversary season under Music Director & Conductor Deanna Tham.',
   '{"status":"verified","value":"2026–2027 season — 75th Anniversary Season","source":"https://www.redlandssymphony.com/26-27-season","asOf":"2026-07-06"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"not_applicable"}'::jsonb, '{"status":"verified","value":"Professional orchestra; musicians are represented by AFM Local 47 and must be members in good standing to perform","source":"https://www.redlandssymphony.com/careers","asOf":"2026-07-06"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -774,11 +774,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- sbso — San Bernardino Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'sbso', 'San Bernardino Symphony Orchestra', 'professional', 34.106, -117.294, 'Downtown San Bernardino', 'Inland Empire',
+  'sbso', 'San Bernardino Symphony Orchestra', 'professional', 34.106, -117.294, 'Downtown San Bernardino', 'Inland Empire', 'CA',
   'https://www.sanbernardinosymphony.org', NULL, 'The Inland Empire''s professional symphony, led by Music Director Anthony Parnther, presenting a year-round series of orchestral, holiday, and jazz programming — and running its own two-tier youth orchestra program.',
   '{"status":"unverified"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"not_applicable"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -793,11 +793,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- cyas — California Young Artists Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'cyas', 'California Young Artists Symphony', 'collegiate', 34.0722, -118.4427, 'Westwood (UCLA)', 'Greater Los Angeles',
+  'cyas', 'California Young Artists Symphony', 'collegiate', 34.0722, -118.4427, 'Westwood (UCLA)', 'Greater Los Angeles', 'CA',
   'https://cyasymphony.org/', 'https://cyasymphony.org/auditions/', 'A pre-professional orchestra of graduate and undergraduate music students, started in 2021, that also takes pre-college players from age 13. It isn''t a children''s orchestra: players audition for fellowships that pay a stipend, and give two main concerts a season. It is run by Lyceum Oaks, home of the Lyceum Oaks Youth Orchestra.',
   '{"status":"verified","value":"2026–27 season","source":"https://cyasymphony.org/","asOf":"2026-12-15"}'::jsonb, '{13,99}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Typically Saturday mornings, 9:30 AM–12:30 PM. The place depends on the concert venue: in or near Los Angeles, at UCLA by default","source":"https://cyasymphony.org/apply/","asOf":"2026-12-15"}'::jsonb, '{"status":"verified","value":"Two main concerts a season, one in the fall and one in the spring, with 4 to 5 Saturday rehearsals for each","source":"https://cyasymphony.org/apply/","asOf":"2026-12-15"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"Members are paid a stipend for each concert cycle: $100 for pre-college players (Apprentice Fellowships), $350–$550 for Artist Fellowships","source":"https://cyasymphony.org/apply/","asOf":"2026-12-15"}'::jsonb,
@@ -819,11 +819,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- claremont-yso — Claremont Youth Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'claremont-yso', 'Claremont Youth Symphony Orchestra', 'youth', 34.107, -117.7275, 'Claremont', 'Greater Los Angeles',
+  'claremont-yso', 'Claremont Youth Symphony Orchestra', 'youth', 34.107, -117.7275, 'Claremont', 'Greater Los Angeles', 'CA',
   'https://www.claremontyouthsymphony.org/', 'https://www.claremontyouthsymphony.org/auditions.html', 'Four groups under one roof, from a first string orchestra to a full orchestra of about 60 students, with three concerts a season. It was founded in 1983, when state budget cuts were shrinking school music, and runs through the Claremont Community School of Music. It''s separate from the Claremont Young Musicians Orchestra, which is also on Tutti.',
   '{"status":"verified","value":"2026–27 season","source":"https://www.claremontyouthsymphony.org/schedules.html","asOf":"2026-12-15"}'::jsonb, '{8,22}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"verified","value":"Weekly at Claremont Community School of Music, 951 W. Foothill Blvd: Da Capo Strings Wednesdays 5:30–6:15 PM, Enharmonic Strings Wednesdays from 6:30 PM, Prelude Symphonic Ensemble Tuesdays 6:00–7:00 PM, CYSO Tuesdays 7:15–8:30 PM","source":"https://www.claremontyouthsymphony.org/rehearsal-schedule.html","asOf":"2026-12-15"}'::jsonb, '{"status":"verified","value":"Every rehearsal and concert on the calendar, September to early June; more than four absences in the year can mean missing the concert or leaving the group. Everyone auditions again each year.","source":"https://www.claremontyouthsymphony.org/uploads/1/2/2/2/12226869/cyso_orchestras_2026-27_handbook_c.pdf","asOf":"2026-12-15"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.claremontyouthsymphony.org/tuition.html","asOf":"2026-12-15"}'::jsonb, '{"status":"verified","value":"$79–$89 a month, September 2026 – May 2027 (Da Capo Strings $79; Enharmonic Strings and Prelude Symphonic Ensemble $84; CYSO $89)","source":"https://www.claremontyouthsymphony.org/tuition.html","asOf":"2026-12-15"}'::jsonb,
@@ -859,11 +859,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- beach-cities — Beach Cities Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'beach-cities', 'Beach Cities Symphony', 'community', 33.8461, -118.384, 'Redondo Beach', 'Greater Los Angeles',
+  'beach-cities', 'Beach Cities Symphony', 'community', 33.8461, -118.384, 'Redondo Beach', 'Greater Los Angeles', 'CA',
   'https://www.beachcitiessymphony.org/', 'https://www.beachcitiessymphony.org/current-pages/orchestra-musicians/', 'A South Bay community orchestra founded in 1949, with nearly 100 players, professional and non-professional, giving free concerts at Redondo Union High School. Prize-winning young soloists get a chance to perform with the orchestra.',
   '{"status":"verified","value":"77th season","source":"https://www.beachcitiessymphony.org/","asOf":"2026-12-15"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Wednesdays 7:30–10:00 PM in the Redondo Union High School band room (as posted for the 2025–26 season)","source":"https://www.beachcitiessymphony.org/current-pages/orchestra-musicians/","asOf":"2026-12-15"}'::jsonb, '{"status":"unverified","source":"https://www.beachcitiessymphony.org/current-pages/orchestra-musicians/"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified","source":"https://www.beachcitiessymphony.org/current-pages/orchestra-musicians/"}'::jsonb,
@@ -880,11 +880,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- ljsc — La Jolla Symphony & Chorus
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'ljsc', 'La Jolla Symphony & Chorus', 'community', 32.8778, -117.2393, 'La Jolla (UC San Diego)', 'San Diego County',
+  'ljsc', 'La Jolla Symphony & Chorus', 'community', 32.8778, -117.2393, 'La Jolla (UC San Diego)', 'San Diego County', 'CA',
   'https://www.ljsc.org/', 'https://www.ljsc.org/join-our-orchestra/', 'A volunteer orchestra and chorus affiliated with UC San Diego, grown from an orchestra started in 1954. Most orchestra players are community members with all kinds of jobs, plus some UC San Diego students. Friday-evening dress rehearsals before concert weekends are free, and families with children are especially welcome.',
   '{"status":"verified","value":"2026–27 season","source":"https://www.ljsc.org/concerts/","asOf":"2026-12-15"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"unverified","source":"https://www.ljsc.org/join-our-orchestra/"}'::jsonb, '{"status":"verified","value":"Volunteer members; six pairs of concerts a year","source":"https://www.ljsc.org/about/","asOf":"2026-12-15"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified","source":"https://www.ljsc.org/join-our-orchestra/"}'::jsonb,
@@ -911,11 +911,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- palomar-so — Palomar Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'palomar-so', 'Palomar Symphony Orchestra', 'collegiate', 33.1515, -117.1827, 'San Marcos (Palomar College)', 'San Diego County',
+  'palomar-so', 'Palomar Symphony Orchestra', 'collegiate', 33.1515, -117.1827, 'San Marcos (Palomar College)', 'San Diego County', 'CA',
   'https://www.palomar.edu/palomarperforms/ensembles/palomar-symphony-orchestra/', NULL, 'Palomar College''s symphony orchestra, where college students play alongside community members and professional musicians. Everyone auditions, then signs up for it as a college class. Its page doesn''t give a minimum age.',
   '{"status":"verified","value":"2026–27 season","source":"https://www.palomar.edu/palomarperforms/26-27-season/","asOf":"2026-12-16"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"unverified","source":"https://www.palomar.edu/palomarperforms/ensembles/palomar-symphony-orchestra/"}'::jsonb, '{"status":"verified","value":"Players audition, then register for it as a college class worth half a unit or 1 unit","source":"https://www.palomar.edu/palomarperforms/ensembles/palomar-symphony-orchestra/","asOf":"2026-12-16"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"$46 per unit for California residents, plus college fees such as a $28 health fee each fall and spring semester","source":"https://www.palomar.edu/fiscalservices/tuition-and-fee-information/","asOf":"2026-12-16"}'::jsonb,
@@ -936,11 +936,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- csusb-so — CSUSB Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'csusb-so', 'CSUSB Symphony Orchestra', 'collegiate', 34.1778, -117.3283, 'San Bernardino (Cal State San Bernardino)', 'Inland Empire',
+  'csusb-so', 'CSUSB Symphony Orchestra', 'collegiate', 34.1778, -117.3283, 'San Bernardino (Cal State San Bernardino)', 'Inland Empire', 'CA',
   'https://www.csusb.edu/music/ensembles/symphony-orchestra', NULL, 'Cal State San Bernardino''s orchestra, where college students, faculty and community musicians play together. High school students can audition too, starting in ninth grade: juniors and seniors join through the university''s High School University Program, ninth and tenth graders through Open University.',
   '{"status":"verified","value":"2026–27 season","source":"https://www.csusb.edu/inside/article/599329/hollywood-hits-jazz-csusb-symphony-orchestra-celebrates-opening-night-new","asOf":"2026-12-16"}'::jsonb, '{14,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"verified","value":"Tuesdays and Thursdays, 4:00–5:50 PM, Room 1007, Performing Arts Center","source":"https://www.csusb.edu/music/ensembles/symphony-orchestra","asOf":"2026-12-16"}'::jsonb, '{"status":"verified","value":"Two rehearsals a week. Membership is by audition only","source":"https://www.csusb.edu/music/ensembles/symphony-orchestra","asOf":"2026-12-16"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"High school juniors and seniors pay $10.50 a term through the High School University Program (some courses may add activity or lab fees)","source":"https://www.csusb.edu/join-the-pack/future-students/program-specific-requirements/high-school-dual-enrollment","asOf":"2026-12-16"}'::jsonb,
@@ -960,11 +960,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- tophil — Thousand Oaks Philharmonic
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'tophil', 'Thousand Oaks Philharmonic', 'professional', 34.1745, -118.8486, 'Thousand Oaks', 'Ventura County',
+  'tophil', 'Thousand Oaks Philharmonic', 'professional', 34.1745, -118.8486, 'Thousand Oaks', 'Ventura County', 'CA',
   'https://www.tophil.org/', 'https://www.tophil.org/young-artists-competition', 'A professional orchestra built around young soloists. Students who win its Young Artist Competition play a concerto movement with the full orchestra, in three concert weekends a season. Pianist and teacher Edward Francis started it in 2000.',
   '{"status":"verified","value":"2026–27 season","source":"https://www.tophil.org/","asOf":"2026-12-16"}'::jsonb, '{5,99}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"Professional orchestra: its players are union musicians under contract with the American Federation of Musicians, Local 47","source":"https://www.tophil.org/about","asOf":"2026-12-16"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"For young soloists: $110 to enter on piano or strings (includes the Appassionata Program) or $55 on woodwinds, brass, percussion or voice, then $900 if chosen to perform","source":"https://www.tophil.org/registration","asOf":"2026-12-16"}'::jsonb,
@@ -992,11 +992,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- poway-so — Poway Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'poway-so', 'Poway Symphony Orchestra', 'community', 32.981, -117.0298, 'Poway', 'San Diego County',
+  'poway-so', 'Poway Symphony Orchestra', 'community', 32.981, -117.0298, 'Poway', 'San Diego County', 'CA',
   'https://www.powaysymphonyorchestra.org/', 'https://www.powaysymphonyorchestra.org/musician-info', 'A 65-member orchestra founded in 2004 that draws its players from both the community and the professional music world. It gives three concerts a season at the Poway Center for the Performing Arts, with guest soloists.',
   '{"status":"verified","value":"2026–27 season","source":"https://www.powaysymphonyorchestra.org/concerts","asOf":"2026-12-16"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"unverified","source":"https://www.powaysymphonyorchestra.org/musician-info"}'::jsonb, '{"status":"verified","value":"Three concerts a season. Players should be able to handle medium to advanced symphonic music","source":"https://www.powaysymphonyorchestra.org/","asOf":"2026-12-16"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified","source":"https://www.powaysymphonyorchestra.org/musician-info"}'::jsonb,
@@ -1019,11 +1019,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- ci-chamber — Channel Islands Chamber Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'ci-chamber', 'Channel Islands Chamber Orchestra', 'professional', 34.2795, -119.2814, 'Ventura', 'Ventura County',
+  'ci-chamber', 'Channel Islands Chamber Orchestra', 'professional', 34.2795, -119.2814, 'Ventura', 'Ventura County', 'CA',
   'https://cichamberorchestra.org/', 'https://cichamberorchestra.org/community-outreach/yas-auditions', 'A chamber orchestra of professional musicians who live and perform in Ventura County, founded by its artistic director, KuanFen Liu. Students and kids always get in free. Through its yearly Young Artists Series, young musicians audition for a solo with the orchestra. It also has a scholarship fund for Ventura County music students, from 11th grade through college.',
   '{"status":"verified","value":"2026–27 season","source":"https://cichamberorchestra.org/community-outreach/yas-auditions","asOf":"2026-12-16"}'::jsonb, '{5,99}'::int[], '{"Strings","Winds","Harp"}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -1054,11 +1054,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- prelude-strings — Prelude Strings
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'prelude-strings', 'Prelude Strings', 'youth', 33.7541, -117.8359, 'Santa Ana', 'Orange County',
+  'prelude-strings', 'Prelude Strings', 'youth', 33.7541, -117.8359, 'Santa Ana', 'Orange County', 'CA',
   'https://preludestrings.org/', 'https://preludestrings.org/auditions', 'Three string orchestras for players in grades 3 to 8, about 110 players in all. They rehearse on Saturday mornings in Santa Ana and give three free concerts a season. Founded in 1994, it draws players from Orange, Riverside, San Bernardino and Los Angeles counties.',
   '{"status":"verified","value":"2026–27 season (their 33rd)","source":"https://preludestrings.org/","asOf":"2026-12-17"}'::jsonb, '{8,13}'::int[], '{"Strings"}'::public.instrument[],
   '{"status":"verified","value":"Saturday mornings, September to May, at Calvary Church of Santa Ana, 1010 N. Tustin Ave. The three groups meet one after another: 8:30–9:30, 9:45–11:00, and 11:15 AM–12:30 PM. A few dates have a different time or place. Concerts and sectional rehearsals are mandatory","source":"https://preludestrings.org/rehearsal-schedule","asOf":"2026-12-17"}'::jsonb, '{"status":"verified","value":"About 30 Saturday rehearsals, with at most two absences in each of the season''s three concert periods","source":"https://preludestrings.org/handbook","asOf":"2026-12-17"}'::jsonb, '{"status":"unverified","source":"https://preludestrings.org/tuition"}'::jsonb, '{"status":"verified","value":"$960 for the 2026–27 season (September–May), or two payments of $480. No refunds","source":"https://preludestrings.org/tuition","asOf":"2026-12-17"}'::jsonb,
@@ -1082,11 +1082,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- redlands-ys — Redlands Youth Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'redlands-ys', 'Redlands Youth Symphony', 'youth', 34.0644, -117.1634, 'Redlands (University of Redlands)', 'Inland Empire',
+  'redlands-ys', 'Redlands Youth Symphony', 'youth', 34.0644, -117.1634, 'Redlands (University of Redlands)', 'Inland Empire', 'CA',
   'https://www.redlands.edu/academics/colleges-and-schools/college-of-arts-and-sciences/school-of-performing-arts/conservatory-of-music/csma/redlands-youth-symphony', NULL, 'A youth orchestra for Inland Empire players ages 11 to 18, run by the University of Redlands'' Community School of Music and the Arts. It rehearses on campus on Tuesday evenings and gives a concert each semester. New players audition for a place.',
   '{"status":"verified","value":"2026–27 season","source":"https://www.redlands.edu/academics/colleges-and-schools/college-of-arts-and-sciences/school-of-performing-arts/conservatory-of-music/csma/redlands-youth-symphony","asOf":"2026-12-17"}'::jsonb, '{11,18}'::int[], '{"Strings","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Tuesdays, 6:30–8:30 PM, in University Hall (Valencia Room) or Memorial Chapel at the University of Redlands. Spring semester starts January 12, 2027. Dates and times can change","source":"https://prod.www.redlands.edu/globalassets/academics/conservatory-of-music/csma/2026-2027-redlands-youth-symphony-registration.pdf","asOf":"2026-12-17"}'::jsonb, '{"status":"verified","value":"Weekly rehearsals. A player with four or more absences can''t play in the final concert. Signing up for fall also signs you up for spring","source":"https://prod.www.redlands.edu/globalassets/academics/conservatory-of-music/csma/2026-2027-redlands-youth-symphony-registration.pdf","asOf":"2026-12-17"}'::jsonb, '{"status":"unverified","source":"https://www.redlands.edu/academics/colleges-and-schools/college-of-arts-and-sciences/school-of-performing-arts/conservatory-of-music/csma/redlands-youth-symphony"}'::jsonb, '{"status":"verified","value":"$150 per semester","source":"https://www.redlands.edu/academics/colleges-and-schools/college-of-arts-and-sciences/school-of-performing-arts/conservatory-of-music/csma/redlands-youth-symphony","asOf":"2026-12-17"}'::jsonb,
@@ -1103,11 +1103,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- ventura-college-so — Ventura College Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'ventura-college-so', 'Ventura College Symphony Orchestra', 'collegiate', 34.2761, -119.233, 'Ventura (Ventura College)', 'Ventura County',
+  'ventura-college-so', 'Ventura College Symphony Orchestra', 'collegiate', 34.2761, -119.233, 'Ventura (Ventura College)', 'Ventura County', 'CA',
   'https://www.venturacollege.edu/departments/academic/music/applied-music-ensembles/instrumental-music', NULL, 'Ventura College''s largest ensemble, open to college students, community members and pre-college students, who all join by enrolling in it as a class. Students still in school sign up for college classes through Dual Enrollment, with signatures from a parent and their school; 8th graders and younger first meet with a college vice president.',
   '{"status":"verified","value":"Spring 2027 college semester starts January 11","source":"https://www.venturacollege.edu/apply-and-enroll/academic-calendar/spring-2027","asOf":"2026-12-17"}'::jsonb, '{14,99}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Symphony Orchestra: Fridays, 3:30–6:20 PM. Chamber Orchestra: Thursdays, 7:00–9:00 PM. Their page doesn''t say which semester these times are for, or where the groups meet","source":"https://www.venturacollege.edu/departments/academic/music/applied-music-ensembles/instrumental-music","asOf":"2026-12-17"}'::jsonb, '{"status":"verified","value":"The Symphony Orchestra is a college class you enroll in (MUS V14, V15 or V34). It meets once a week","source":"https://www.venturacollege.edu/departments/academic/music/applied-music-ensembles/instrumental-music","asOf":"2026-12-17"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"Students in the college''s Dual Enrollment program (kindergarten to 12th grade) don''t pay enrollment fees, but all other fees apply. Everyone else: check their site","source":"https://www.venturacollege.edu/departments/student-services/admissions-and-records/dual-enrollment-k-12","asOf":"2026-12-17"}'::jsonb,
@@ -1129,11 +1129,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- redlands-co — Redlands Community Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'redlands-co', 'Redlands Community Orchestra', 'community', 34.055, -117.1706, 'Redlands', 'Inland Empire',
+  'redlands-co', 'Redlands Community Orchestra', 'community', 34.055, -117.1706, 'Redlands', 'Inland Empire', 'CA',
   'https://redlandscommunityorchestra.com/', NULL, 'A nonprofit community orchestra where, in its own words, "amateur musicians of all ages can play orchestral music together for fun." It was founded in 2013, is sponsored by Redlands High School''s instrumental music department, and gives concerts at the school''s Clock Auditorium.',
   '{"status":"verified","value":"2026–27 season","source":"https://redlandscommunityorchestra.com/","asOf":"2026-12-17"}'::jsonb, '{5,99}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -1150,11 +1150,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- orchestra-santa-monica — Orchestra Santa Monica
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'orchestra-santa-monica', 'Orchestra Santa Monica', 'community', 34.0222, -118.49, 'Santa Monica', 'Greater Los Angeles',
+  'orchestra-santa-monica', 'Orchestra Santa Monica', 'community', 34.0222, -118.49, 'Santa Monica', 'Greater Los Angeles', 'CA',
   'https://orchestrasantamonica.org/', 'https://orchestrasantamonica.org/auditions/', 'A Santa Monica symphony orchestra founded in 2012, with 50 to 70+ musicians depending on the music, led by music director Roger Kalia (chosen in 2018). Its concerts have been free to all since fall 2022, and in recent seasons all of them have been at the Broad Stage (Santa Monica College Performing Arts Center). Advanced non-professional (non-union) players can audition for volunteer seats.',
   '{"status":"verified","value":"2026–27 season","source":"https://orchestrasantamonica.org/2026-2027-season/","asOf":"2026-12-18"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified","source":"https://orchestrasantamonica.org/auditions/"}'::jsonb,
@@ -1173,11 +1173,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- sm-symphony — Santa Monica Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'sm-symphony', 'Santa Monica Symphony', 'community', 34.012, -118.4867, 'Santa Monica', 'Greater Los Angeles',
+  'sm-symphony', 'Santa Monica Symphony', 'community', 34.012, -118.4867, 'Santa Monica', 'Greater Los Angeles', 'CA',
   'https://www.smsymphony.org/', 'https://www.smsymphony.org/auditions/', 'A Santa Monica community orchestra founded in 1945, now in its 82nd season of free concerts (five a year). The three still to come this season, in 2027, are at Barnum Hall and the JAMS Performing Arts Center. It calls itself a hybrid community orchestra, and its audition page welcomes volunteer musicians of all ages and backgrounds, all year.',
   '{"status":"verified","value":"82nd season","source":"https://www.smsymphony.org/","asOf":"2026-12-18"}'::jsonb, '{5,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified","source":"https://www.smsymphony.org/auditions/"}'::jsonb,
@@ -1200,11 +1200,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- socal-phil — Southern California Philharmonic
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'socal-phil', 'Southern California Philharmonic', 'community', 33.7493, -117.8065, 'Tustin', 'Orange County',
+  'socal-phil', 'Southern California Philharmonic', 'community', 33.7493, -117.8065, 'Tustin', 'Orange County', 'CA',
   'https://www.socalphil.org/', 'https://www.socalphil.org/auditions', 'A volunteer community orchestra rooted in Orange County, with about 60 regular members: students as young as 13 play next to lifelong musicians in their 90s. It began in 2003 in Yorba Linda as a small group of amateur musicians. Concerts are free (it suggests a $20 donation) at St. Paul''s Episcopal Church in Tustin, and its yearly Young Artists Solo Competition puts young soloists in its spring concerts.',
   '{"status":"verified","value":"2026–27: its 23rd Young Artists Solo Competition, with concerts February to June 2027","source":"https://www.socalphil.org/young-artists","asOf":"2026-12-18"}'::jsonb, '{5,99}'::int[], '{}'::public.instrument[],
   '{"status":"verified","value":"Monday evenings 7:00–9:45 PM in Costa Mesa (the page doesn''t name the place); dress rehearsals and concerts are in Tustin","source":"https://www.socalphil.org/auditions","asOf":"2026-12-18"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified","source":"https://www.socalphil.org/auditions"}'::jsonb,
@@ -1226,11 +1226,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- chapman-orchestra — The Chapman Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'chapman-orchestra', 'The Chapman Orchestra', 'collegiate', 33.7942, -117.8526, 'Orange (Chapman University)', 'Orange County',
+  'chapman-orchestra', 'The Chapman Orchestra', 'collegiate', 33.7942, -117.8526, 'Orange (Chapman University)', 'Orange County', 'CA',
   'https://www.chapman.edu/copa/music/ensembles/the-chapman-orchestra.aspx', NULL, 'Chapman University''s symphony orchestra. Chapman students play in it, music majors or not, and high school students, community members and alumni can audition too, online, by early September. The page gives no minimum age or grade. It plays six concerts a year at the university''s Musco Center for the Arts. Its director, Danko Druško, also runs Chapman''s orchestra festival, for selected high school and college players from all over California.',
   '{"status":"verified","value":"2026–27 school year","source":"https://www.chapman.edu/copa/music/ensembles/the-chapman-orchestra.aspx","asOf":"2026-12-21"}'::jsonb, '{14,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"Six concerts a year. Players join by audition","source":"https://www.chapman.edu/copa/music/ensembles/the-chapman-orchestra.aspx","asOf":"2026-12-21"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -1248,11 +1248,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- cal-chamber — California Chamber Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'cal-chamber', 'California Chamber Orchestra', 'professional', 33.4949, -117.1495, 'Temecula', 'Inland Empire',
+  'cal-chamber', 'California Chamber Orchestra', 'professional', 33.4949, -117.1495, 'Temecula', 'Inland Empire', 'CA',
   'https://calchamberorchestra.org/', NULL, 'A small professional orchestra that plays in Temecula and Murrieta. Its concerts usually have 10 to 25 working musicians from southwest Riverside County, San Diego and the rest of Southern California, in music from the early Baroque to today. A nonprofit, the Golden Valley Music Society, runs it.',
   '{"status":"verified","value":"American Composers Project concerts, November 2026 and January 2027","source":"https://calchamberorchestra.org/temecula-chamber-music-society/","asOf":"2026-12-21"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -1271,11 +1271,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- bach-collegium-sd — Bach Collegium San Diego
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'bach-collegium-sd', 'Bach Collegium San Diego', 'professional', 32.7306, -117.2431, 'Point Loma, San Diego', 'San Diego County',
+  'bach-collegium-sd', 'Bach Collegium San Diego', 'professional', 32.7306, -117.2431, 'Point Loma, San Diego', 'San Diego County', 'CA',
   'https://bachcollegiumsd.org/', NULL, 'An early music group: singers and players who perform Bach, Handel, Mozart and older music on the kinds of instruments used in their time. Its artistic director, Ruben Valenzuela, founded it in 2003. It is the ensemble-in-residence at All Souls'' Episcopal Church in Point Loma and also plays at The Conrad in La Jolla. Its site lists its Bach at Noon and GivingBACH concerts as free.',
   '{"status":"verified","value":"2026–27 season","source":"https://bachcollegiumsd.org/mainstage-concerts-overview-26-27","asOf":"2026-12-21"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -1300,11 +1300,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- burbank-phil — Burbank Philharmonic Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'burbank-phil', 'Burbank Philharmonic Orchestra', 'professional', 34.1883, -118.3147, 'Burbank', 'Greater Los Angeles',
+  'burbank-phil', 'Burbank Philharmonic Orchestra', 'professional', 34.1883, -118.3147, 'Burbank', 'Greater Los Angeles', 'CA',
   'https://www.burbankphilharmonic.org/', 'https://www.burbankphilharmonic.org/hennings-fischer-young-artist-competition', 'A professional orchestra with low-cost and free concerts; it calls itself the only professional orchestra in the San Fernando Valley. For young musicians it runs the Hennings-Fischer Young Artist Competition, for players and singers 30 or younger, and the Discovery Conductor Project, in which chosen high school students study with the music director and conduct the orchestra. It grew out of a community orchestra that local amateurs formed in the 1920s.',
   '{"status":"verified","value":"27th annual Young Artist Competition, February 25–27, 2027","source":"https://www.burbankphilharmonic.org/hennings-fischer-young-artist-competition","asOf":"2026-12-21"}'::jsonb, '{5,99}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -1326,11 +1326,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- pensym — Peninsula Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'pensym', 'Peninsula Symphony', 'community', 33.7719, -118.3725, 'Rolling Hills Estates', 'Greater Los Angeles',
+  'pensym', 'Peninsula Symphony', 'community', 33.7719, -118.3725, 'Rolling Hills Estates', 'Greater Los Angeles', 'CA',
   'https://www.pensym.org/', 'https://www.pensym.org/edith-knox-competition', 'A South Bay symphony orchestra founded in March 1967 by Joseph Valenti and twelve musicians; under him it grew to a full symphony of 60 to 80 musicians. David Cubek has been its music director since 2022, and 2026–27 is its 60th anniversary season. Its concerts are at Redondo Union High School in Redondo Beach, with free admission and parking. Its Edith Knox Performance Competition is for instrumentalists under 25, and the winner is invited to play with the orchestra in June. It also sponsors a youth orchestra together with Los Angeles Harbor College, offered as a Harbor College Extended Education course and open to young musicians through age 18 who play an orchestral instrument. That page gives no dates, times or fees, so ask whether it is running this year. None of its pages gives a youngest age for the orchestra, the competition or the youth orchestra.',
   '{"status":"verified","value":"2026–27 season (its 60th anniversary)","source":"https://www.pensym.org/home","asOf":"2026-12-22"}'::jsonb, '{5,99}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -1352,11 +1352,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- downey-so — Downey Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'downey-so', 'Downey Symphony Orchestra', 'community', 33.939, -118.1293, 'Downey', 'Greater Los Angeles',
+  'downey-so', 'Downey Symphony Orchestra', 'community', 33.939, -118.1293, 'Downey', 'Greater Los Angeles', 'CA',
   'https://www.downeysymphony.org/', NULL, 'Downey''s symphony orchestra, in its 68th season in 2026–27, led by music director Sharon Lavery since 2007. The Downey Symphonic Society was founded in 1958 to bring symphonic music to the Greater Downey community. Its public concerts this season are free, and the next one is April 10, 2027, at the Downey Theatre. It also plays daytime concerts for third and fifth graders, which are not open to the public. Check their site for who plays in it and how to join.',
   '{"status":"verified","value":"2026–27, its 68th season","source":"https://www.downeysymphony.org/","asOf":"2026-12-22"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -1371,11 +1371,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- whittier-rs — Whittier Regional Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'whittier-rs', 'Whittier Regional Symphony', 'community', 33.9809, -118.0437, 'Whittier', 'Greater Los Angeles',
+  'whittier-rs', 'Whittier Regional Symphony', 'community', 33.9809, -118.0437, 'Whittier', 'Greater Los Angeles', 'CA',
   'https://whittierregionalsymphony.org/', 'https://whittierregionalsymphony.org/young-artist-competition/', 'A Whittier symphony orchestra that gives four free concerts a year, led by music director Kimo Furumoto. Its concerts start at 3 PM, with one intermission, and end around 5 PM. It began in 1932, when Whittier College violin teacher Ruth Haroldson founded the Whittier College Community Orchestra, and was later called the Rio Hondo Symphony. It rehearses and plays at the Vic Lopez Auditorium on the Whittier High School campus. Each year it holds a Young Adult Artists'' Competition, whose winners play with the orchestra; in 2027 it is for strings and voice. Its pages don''t say how players join the orchestra, and none gives a youngest age.',
   '{"status":"verified","value":"2026–27 season","source":"https://whittierregionalsymphony.org/","asOf":"2026-12-22"}'::jsonb, '{5,99}'::int[], '{}'::public.instrument[],
   '{"status":"verified","value":"At the Vic Lopez Auditorium on the Whittier High School campus (at the end of Bailey on Whittier Ave.), unless noted otherwise. Days and times aren''t posted.","source":"https://whittierregionalsymphony.org/maps-directions/","asOf":"2026-12-22"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -1395,11 +1395,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- corona-so — Corona Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'corona-so', 'Corona Symphony Orchestra', 'community', 33.8575, -117.5826, 'Corona', 'Inland Empire',
+  'corona-so', 'Corona Symphony Orchestra', 'community', 33.8575, -117.5826, 'Corona', 'Inland Empire', 'CA',
   'https://coronasymphonyorchestra.org/', NULL, 'An orchestra of 74 musicians that presents classical concerts in Corona and the Inland Empire, playing since its first concert in 2008. Its music director and principal conductor is Dr. Marco A. Mejia. Its next date is March 20, 2027, at Northpoint Church in Corona; so far its site says only "save the date", with no tickets on sale. It also has a Youth Conservatory, the Corona Symphony Conservatory, with classes you sign up for online; check their site for its ages, times and prices. Check their site, too, for how players join the orchestra.',
   '{"status":"verified","value":"Save the date: March 20, 2027, at Northpoint Church","source":"https://coronasymphonyorchestra.org/concerts/","asOf":"2026-12-22"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -1415,11 +1415,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- temecula-vs — Temecula Valley Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'temecula-vs', 'Temecula Valley Symphony', 'community', 33.501, -117.1166, 'Temecula', 'Inland Empire',
+  'temecula-vs', 'Temecula Valley Symphony', 'community', 33.501, -117.1166, 'Temecula', 'Inland Empire', 'CA',
   'https://temeculavalleysymphony.org/', NULL, 'A community orchestra of about 60 players in Temecula, led by music director John Mario. Its pages say it mixes professionals and volunteer musicians, most of them from the Temecula Valley. It began as the Inland Valley Symphony, a very small community orchestra, and took its present name in 2015; 2026–27 is its 31st season. It gives four ticketed concerts a season at several halls in Temecula and Murrieta, and plays the City of Temecula''s Memorial Day and Veterans Day concerts at the Civic Center and a children''s concert in the spring. Its calendar also lists a concert on "Saturday, March 3" at 4:00 PM, tickets coming soon, but March 3, 2027 falls on a Wednesday, so check that date with them. Its About page describes a yearly Young Artist Competition, in which students audition to play a concerto movement with the orchestra; it is held in the first quarter of each year, and no 2027 dates or age limits were found. Its youth division, the Temecula Valley Youth Symphony, has its own listing.',
   '{"status":"verified","value":"2026–27 season (its 31st)","source":"https://temeculavalleysymphony.org/","asOf":"2026-12-23"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"unverified","source":"https://temeculavalleysymphony.org/musician-login/auditions/"}'::jsonb, '{"status":"unverified","source":"https://temeculavalleysymphony.org/musician-login/auditions/"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -1440,11 +1440,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- la-mirada-symphony — La Mirada Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'la-mirada-symphony', 'La Mirada Symphony', 'community', 33.8967, -118.0096, 'La Mirada', 'Greater Los Angeles',
+  'la-mirada-symphony', 'La Mirada Symphony', 'community', 33.8967, -118.0096, 'La Mirada', 'Greater Los Angeles', 'CA',
   'https://www.lamiradasymphony.com/', NULL, 'A community orchestra led by conductor Alan Mautner that gives free concerts at the La Mirada Theatre for the Performing Arts, where no tickets are needed; the rest of this season''s are on Sunday afternoons at 3:00 PM. Local pianist Blanche Nissim founded it in the early 1960s with volunteer musicians at La Mirada High School (its pages give both 1963 and 1964). The rest of this season runs from chamber music in January to Beethoven''s Ninth Symphony in May, when winners of the MTAC Whittier Branch Concerto Competition also perform. Its pages don''t say how players join; audition questions go through its Contact page.',
   '{"status":"verified","value":"2026–27 season","source":"https://www.lamiradasymphony.com/la-mirada-symphony-2026-2027-season-2/","asOf":"2026-12-23"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -1462,11 +1462,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- sea-coast-symphony — Sea Coast Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'sea-coast-symphony', 'Sea Coast Symphony', 'community', 33.5014, -117.6225, 'Dana Point', 'Orange County',
+  'sea-coast-symphony', 'Sea Coast Symphony', 'community', 33.5014, -117.6225, 'Dana Point', 'Orange County', 'CA',
   'https://seacoastsymphony.com/', NULL, 'A Dana Point nonprofit, led by music and artistic director Dean Anderson, that presents orchestra concerts and art displays for Dana Point and nearby towns. It has been a nonprofit since 2013. The only upcoming concert on its home page is a Pops Concert on June 12, 2027 at San Juan Hills High School, and tickets aren''t on sale yet. Its pages don''t say who plays in it or how to join.',
   '{"status":"verified","value":"Next posted concert: June 12, 2027 (tickets available soon)","source":"https://seacoastsymphony.com/","asOf":"2026-12-22"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -1479,11 +1479,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- south-coast-symphony — South Coast Symphony
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'south-coast-symphony', 'South Coast Symphony', 'professional', 33.5528, -117.7256, 'Aliso Viejo', 'Orange County',
+  'south-coast-symphony', 'South Coast Symphony', 'professional', 33.5528, -117.7256, 'Aliso Viejo', 'Orange County', 'CA',
   'https://southcoastsymphony.org/', NULL, 'A professional orchestra of 65 musicians that calls itself "The Unstuffy Symphony", led by music director and conductor Barry Silverman. Founded in 1996, it plays everything from classics and opera to Broadway and pops for south and central Orange County. 2026–27 is its 30th-anniversary season, and its subscription concerts are at the Coast Hills Auditorium, 5 Pursuit, Aliso Viejo, where parking is free. Its March 20 concert is "Young STARS of the Future", which it calls the premiere competition for Orange County; check their site for the competition''s ages and how to enter. Each November its free school-day Koncerts for Kids bring fourth graders from the Tustin, Capistrano and Saddleback school districts and from private schools, on free buses, and two young performers chosen from that competition play there too.',
   '{"status":"verified","value":"2026–27 season (its 30th anniversary)","source":"https://southcoastsymphony.org/","asOf":"2026-12-23"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -1505,11 +1505,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- moorpark-so — Moorpark Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'moorpark-so', 'Moorpark Symphony Orchestra', 'community', 34.2719, -118.8675, 'Moorpark', 'Ventura County',
+  'moorpark-so', 'Moorpark Symphony Orchestra', 'community', 34.2719, -118.8675, 'Moorpark', 'Ventura County', 'CA',
   'https://www.moorparksymphony.com/', NULL, 'A community orchestra for the greater Moorpark area, led since 2022 by music director Charles Fernandez. Its concerts page lists four concerts for the 2026–27 season; the two still to come are on March 13 and May 15, 2027, and their times and places aren''t posted yet. Children 12 and under get in free. Event pages from earlier seasons list concerts at Moorpark Presbyterian Church (September 2025) and Walnut Canyon Auditorium (December 2024). It has played Concerts in the Park with the City of Moorpark''s Parks & Recreation Department, and in June 2026 it gave a $500 scholarship to a Moorpark High School graduate. Check their site for who plays in it and how to join.',
   '{"status":"verified","value":"2026–27 season","source":"https://www.moorparksymphony.com/tickets","asOf":"2026-12-24"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -1527,11 +1527,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- orchestra-nova-la — Orchestra Nova LA
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'orchestra-nova-la', 'Orchestra Nova LA', 'community', 34.0675, -118.4628, 'Brentwood, Los Angeles', 'Greater Los Angeles',
+  'orchestra-nova-la', 'Orchestra Nova LA', 'community', 34.0675, -118.4628, 'Brentwood, Los Angeles', 'Greater Los Angeles', 'CA',
   'https://www.orchnovala.org/', 'https://www.orchnovala.org/join', 'A community orchestra of volunteer and emerging professional musicians, formed in 2023 and led by its first music director, Ivan Shulman. It traces its roots to the Los Angeles Doctors Symphony Orchestra, which physicians founded in 1953 to support medical charities. It gives about five concerts a year, usually on Saturdays; its concerts page lists three for 2027, all in Santa Monica: February 20 and May 22 at Mt. Olive Lutheran Church and April 10 at the Broad Stage. Its home page calls its concerts free. It rehearses on most Tuesday evenings at Village Church on South Church Lane in Los Angeles.',
   '{"status":"verified","value":"2026–27 season","source":"https://www.orchnovala.org/","asOf":"2026-12-24"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
   '{"status":"verified","value":"Most Tuesday evenings, 7:30–10:00 PM, from early September to mid-June, with breaks over the winter holidays, at Village Church, 343 South Church Lane, Los Angeles (parking on site; bring your own music stand)","source":"https://www.orchnovala.org/join","asOf":"2026-12-24"}'::jsonb, '{"status":"verified","value":"About five concerts a year, usually on Saturdays","source":"https://www.orchnovala.org/join","asOf":"2026-12-24"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"No membership fees; members are expected to give a yearly tax-deductible donation, at a level that suits their finances","source":"https://www.orchnovala.org/join","asOf":"2026-12-24"}'::jsonb,
@@ -1550,11 +1550,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- tesserae-baroque — Tesserae Baroque
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'tesserae-baroque', 'Tesserae Baroque', 'professional', 34.0708, -118.4059, 'Los Angeles', 'Greater Los Angeles',
+  'tesserae-baroque', 'Tesserae Baroque', 'professional', 34.0708, -118.4059, 'Los Angeles', 'Greater Los Angeles', 'CA',
   'https://tesseraebaroque.org/', NULL, 'A Baroque ensemble in Los Angeles, in its 15th season in 2026–27. Violinist Susan Feldman and cellist Leif Woodward are its founding members, and its 2023–24 musicians page lists 17 players. The concerts still to come this season are Bach''s Musical Offering on February 13 at Trinity Lutheran Church in Pasadena; a concert with the Colburn Baroque Ensemble on April 2 at the Colburn School''s Zipper Hall; and Monteverdi''s 1610 Vespers on May 30, 2027 at All Saints'' Episcopal Church in Beverly Hills. Its contact address is in Altadena.',
   '{"status":"verified","value":"2026–27, its 15th season","source":"https://tesseraebaroque.org/","asOf":"2026-12-24"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
@@ -1572,11 +1572,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- la-youth-phil — Los Angeles Youth Philharmonic
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'la-youth-phil', 'Los Angeles Youth Philharmonic', 'youth', 34.1466, -118.1233, 'Pasadena and Downtown LA', 'Greater Los Angeles',
+  'la-youth-phil', 'Los Angeles Youth Philharmonic', 'youth', 34.1466, -118.1233, 'Pasadena and Downtown LA', 'Greater Los Angeles', 'CA',
   'https://layouthphilharmonic.com/', 'https://layouthphilharmonic.com/audition/', 'A youth orchestra, band and choir program built around three summer concerts, founded in the 2018–19 season; 2026–27 is its ninth. Players audition by video, then choose one or more of the 2027 concerts (June, July and August; dates to be announced, the June one at Walt Disney Concert Hall) and pay $450 for each. Each concert has its own rehearsals in the days before it, typically at a school or church in Pasadena or downtown Los Angeles; in summer 2026 they were at Pasadena Christian School and Holliston United Methodist Church, both in Pasadena. It has two orchestras: one mainly for high school players, one mainly for middle school and upper elementary players. After the summer season it forms chamber groups of 12 to 25 players, on registration, for a chamber music series at Carnegie Hall in New York and the Colburn School in Los Angeles (dates to be announced). It takes students from anywhere but provides no housing.',
   '{"status":"verified","value":"2026–27 season (its ninth)","source":"https://layouthphilharmonic.com/about-2/","asOf":"2026-12-25"}'::jsonb, '{10,22}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"For each concert, typically three long rehearsals that week (Tuesday to Thursday, four to eight hours each, for example 2:00–8:00 PM), a full rehearsal the day before the concert, then a dress rehearsal at Walt Disney Concert Hall on concert day. For the August concert, long weekend rehearsals, some starting a weekend earlier. Places change: typically a school or church in Pasadena or downtown Los Angeles, sent only to accepted players. Exact 2027 dates are typically confirmed in April or May","source":"https://layouthphilharmonic.com/audition/","asOf":"2026-12-25"}'::jsonb, '{"status":"verified","value":"Orchestra and band players choose one, two or all three summer concerts (the choirs, the first two); each one comes with that concert''s rehearsals. Returning players audition again every year","source":"https://layouthphilharmonic.com/audition/","asOf":"2026-12-25"}'::jsonb, '{"status":"verified","value":true,"source":"https://layouthphilharmonic.com/audition/","asOf":"2026-12-25"}'::jsonb, '{"status":"verified","value":"$450 per concert once accepted, plus a non-refundable $100 audition application fee ($120 for a late audition). Limited financial aid and scholarships, case by case, for students who show financial need, as funds allow","source":"https://layouthphilharmonic.com/audition/","asOf":"2026-12-25"}'::jsonb,
@@ -1595,11 +1595,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- grossmont-so — Grossmont Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'grossmont-so', 'Grossmont Symphony Orchestra', 'collegiate', 32.8163, -117.006, 'El Cajon (Grossmont College)', 'San Diego County',
+  'grossmont-so', 'Grossmont Symphony Orchestra', 'collegiate', 32.8163, -117.006, 'El Cajon (Grossmont College)', 'San Diego County', 'CA',
   'https://grossmont.edu/academics/programs/music/grossmont-symphony-orchestra-and-master-chorale/', NULL, 'Grossmont College''s symphony orchestra in El Cajon, which also plays concerts with the college''s Grossmont Master Chorale. Its members are "music and non-music majors, music teachers, and talented musicians from the community", and new players join by audition only. Its fall 2026 season had three concerts (September 18, October 30 and December 18) at the college''s Performing & Visual Arts Center; no spring 2027 concerts are posted yet. Its pages give no minimum age, rehearsal times, or what it costs to join.',
   '{"status":"verified","value":"Fall 2026 concert season","source":"https://grossmont.edu/academics/programs/music/grossmont-symphony-orchestra-and-master-chorale/concertseries.php","asOf":"2026-12-28"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
   '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -1615,11 +1615,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- symphony-of-the-verdugos — Symphony of the Verdugos
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'symphony-of-the-verdugos', 'Symphony of the Verdugos', 'collegiate', 34.1669, -118.2283, 'Glendale (Glendale Community College)', 'Greater Los Angeles',
+  'symphony-of-the-verdugos', 'Symphony of the Verdugos', 'collegiate', 34.1669, -118.2283, 'Glendale (Glendale Community College)', 'Greater Los Angeles', 'CA',
   'https://www.glendale.edu/academics/academic-divisions/visual-performing-arts/music/performing-ensembles/orchestra/index.html', NULL, 'Glendale Community College''s orchestra, which its page also calls the Glendale College Community Orchestra. Auditioned players from all over Los Angeles County play in it alongside the college''s music students, led by Dr. Paul Sherman. Its page says it performs in October, December, April and June: its fall 2026 concerts (October 4 and December 6, free) are over, and no spring 2027 dates are posted yet. Its pages give no minimum age and don''t say what it costs to join. Not the Glendale Youth Orchestra, which has its own listing.',
   '{"status":"verified","value":"Fall 2026 performances","source":"https://glendale.edu/academics/academic-divisions/visual-performing-arts/music/music-calendar/index.html","asOf":"2026-12-29"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Percussion"}'::public.instrument[],
   '{"status":"verified","value":"Mondays, 7:00–9:45 PM, in Auditorium 4 (downstairs behind the auditorium) at Glendale Community College","source":"https://www.glendale.edu/academics/academic-divisions/visual-performing-arts/music/performing-ensembles/orchestra/index.html","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"By audition. It runs as a 1-unit college class each semester (Music 146 in fall, Music 147 in spring), with performances in October, December, April and June","source":"https://www.glendale.edu/academics/academic-divisions/visual-performing-arts/music/performing-ensembles/orchestra/index.html","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -1633,11 +1633,11 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 
 -- occidental-so — Occidental Symphony Orchestra
 insert into public.organizations (
-  id, name, type, lat, lng, area, metro, website, apply_url, blurb,
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
   season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
   good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
 ) values (
-  'occidental-so', 'Occidental Symphony Orchestra', 'collegiate', 34.1271, -118.2109, 'Los Angeles (Occidental College)', 'Greater Los Angeles',
+  'occidental-so', 'Occidental Symphony Orchestra', 'collegiate', 34.1271, -118.2109, 'Los Angeles (Occidental College)', 'Greater Los Angeles', 'CA',
   'https://www.oxy.edu/academics/areas-study/music/ensembles/symphony-orchestra', NULL, 'Occidental College''s orchestra: a student and community orchestra of about 50 musicians, conducted by Chris Kim. Occidental students, staff, faculty and alumni play in it, and so do people from the surrounding community, by audition; its page says it serves as the community orchestra for Northeast Los Angeles, and its November 2026 concert roster included a high school student. It plays symphonic music from the Baroque to today, including new pieces by student composers, and often performs with the Occidental Glee Club. Its fall 2026 concert (November 14, free, at Thorne Hall) is over; check their site for spring 2027 concerts. Its pages give no minimum age, rehearsal times, or what it costs community members to join.',
   '{"status":"verified","value":"Fall 2026 semester","source":"https://www.oxy.edu/academics/areas-study/music/ensembles/symphony-orchestra","asOf":"2026-12-29"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
   '{"status":"unverified","source":"https://www.oxy.edu/academics/areas-study/music/ensembles/symphony-orchestra"}'::jsonb, '{"status":"verified","value":"Players join by audition, held each fall and spring. Everyone, current members included, re-auditions every fall","source":"https://www.oxy.edu/academics/areas-study/music/ensembles/symphony-orchestra/auditions","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
@@ -1650,5 +1650,535 @@ insert into public.org_sources (org_id, position, url, label, retrieved_at) valu
 insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('occidental-so', 1, 'https://www.oxy.edu/events/2026/11/occidental-symphony-orchestra-concert', 'Fall 2026 concert, November 14, 2026 at Thorne Hall (free; program; roster with one high school student)', '2026-12-29'::date);
 insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('occidental-so', 2, 'https://www.oxy.edu/academics/areas-study/music/ensembles/symphony-orchestra/auditions', 'Orchestra auditions (fall 2026 audition, what to prepare, who can join, players it especially wants; read as a copy saved December 23, 2026)', '2026-12-29'::date);
 insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('occidental-so', 3, 'https://oxy.edu/academics/areas-study/music/ensembles/symphony-orchestra/meet-orchestra', 'Meet the Orchestra (2025–26 roster, with community members, high school students among them)', '2026-12-29'::date);
+
+-- bay-phil-youth-orchestra — Bay Philharmonic Youth Orchestra
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'bay-phil-youth-orchestra', 'Bay Philharmonic Youth Orchestra', 'youth', 37.533363, -121.949006, 'Fremont', 'San Francisco Bay Area', 'CA',
+  'https://bayphil.org/youth', 'https://bayphil.org/bpyo-auditions', 'The Bay Philharmonic''s youth orchestra in Fremont, in its 10th anniversary season in 2026–27. It takes players aged 7 to 20 on orchestral instruments and also piano, saxophone and guitar; younger children may be considered if a teacher recommends them. The season runs from mid-September and includes a winter concert and a side-by-side concert with Bay Philharmonic musicians. Each student and two parents get free tickets to the Bay Philharmonic''s four concerts. Its registration page gives 2026–27 fees, which are nonrefundable, but the rehearsal details on its website date from spring 2025, so ask for this season''s days and place.',
+  '{"status":"verified","value":"2026–27 season (its 10th anniversary)","source":"https://www.zeffy.com/en-US/ticketing/bay-philharmonic-youth-orchestra-2026-27-registration","asOf":"2026-12-29"}'::jsonb, '{7,20}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
+  '{"status":"unverified","source":"https://bayphil.org/youth"}'::jsonb, '{"status":"verified","value":"Full season; first rehearsal September 14, 2026, a winter concert on December 12, 2026, and a side-by-side concert planned for May 22, 2027","source":"https://www.zeffy.com/en-US/organizations/bay-philharmonic","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified","source":"https://bayphil.org/youth"}'::jsonb, '{"status":"verified","value":"$1,875 for the full 2026–27 season. Optional chamber music program for woodwinds and strings: $350 more","source":"https://www.zeffy.com/en-US/ticketing/bay-philharmonic-youth-orchestra-2026-27-registration","asOf":"2026-12-29"}'::jsonb,
+  'Good fit if you live near Fremont and your child, from about age 7, would enjoy playing beside professional musicians.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('bay-phil-youth-orchestra', 0, 'Bay Philharmonic Youth Orchestra', 'Intermediate', '{7,20}'::int[], 'All instruments, by audition. Its pages don''t name a playing level. Its spring 2025 page listed two rehearsal groups, Melodia and Bravi together and Virtuosi; the 2026–27 pages don''t name the groups.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('bay-phil-youth-orchestra', 0, '2027-05-22'::date, 'Side-by-side concert with the Bay Philharmonic (tentative date)', NULL, NULL, '{"status":"unverified"}'::jsonb, 'https://www.zeffy.com/en-US/organizations/bay-philharmonic');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('bay-phil-youth-orchestra', 0, 'Intermediate', 'All orchestral instruments; also saxophone, euphonium, piano and guitar', '{"status":"verified","value":"Ongoing, at any time of the year","source":"https://bayphil.org/bpyo-auditions","asOf":"2026-12-29"}'::jsonb, 'rolling', NULL, NULL, '{7,20}'::int[], 'Fill in the short online form and pay the $25 audition fee. Play any solo piece and 2 scales, and be ready to sight-read. For ages 7 to 20; younger players may be considered with a recommendation from their teacher. Part of the page still mentions the 2024–25 season, so ask whether there is room in 2026–27.', 'https://bayphil.org/bpyo-auditions');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('bay-phil-youth-orchestra', 0, 'https://www.zeffy.com/en-US/ticketing/bay-philharmonic-youth-orchestra-2026-27-registration', '2026–27 registration (season fee, chamber music add-on)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('bay-phil-youth-orchestra', 1, 'https://www.zeffy.com/en-US/organizations/bay-philharmonic', 'Bay Philharmonic''s page on Zeffy (2026–27 youth orchestra dates, fees, free tickets)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('bay-phil-youth-orchestra', 2, 'https://bayphil.org/bpyo-auditions', 'BPYO auditions (year-round, ages, fee, what to prepare; still mentions the 24/25 season)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('bay-phil-youth-orchestra', 3, 'https://bayphil.org/youth', 'Youth orchestra page (from spring 2025: rehearsal place and groups)', '2026-12-29'::date);
+
+-- california-youth-symphony — California Youth Symphony
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'california-youth-symphony', 'California Youth Symphony', 'youth', 37.42889, -122.14139, 'Palo Alto', 'San Francisco Bay Area', 'CA',
+  'https://www.cys.org/ensembles/overview.html', 'https://www.cys.org/musicians/auditions', 'A large youth music program founded in 1952, with its office in Palo Alto and over 400 students aged 7 to 18 from about 150 Bay Area schools. It has two full orchestras led by Leo Eylar (the Senior Orchestra, about 110 players, and the Associate Orchestra, about 90 to 100), two string orchestras, and three wind groups. All the orchestras rehearse on Sundays, and concerts move around the Peninsula, South Bay and East Bay. The Senior Orchestra goes to a required summer camp and tours every other year. Its pages give the 7 to 18 range for the whole program but no ages for each group, and they don''t give tuition or where rehearsals are held.',
+  '{"status":"verified","value":"2026–27 season","source":"https://www.cys.org/events_tickets/summary/","asOf":"2026-12-29"}'::jsonb, '{7,18}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
+  '{"status":"verified","value":"Senior Orchestra: Sundays, 2:30–5:30 PM (players arrive at 2:15). The page doesn''t say where; the other groups have their own Sunday times","source":"https://www.cys.org/ensembles/senior_orchestra.html","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Senior Orchestra: weekly Sunday rehearsals, four to six concerts a season, a sectional workshop for each concert, a one-week camp in early August, and a tour every other year","source":"https://www.cys.org/ensembles/senior_orchestra.html","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.cys.org/ensembles/senior_orchestra.html","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified","source":"https://www.cys.org/musicians/auditions"}'::jsonb,
+  'Good fit if your child wants a big program they can grow through, from string orchestra to an advanced symphony, and Sundays are free.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('california-youth-symphony', 0, 'CYS Senior Orchestra', 'Advanced', '{7,18}'::int[], 'The top group: a full symphony orchestra of about 110. Sundays 2:30–5:30 PM. Invited players must attend its summer camp. Its page gives no ages; 7 to 18 is for the whole program.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('california-youth-symphony', 1, 'CYS Associate Orchestra', 'Advanced', '{7,18}'::int[], 'Full symphony orchestra, mainly high school players, that leads into the Senior Orchestra. Sundays 12:00–2:00 PM, three concerts a season. For 2026–27 openings it asks violinists for 4 to 6 years of experience.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('california-youth-symphony', 2, 'Intermezzi Strings and Virtuosi Strings', 'Intermediate', '{7,18}'::int[], 'Two string orchestras, 130 students in all, conducted by Kati Kyme, playing basic and intermediate string music. Virtuosi: Sundays 9:00–11:00 AM; Intermezzi: Sundays 11:15 AM–12:45 PM. Three main concerts a season and a summer day camp.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('california-youth-symphony', 3, 'CYS Wind Symphony', 'Advanced', '{7,18}'::int[], 'Advanced wind, brass and percussion group led by Pete Nowlen. There are also two other wind groups, the Wind Ensemble and Chamber Winds.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('california-youth-symphony', 0, '2027-03-07'::date, 'Spring Showcase: String and Wind Ensembles', 'Smithwick Theatre', '1:00 PM; program not given', '{"status":"unverified"}'::jsonb, 'https://www.cys.org/events_tickets/summary/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('california-youth-symphony', 1, '2027-03-07'::date, 'Spring Showcase: Wind Symphony and Associate Orchestra', 'Smithwick Theatre', '6:00 PM; program not given', '{"status":"unverified"}'::jsonb, 'https://www.cys.org/events_tickets/summary/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('california-youth-symphony', 2, '2027-03-14'::date, 'Spring Showcase: Senior Orchestra', 'Chabot College Performing Arts Center', '2:30 PM; program not given', '{"status":"unverified"}'::jsonb, 'https://www.cys.org/events_tickets/summary/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('california-youth-symphony', 3, '2027-05-15'::date, 'Season Finale: String Ensembles', 'Palo Alto (venue not given)', '11:00 AM; program not given', '{"status":"unverified"}'::jsonb, 'https://www.cys.org/events_tickets/summary/');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('california-youth-symphony', 0, 'Intermediate', 'Orchestras: violin, viola, cello, bass, harp, bassoon, trumpet, trombone, bass trombone (which ones depends on the group). The wind groups have their own openings', '{"status":"verified","value":"Recruiting auditions for 2026–27 on certain instruments; applications are considered on a rolling basis until all positions are filled","source":"https://www.cys.org/musicians/auditions","asOf":"2026-12-29"}'::jsonb, 'open', NULL, NULL, '{7,18}'::int[], 'For students of high school age and younger as of September. Apply online; there''s a non-refundable $35 fee for musicians new to CYS. Openings differ by group: Senior Orchestra wants bass and harp; Associate Orchestra, violin (4 to 6 years), viola, bass, harp, bassoon, trumpet, trombone; Virtuosi Strings, violin (2 to 4 years), viola, cello; Intermezzi Strings, viola. An opening doesn''t guarantee a place. Tuition assistance applications received by April 20, 2026 had priority for 2026–27.', 'https://www.cys.org/musicians/auditions');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('california-youth-symphony', 0, 'https://www.cys.org/musicians/auditions', 'Audition information (2026–27 openings, fee, tuition assistance, summer camps)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('california-youth-symphony', 1, 'https://www.cys.org/events_tickets/summary/', '2026–27 season summary (concert dates and places)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('california-youth-symphony', 2, 'https://www.cys.org/ensembles/overview.html', 'Ensembles overview (ages 7 to 18, size, the seven groups)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('california-youth-symphony', 3, 'https://www.cys.org/ensembles/senior_orchestra.html', 'Senior Orchestra (founded 1952, rehearsals, camp, tours, tuition assistance)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('california-youth-symphony', 4, 'https://www.cys.org/ensembles/associate_orchestra.html', 'Associate Orchestra (rehearsals, concerts, who plays in it)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('california-youth-symphony', 5, 'https://www.cys.org/ensembles/string_ensembles.html', 'String Ensembles (rehearsals, level, conductor)', '2026-12-29'::date);
+
+-- golden-state-youth-orchestra — Golden State Youth Orchestra
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'golden-state-youth-orchestra', 'Golden State Youth Orchestra', 'youth', 37.366308, -122.109772, 'Los Altos', 'San Francisco Bay Area', 'CA',
+  'https://www.gsyomusic.org/', 'https://www.gsyomusic.org/how-to-join/', 'A youth orchestra program with over 400 students aged 6 to 18 in six groups, founded in 1963 as El Camino Youth Symphony and renamed in 2018. There are four full orchestras, from Chamber Players for beginners up to the Senior Symphony led by Dr. Yun Song Tay, plus a string orchestra and a wind orchestra. Each group rehearses once a week in Los Altos; the office, where most auditions are held, is in Palo Alto. Some groups also have a required summer retreat, camp or tour that costs extra. It says no student is turned away because of cost. Tuition depends on the group.',
+  '{"status":"verified","value":"2026–27 season","source":"https://www.gsyomusic.org/how-to-join/","asOf":"2026-12-29"}'::jsonb, '{6,18}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
+  '{"status":"verified","value":"One weekday or Sunday a week in Los Altos. Senior Symphony: Sundays 3:30–6:30 PM. Camilla Kolchinsky Orchestra: Tuesdays 6:00–8:45 PM. Camerata: Mondays 6:30–8:30 PM. Chamber Players: Mondays 4:30–6:15 PM (all at Union Presbyterian Church). Galbraith Honor Strings: Mondays 6:00–8:00 PM (Shoup Garden House)","source":"https://www.gsyomusic.org/how-to-join/audition-requirements/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"One rehearsal a week of two to three hours, plus concerts. Families buy a concert ticket pack. Senior Symphony has a weeklong summer retreat (required, its how-to-join page says) and tours abroad every other summer; the Camilla Kolchinsky Orchestra and Galbraith Honor Strings have mandatory mini-camps in late summer","source":"https://www.gsyomusic.org/how-to-join/faq/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.gsyomusic.org/how-to-join/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Varies by group. For Galbraith Honor Strings in 2026–27: $1,490 by credit card or $1,450 by check or ACH, plus a three-day camp ($590 or $575). Fees are nonrefundable","source":"https://form.jotform.com/221015801856147","asOf":"2026-12-29"}'::jsonb,
+  'Good fit if you live near Los Altos or Palo Alto and want a program with a group for almost every level, from one year of lessons to advanced.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('golden-state-youth-orchestra', 0, 'Senior Symphony', 'Advanced', '{6,18}'::int[], 'The top full orchestra, for players with 4 or more years of private lessons. Sundays; four or more concerts a year, a required summer retreat and tours. The 6 to 18 range is for the whole program.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('golden-state-youth-orchestra', 1, 'Camilla Kolchinsky Orchestra', 'Advanced', '{6,18}'::int[], 'Full orchestra for players with 4 or more years of private lessons. Tuesdays; four concerts a year. For 2026–27 it had a required retreat and has a required February 2027 tour to New Orleans.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('golden-state-youth-orchestra', 2, 'Galbraith Honor Strings', 'Intermediate', '{6,18}'::int[], 'String orchestra for players with about 3 to 4 or more years of private lessons. Mondays; three concerts a year.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('golden-state-youth-orchestra', 3, 'El Camino Wind Orchestra', 'Intermediate', '{6,18}'::int[], 'Winds, brass and percussion only, for players with about 3 to 4 or more years of private lessons. Tuesdays 6:15–8:15 PM; three concerts a year.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('golden-state-youth-orchestra', 4, 'Camerata Orchestra', 'Beginner', '{6,18}'::int[], 'Beginning to intermediate full orchestra, for players with 2 to 3 years of private lessons or school music. Mondays.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('golden-state-youth-orchestra', 5, 'Chamber Players Orchestra', 'Beginner', '{6,18}'::int[], 'Beginning full orchestra, for players with a year or more of private lessons or school music who can read notes. Mondays.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('golden-state-youth-orchestra', 0, '2027-03-06'::date, 'Winter Celebration', 'Cañada College Theatre', '2:30–4:30 PM; program not given', '{"status":"unverified"}'::jsonb, 'https://www.gsyomusic.org/how-to-join/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('golden-state-youth-orchestra', 1, '2027-03-13'::date, 'March Festival Concert', 'Cañada College Theatre', '7:00 PM; program not given', '{"status":"unverified"}'::jsonb, 'https://www.gsyomusic.org/how-to-join/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('golden-state-youth-orchestra', 2, '2027-03-21'::date, 'Bay Area Youth Orchestra Festival 2027', 'Davies Symphony Hall', '3:00 PM; program not given', '{"status":"unverified"}'::jsonb, 'https://www.gsyomusic.org/how-to-join/');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('golden-state-youth-orchestra', 0, 'Intermediate', 'Openings listed November 11, 2026: viola, double bass, brass, percussion, clarinet, bass clarinet, bassoon, saxophone (which ones depends on the group)', '{"status":"verified","value":"Individual appointments year-round, based on openings; first come, first served","source":"https://www.gsyomusic.org/how-to-join/","asOf":"2026-12-29"}'::jsonb, 'rolling', NULL, NULL, '{6,18}'::int[], 'Apply online with the non-refundable $35 audition fee; you get an appointment after it''s received. The audition takes about 5 to 10 minutes: a solo or étude, scales and sight-reading, with arpeggios for strings. Mostly at its office at 4055 Fabian Way, Palo Alto. Players need private lessons or school music experience. No openings were listed for the Senior Symphony.', 'https://www.gsyomusic.org/how-to-join/');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('golden-state-youth-orchestra', 1, 'Intermediate', 'All orchestral instruments, for the next season', '{"status":"verified","value":"Open auditions for the next season are in March and early April; the page gives no exact dates","source":"https://www.gsyomusic.org/how-to-join/faq/","asOf":"2026-12-29"}'::jsonb, 'upcoming', NULL, NULL, '{6,18}'::int[], 'Each orchestra holds open houses in February. Spring results come in late April or early May. Same $35 fee. Brass and some winds audition by video, and the audition requirements page says videos are due April 1 (it doesn''t give the year); apply before that. What to prepare differs by group and is on that page too.', 'https://www.gsyomusic.org/how-to-join/faq/');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('golden-state-youth-orchestra', 0, 'https://www.gsyomusic.org/how-to-join/audition-requirements/', 'Audition requirements (each group: level, rehearsals, concerts, years of lessons; changed May 28, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('golden-state-youth-orchestra', 1, 'https://www.gsyomusic.org/how-to-join/', 'Audition for GSYO (2026–27, year-round appointments, fee, aid, 2027 events)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('golden-state-youth-orchestra', 2, 'https://www.gsyomusic.org/how-to-join/open-positions/', 'Open positions for 2026–27 (updated November 11, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('golden-state-youth-orchestra', 3, 'https://www.gsyomusic.org/how-to-join/faq/', 'Audition FAQs (ages, spring auditions, scholarships, extra costs)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('golden-state-youth-orchestra', 4, 'https://form.jotform.com/221015801856147', '2026–27 registration form for Galbraith Honor Strings (tuition and camp fee)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('golden-state-youth-orchestra', 5, 'https://www.gsyomusic.org/', 'Homepage (over 400 students in 6 ensembles; still taking players for 2026–27)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('golden-state-youth-orchestra', 6, 'https://www.gsyomusic.org/about/mission-history/', 'Mission and history (founded 1963, renamed 2018, music director)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('golden-state-youth-orchestra', 7, 'https://www.gsyomusic.org/our-programs/camerata/', 'Camerata Orchestra (rehearsals, level)', '2026-12-29'::date);
+
+-- marin-symphony-youth — Marin Symphony Youth Orchestra
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'marin-symphony-youth', 'Marin Symphony Youth Orchestra', 'youth', 37.95222, -122.55722, 'Kentfield (College of Marin)', 'San Francisco Bay Area', 'CA',
+  'https://marinsymphony.org/youth/marin-symphony-youth-orchestra/', 'https://marinsymphony.org/youth/audition-application/', 'The Marin Symphony''s youth orchestra, founded in 1954, with two younger groups that lead up to it. Overture is a beginning string orchestra, Crescendo is an intermediate full orchestra (ages 10 to 17), and the Youth Orchestra is an advanced full orchestra of about 80 players (ages 13 to 18), conducted by Jim Stopher. All three rehearse on Sundays at the College of Marin in Kentfield, from September to May. Everyone auditions, at the end of summer or in January for open places, and studies with a private teacher. Members get into most Marin Symphony concerts free. Its pages don''t give the tuition amount.',
+  '{"status":"verified","value":"2026–27 season (September to May)","source":"https://marinsymphony.org/youth/msyp-important-dates/","asOf":"2026-12-29"}'::jsonb, '{8,18}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
+  '{"status":"verified","value":"Youth Orchestra: Sundays, 3:00–6:00 PM, at the College of Marin Performing Arts Building, Kentfield","source":"https://marinsymphony.org/youth/marin-symphony-youth-orchestra/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Weekly Sunday rehearsals from September to May, a fall concert and a spring concert, and lessons with a private teacher. The Youth Orchestra also has a fall retreat, a recording day at Skywalker Sound and a summer tour every three years","source":"https://marinsymphony.org/youth/marin-symphony-youth-orchestra/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":true,"source":"https://marinsymphony.org/youth/scholarships/","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified","source":"https://marinsymphony.org/youth/marin-symphony-youth-orchestra/"}'::jsonb,
+  'Good fit if your child takes private lessons and you want a Sunday program in Marin with a clear path from first string orchestra to an advanced symphony.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('marin-symphony-youth', 0, 'Marin Symphony Youth Orchestra', 'Advanced', '{13,18}'::int[], 'Full orchestra of about 80 players. Asks for at least four years of lessons, a private teacher and earlier ensemble experience.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('marin-symphony-youth', 1, 'Crescendo Orchestra', 'Intermediate', '{10,17}'::int[], 'Full orchestra conducted by Anne Lerner. Sundays 1:00–2:45 PM. Asks for at least a year of weekly private lessons and some ensemble experience.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('marin-symphony-youth', 2, 'Overture String Ensemble', 'Beginner', '{8,14}'::int[], 'Beginning strings (violin, viola, cello, bass), conducted by Anne Lerner. Sundays 11:30 AM–12:45 PM. Asks for at least a year of study. Its own page says ages 8 to 14; the audition requirements page says 8 to 12.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('marin-symphony-youth', 0, '2027-03-14'::date, 'MSYO Sit-Along Concert', 'Mill Valley Community Center', NULL, '{"status":"unverified"}'::jsonb, 'https://marinsymphony.org/youth/msyp-important-dates/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('marin-symphony-youth', 1, '2027-03-21'::date, 'Bay Area Youth Orchestra Festival', NULL, NULL, '{"status":"unverified"}'::jsonb, 'https://marinsymphony.org/youth/msyp-important-dates/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('marin-symphony-youth', 2, '2027-04-25'::date, 'Marin Symphony Youth Orchestra spring concert', 'James Dunn Theatre, College of Marin, Kentfield', 'Glinka: Ruslan and Ludmilla Overture; Star Wars suites; a concerto with the competition winner; Tchaikovsky: Romeo and Juliet (3:00 PM). Free for children; suggested donation of $20 for adults. Seating is limited, and the page asks visitors to RSVP', '{"status":"verified","value":0,"source":"https://marinsymphony.org/tickets-events/events/2027-spring-youth-concerts/","asOf":"2026-12-29"}'::jsonb, 'https://marinsymphony.org/tickets-events/events/2027-spring-youth-concerts/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('marin-symphony-youth', 3, '2027-05-02'::date, 'Overture and Crescendo spring concert', 'James Dunn Theatre, College of Marin, Kentfield', 'Program to be announced (3:00 PM). Free for children; suggested donation of $20 for adults. Seating is limited, and the page asks visitors to RSVP', '{"status":"verified","value":0,"source":"https://marinsymphony.org/tickets-events/events/2027-spring-youth-concerts/","asOf":"2026-12-29"}'::jsonb, 'https://marinsymphony.org/tickets-events/events/2027-spring-youth-concerts/');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('marin-symphony-youth', 0, 'Advanced', 'Youth Orchestra: strings, winds, brass, percussion, harp', '{"status":"verified","value":"Mid-year auditions for open positions: Sunday afternoon, January 10, 2027. Regular auditions are at the end of each summer","source":"https://marinsymphony.org/youth/audition-application/","asOf":"2026-12-29"}'::jsonb, 'open', NULL, '2027-01-10'::date, '{13,18}'::int[], 'Only for places that are open. Fill in the online application and pay the $15 audition fee; both are needed. Prepare scales, a 3-minute solo and the listed excerpts, and bring a tuner and metronome. You must study with a private teacher. The page gives no application deadline or audition place.', 'https://marinsymphony.org/youth/audition-application/');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('marin-symphony-youth', 1, 'Intermediate', 'Crescendo: strings, winds, brass, percussion', '{"status":"verified","value":"Mid-year auditions for open positions: Saturday afternoon, January 9, or Sunday morning, January 10, 2027. Regular auditions are at the end of each summer","source":"https://marinsymphony.org/youth/audition-application/","asOf":"2026-12-29"}'::jsonb, 'open', NULL, '2027-01-10'::date, '{10,17}'::int[], 'Only for places that are open. Online application plus the $15 audition fee. Prepare scales, a solo of 2 to 3 minutes and all the listed excerpts, with a short sight-reading test.', 'https://marinsymphony.org/youth/audition-application/');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('marin-symphony-youth', 2, 'Beginner', 'Overture: violin, viola, cello, bass', '{"status":"verified","value":"Mid-year auditions for open positions: Saturday afternoon, January 9, or Sunday morning, January 10, 2027. Regular auditions are at the end of each summer","source":"https://marinsymphony.org/youth/audition-application/","asOf":"2026-12-29"}'::jsonb, 'open', NULL, '2027-01-10'::date, '{8,14}'::int[], 'Only for places that are open. Online application plus the $15 audition fee. Prepare scales, a solo of 2 to 3 minutes and the required excerpts, with a short sight-reading test. Its own page says ages 8 to 14; the audition requirements page says 8 to 12.', 'https://marinsymphony.org/youth/audition-application/');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('marin-symphony-youth', 0, 'https://marinsymphony.org/youth/audition-application/', 'Audition application (January 9–10, 2027 open-position auditions, $15 fee; changed November 13, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('marin-symphony-youth', 1, 'https://marinsymphony.org/youth/msyp-important-dates/', 'Important dates 2026–27 (auditions, concerts, retreat)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('marin-symphony-youth', 2, 'https://marinsymphony.org/youth/marin-symphony-youth-orchestra/', 'Youth Orchestra (ages, size, rehearsals, founded 1954)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('marin-symphony-youth', 3, 'https://marinsymphony.org/youth/marin-symphony-crescendo-orchestra/', 'Crescendo Orchestra (ages, rehearsals, level)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('marin-symphony-youth', 4, 'https://marinsymphony.org/youth/marin-symphony-overture-ensemble/', 'Overture String Ensemble (ages, rehearsals, level)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('marin-symphony-youth', 5, 'https://marinsymphony.org/youth/youth-program-audition-requirements/', 'Audition requirements 2026–27', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('marin-symphony-youth', 6, 'https://marinsymphony.org/tickets-events/events/2027-spring-youth-concerts/', '2027 Spring Youth Concerts (dates, program, place, donation)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('marin-symphony-youth', 7, 'https://marinsymphony.org/youth/scholarships/', 'Scholarships (help is available; changed September 13, 2024)', '2026-12-29'::date);
+
+-- oakland-syo — Oakland Symphony Youth Orchestra
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'oakland-syo', 'Oakland Symphony Youth Orchestra', 'youth', 37.80202, -122.18715, 'Oakland', 'San Francisco Bay Area', 'CA',
+  'https://www.oaklandsymphony.org/community-education/oakland-symphony-youth-orchestra/', 'https://www.oaklandsymphony.org/community-education/oakland-symphony-youth-orchestra/yo-auditions-general-info-2-2-4/', 'The Oakland Symphony''s youth orchestra, led by Omid Zoufonoun. There are two groups: the full Youth Orchestra, with nearly 90 advanced players aged 11 to 22 from 46 schools, and a String Orchestra, new in 2026–27, for intermediate string players aged 10 to 22. Concerts are in Oakland, but both groups rehearse on Sunday afternoons at Amador Valley High School in Pleasanton. The Youth Orchestra tours abroad every three years, with the next tour set for July 6 to 15, 2027. Members take private lessons, and parents volunteer 10 hours a year. Its pages say no qualified player is left out over money, but they don''t give the tuition amount.',
+  '{"status":"verified","value":"2026–27 season","source":"https://www.oaklandsymphony.org/?p=192","asOf":"2026-12-29"}'::jsonb, '{10,22}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
+  '{"status":"verified","value":"Youth Orchestra: Sundays, 2:00–6:00 PM, at Amador Valley High School, Pleasanton. Before a concert: Saturday dress rehearsal 1:00–4:30 PM at Valley Center for the Performing Arts in Oakland","source":"https://www.oaklandsymphony.org/?p=192","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Youth Orchestra: all rehearsals, a weekend retreat, at least four performances a year, private lessons, and a place in the school music program where there is one. Parents volunteer 10 hours a year and take part in fundraising","source":"https://www.oaklandsymphony.org/?p=192","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.oaklandsymphony.org/?p=192","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified","source":"https://www.oaklandsymphony.org/?p=192"}'::jsonb,
+  'Good fit if your child takes private lessons and can give up most of Sunday afternoon in Pleasanton, whether as an advanced player or as an intermediate string player ready for a first serious orchestra.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('oakland-syo', 0, 'Oakland Symphony Youth Orchestra', 'Advanced', '{11,22}'::int[], 'Full symphony orchestra of nearly 90 players, by audition. Players come from Bay Area schools; exceptional younger students may be admitted. Includes sectionals, a chamber music program and a concerto competition.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('oakland-syo', 1, 'OSYO String Orchestra', 'Intermediate', '{10,22}'::int[], 'New in 2026–27: strings only, for intermediate and advanced-intermediate players, leading into the Youth Orchestra. Rehearses Sundays 2:15–4:45 PM at Amador Valley High School, Pleasanton, and plays three concerts a year. Exceptional younger students may be admitted.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('oakland-syo', 0, '2027-02-06'::date, 'String Orchestra concert', 'Valley Center for the Performing Arts, Oakland', '7:30 PM; program not given', '{"status":"unverified"}'::jsonb, 'https://www.oaklandsymphony.org/?p=31002');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('oakland-syo', 1, '2027-02-07'::date, 'Chamber Concert Series, Concert #1', NULL, NULL, '{"status":"unverified"}'::jsonb, 'https://www.oaklandsymphony.org/?p=192');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('oakland-syo', 2, '2027-02-14'::date, 'Chamber Concert Series, Concert #2', NULL, NULL, '{"status":"unverified"}'::jsonb, 'https://www.oaklandsymphony.org/?p=192');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('oakland-syo', 3, '2027-03-21'::date, 'Bay Area Youth Orchestra Festival', 'Davies Symphony Hall', NULL, '{"status":"unverified"}'::jsonb, 'https://www.oaklandsymphony.org/?p=192');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('oakland-syo', 0, 'Advanced', 'Youth Orchestra: strings, winds, brass, percussion (most needed: oboe, clarinet, bassoon, horn, trumpet, trombone, percussion, viola, bass)', '{"status":"verified","value":"Formal auditions for 2026–27 have closed. Players can send an interest form, considered on a rolling basis as seats open","source":"https://www.oaklandsymphony.org/community-education/oakland-symphony-youth-orchestra/yo-auditions-general-info-2-2-4/","asOf":"2026-12-29"}'::jsonb, 'open', NULL, NULL, '{11,22}'::int[], 'Send the free Audition Interest Form. If a seat opens, you''re invited to send a video audition and pay a non-refundable $35 fee: scales, an unaccompanied solo or prepared piece of up to 6 minutes, and orchestral excerpts. For players from Bay Area schools; you name a private or school music teacher. The orchestra normally auditions new members in April, with more heard in late August.', 'https://www.oaklandsymphony.org/community-education/oakland-symphony-youth-orchestra/yo-auditions-general-info-2-2-4/');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('oakland-syo', 1, 'Intermediate', 'String Orchestra: strings (most needed: viola and bass)', '{"status":"verified","value":"Formal auditions for 2026–27 have closed. Players can send an interest form, considered on a rolling basis as seats open","source":"https://www.oaklandsymphony.org/community-education/oakland-symphony-youth-orchestra/yo-auditions-general-info-2-2-4/","asOf":"2026-12-29"}'::jsonb, 'open', NULL, NULL, '{10,22}'::int[], 'Its own page says ages 10 to 22; the audition page says generally 11 to 22. Same steps: a free interest form, then a video audition and a non-refundable $35 fee if you''re invited. Prepare scales and an unaccompanied solo or prepared piece of up to 6 minutes; no orchestral excerpts.', 'https://www.oaklandsymphony.org/community-education/oakland-symphony-youth-orchestra/yo-auditions-general-info-2-2-4/');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('oakland-syo', 0, 'https://www.oaklandsymphony.org/?p=192', 'Youth Orchestra general information (2026–27 dates, rehearsals, ages, aid; changed August 4, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('oakland-syo', 1, 'https://www.oaklandsymphony.org/?p=31002', 'String Orchestra general information (new in 2026–27; dates, rehearsals, ages; changed August 8, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('oakland-syo', 2, 'https://www.oaklandsymphony.org/community-education/oakland-symphony-youth-orchestra/yo-auditions-general-info-2-2-4/', 'Rolling auditions 2026–27 (interest form, openings, fee, what to prepare)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('oakland-syo', 3, 'https://www.oaklandsymphony.org/community-education/oakland-symphony-youth-orchestra/', 'Youth Orchestra homepage (size, 46 schools, tours)', '2026-12-29'::date);
+
+-- peninsula-youth-orchestra — Peninsula Youth Orchestra
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'peninsula-youth-orchestra', 'Peninsula Youth Orchestra', 'youth', 37.5063, -122.2901, 'Belmont (Carlmont High School)', 'San Francisco Bay Area', 'CA',
+  'https://peninsulayouthorchestra.org/', 'https://www.peninsulayouthorchestra.org/auditions', 'A youth orchestra program in San Mateo County for about 400 musicians aged 6 to 18, founded in 1997; 2026–27 is its 30th anniversary season. There are four full orchestras, from Sinfonia Musica (a year or more of lessons) up to the senior orchestra of around 100 led by Brad Hogarth, plus two string orchestras and a flute ensemble. The senior orchestra rehearses on Sundays in Belmont; the other groups rehearse on weekdays in Redwood City, and the flutes on Sundays in Belmont. Players audition by video and are placed by level. Its pages give one age range for the whole program, not one for each group.',
+  '{"status":"verified","value":"2026–27 season (its 30th anniversary)","source":"https://peninsulayouthorchestra.org/","asOf":"2026-12-29"}'::jsonb, '{6,18}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
+  '{"status":"verified","value":"Senior orchestra: Sundays 2:00–4:30 PM, Carlmont High School, Belmont. Mondays at Redwood Shores Elementary School, Redwood City: Sinfonia Musica 4:30–5:45 PM, Orchestra Nova 6:00–7:15 PM, Peninsula Young Artists 7:30–9:00 PM. The string orchestras meet on Tuesdays","source":"https://www.peninsulayouthorchestra.org/programs","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Rehearsals from September through May, with up to two excused absences for each concert cycle; more than two may mean missing the concert","source":"https://www.peninsulayouthorchestra.org/faq","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.peninsulayouthorchestra.org/faq","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Rates posted are for 2025–26 and may change: senior orchestra $1,600, Peninsula Young Artists $1,275, all other groups $1,150. Plus a $25 application fee","source":"https://www.peninsulayouthorchestra.org/faq","asOf":"2026-12-29"}'::jsonb,
+  'Good fit if you live on the Peninsula and want a weekly orchestra matched to your child''s level, starting from about a year of lessons.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('peninsula-youth-orchestra', 0, 'Peninsula Youth Orchestra (senior orchestra)', 'Advanced', '{6,18}'::int[], 'The top full orchestra, around 100 players with 4 or more years of lessons or similar. Three concerts a season and a tour abroad every other year. The 6 to 18 range is for the whole program.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('peninsula-youth-orchestra', 1, 'Peninsula Young Artists', 'Advanced', '{6,18}'::int[], 'Full orchestra for players with 3 or more years of lessons or similar, conducted by Jordan Webster.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('peninsula-youth-orchestra', 2, 'Orchestra Nova', 'Intermediate', '{6,18}'::int[], 'Full orchestra for players with 2 or more years of lessons or similar.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('peninsula-youth-orchestra', 3, 'Sinfonia Musica', 'Beginner', '{6,18}'::int[], 'Beginning full orchestra, a year or more of lessons or similar.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('peninsula-youth-orchestra', 4, 'Concordia Strings', 'Intermediate', '{6,18}'::int[], 'Intermediate to advanced string orchestra, 2 or more years of lessons or similar. Tuesdays 6:15–7:45 PM, Redwood City.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('peninsula-youth-orchestra', 5, 'Debut Strings', 'Beginner', '{6,18}'::int[], 'Beginning string orchestra, a year or more of lessons or similar. Tuesdays 4:30–6:00 PM, Redwood City.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('peninsula-youth-orchestra', 0, '2027-01-23'::date, 'Winter Recital: Debut and Concordia Strings, Chamber Flutes', 'Redwood Baptist Church, Redwood City', 'Strings 3:00 PM, flutes 4:00 PM; program to be announced', '{"status":"verified","value":0,"source":"https://www.peninsulayouthorchestra.org/2026-27-concerts","asOf":"2026-12-29"}'::jsonb, 'https://www.peninsulayouthorchestra.org/2026-27-concerts');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('peninsula-youth-orchestra', 1, '2027-03-13'::date, 'Mid-Season Showcase: Sinfonia Musica and Orchestra Nova', 'Carlmont Performing Arts Center, Belmont', 'Sinfonia Musica 2:15 PM, Orchestra Nova 4:45 PM; programs to be announced', '{"status":"unverified"}'::jsonb, 'https://www.peninsulayouthorchestra.org/2026-27-concerts');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('peninsula-youth-orchestra', 2, '2027-03-14'::date, 'Mid-Season Showcase: Peninsula Young Artists and Peninsula Youth Orchestra', 'Carlmont Performing Arts Center, Belmont', 'Young Artists 1:30 PM, Youth Orchestra 5:00 PM; programs to be announced', '{"status":"unverified"}'::jsonb, 'https://www.peninsulayouthorchestra.org/2026-27-concerts');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('peninsula-youth-orchestra', 3, '2027-04-24'::date, 'Spring Recital: Debut and Concordia Strings, Chamber Flutes', 'Redwood Baptist Church, Redwood City', 'Strings 3:00 PM, flutes 4:00 PM; program to be announced', '{"status":"verified","value":0,"source":"https://www.peninsulayouthorchestra.org/2026-27-concerts","asOf":"2026-12-29"}'::jsonb, 'https://www.peninsulayouthorchestra.org/2026-27-concerts');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('peninsula-youth-orchestra', 0, 'Intermediate', 'Strings, woodwinds, brass, percussion, harp, piano', '{"status":"verified","value":"Applications for 2026–27 are accepted on a rolling basis; the page gives no deadline","source":"https://www.peninsulayouthorchestra.org/faq","asOf":"2026-12-29"}'::jsonb, 'open', NULL, NULL, '{6,18}'::int[], 'By video only: 10 minutes or less, one unedited take, without piano, uploaded to YouTube as unlisted. Requirements differ by instrument. $25 application fee, with hardship options on request. Applicants are considered for every group, and results typically come in 1 to 2 weeks.', 'https://www.peninsulayouthorchestra.org/faq');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('peninsula-youth-orchestra', 0, 'https://www.peninsulayouthorchestra.org/faq', 'Audition FAQs (rolling applications, video audition, fee, 2025–26 tuition, aid, attendance)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('peninsula-youth-orchestra', 1, 'https://peninsulayouthorchestra.org/', 'Homepage (ages 6 to 18, about 400 musicians, founded 1997, 30th anniversary season)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('peninsula-youth-orchestra', 2, 'https://www.peninsulayouthorchestra.org/programs', 'Programs (rehearsals and level for each full orchestra)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('peninsula-youth-orchestra', 3, 'https://www.peninsulayouthorchestra.org/chamber-ensembles', 'String orchestras and Chamber Flutes (rehearsals and levels)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('peninsula-youth-orchestra', 4, 'https://www.peninsulayouthorchestra.org/2026-27-concerts', '2026–27 concert season (dates, times, places; read as a copy saved December 17, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('peninsula-youth-orchestra', 5, 'https://www.peninsulayouthorchestra.org/auditions', 'Auditions 2026–27 (instruments and application link)', '2026-12-29'::date);
+
+-- san-jose-youth-symphony — San Jose Youth Symphony
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'san-jose-youth-symphony', 'San Jose Youth Symphony', 'youth', 37.33375, -121.88653, 'San Jose', 'San Francisco Bay Area', 'CA',
+  'https://sjys.org/about-sjys/sjys-orchestras-ensembles/', 'https://sjys.org/musicians/auditions/', 'A large youth music program with over 500 students, from third grade through college, in twelve groups. They include the Philharmonic Orchestra (the top full orchestra, led by Yair Samet), a Chamber Orchestra, a Concert Orchestra, and two string groups, Prelude for beginners and Intermezzo for intermediate players, along with flute choirs, jazz, brass, wind and percussion groups. Everyone joins by audition (for 2026–27, in Los Gatos in April 2026), and members stay in their school music program too. Concerts are in San Jose, Saratoga and Los Gatos, and the Philharmonic tours abroad every two years. Its pages give grades rather than ages, and they don''t give tuition.',
+  '{"status":"verified","value":"2026–27 season","source":"https://sjys.org/philharmonic/","asOf":"2026-12-29"}'::jsonb, '{8,22}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
+  '{"status":"verified","value":"Philharmonic Orchestra: Mondays, 6:30–9:30 PM, at Los Gatos United Methodist Church, 111 Church Street, Los Gatos","source":"https://sjys.org/philharmonic/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Membership is for the full season. Everyone except current Philharmonic players auditions again each year, and members are expected to stay in their school music program","source":"https://sjys.org/musicians/auditions/","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified","source":"https://sjys.org/musicians/scholarships/"}'::jsonb, '{"status":"unverified","source":"https://sjys.org/musicians/auditions/"}'::jsonb,
+  'Good fit if your child is anywhere from third grade to college and you want one program with a group for each level, from first string orchestra to a touring symphony.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('san-jose-youth-symphony', 0, 'Philharmonic Orchestra', 'Advanced', '{8,22}'::int[], 'The top full orchestra, for players with strong musicianship and advanced technique. Mondays 6:30–9:30 PM in Los Gatos, with sectionals every few weeks, a summer camp before the season and a tour every two years. Its page gives no ages; third grade to college is for the whole program.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('san-jose-youth-symphony', 1, 'Chamber Orchestra', 'Advanced', '{8,22}'::int[], 'Advanced group of strings, woodwinds, some brass and timpani.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('san-jose-youth-symphony', 2, 'Concert Orchestra', 'Intermediate', '{8,22}'::int[], 'Orchestra that shares concerts with the flute choirs. The pages we read don''t name its level; the Artistic Requirements page lists what each group asks for.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('san-jose-youth-symphony', 3, 'Intermezzo String Ensemble', 'Intermediate', '{8,22}'::int[], 'Intermediate string group; three concerts a season with Prelude.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('san-jose-youth-symphony', 4, 'Prelude String Ensemble', 'Beginner', '{8,22}'::int[], 'Beginning string group; three concerts a season with Intermezzo.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('san-jose-youth-symphony', 0, '2027-01-23'::date, 'Chamber Orchestra''s Winter Concert', 'McAfee Performing Arts Center, Saratoga', '5:00 PM. Tickets at the door: $10 adults, $5 students and seniors', '{"status":"verified","value":5,"source":"https://www.sjys.org/musicians/concerts/","asOf":"2026-12-29"}'::jsonb, 'https://www.sjys.org/musicians/concerts/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('san-jose-youth-symphony', 1, '2027-03-01'::date, 'Prelude & Intermezzo String Ensembles'' Second Concert', 'Los Gatos United Methodist Church', '7:15 PM. Tickets at the door: $5 adults, $3 students and seniors', '{"status":"verified","value":3,"source":"https://www.sjys.org/musicians/concerts/","asOf":"2026-12-29"}'::jsonb, 'https://www.sjys.org/musicians/concerts/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('san-jose-youth-symphony', 2, '2027-03-06'::date, 'Philharmonic Orchestra''s Spring Concert', 'California Theatre, San Jose', 'Ravel: Valses nobles et sentimentales (selections); Ibert: Flute Concerto, 3rd movement; Saint-Saëns: Cello Concerto No. 1; Enescu: Romanian Rhapsody No. 1 (2:00 PM)', '{"status":"unverified"}'::jsonb, 'https://sjys.org/philharmonic/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('san-jose-youth-symphony', 3, '2027-03-07'::date, 'Flute Choirs and Concert Orchestra''s Second Concert', 'McAfee Performing Arts Center, Saratoga', '5:00 PM. Tickets at the door: $5 adults, $3 students and seniors', '{"status":"verified","value":3,"source":"https://www.sjys.org/musicians/concerts/","asOf":"2026-12-29"}'::jsonb, 'https://www.sjys.org/musicians/concerts/');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('san-jose-youth-symphony', 0, 'Intermediate', 'Orchestral instruments (the site says it is looking for brass players)', '{"status":"verified","value":"For 2026–27: apply by March 31, 2026; auditions April 2–4 and 9–11, 2026. Students in a school marching band can audition and join starting in January","source":"https://sjys.org/musicians/auditions/","asOf":"2026-12-29"}'::jsonb, 'upcoming', NULL, '2026-03-31'::date, '{8,22}'::int[], 'For third grade through college level. A 6 to 8 minute audition at Los Gatos United Methodist Church: solo pieces, a scale and sight-reading, with placement by level. Non-refundable $35 application fee. Results take about 2 to 3 weeks. Dates for the next season aren''t posted on the page we read.', 'https://sjys.org/musicians/auditions/');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('san-jose-youth-symphony', 0, 'https://sjys.org/musicians/auditions/', 'Auditions for 2026–27 (dates, place, fee, grades; changed January 2, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('san-jose-youth-symphony', 1, 'https://sjys.org/philharmonic/', 'Philharmonic Orchestra (2026–27 concerts, rehearsals, tour; changed September 18, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('san-jose-youth-symphony', 2, 'https://www.sjys.org/musicians/concerts/', 'Upcoming concerts (November 2026 to June 2027, with ticket prices)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('san-jose-youth-symphony', 3, 'https://sjys.org/about-sjys/sjys-orchestras-ensembles/', 'Orchestras and ensembles (over 500 students, twelve groups, levels)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('san-jose-youth-symphony', 4, 'https://sjys.org/requirements/', 'Artistic requirements by group', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('san-jose-youth-symphony', 5, 'https://sjys.org/musicians/scholarships/', 'Scholarships (a limited number of financial aid scholarships; changed December 20, 2022)', '2026-12-29'::date);
+
+-- santa-rosa-symphony-youth — Santa Rosa Symphony Youth Ensembles
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'santa-rosa-symphony-youth', 'Santa Rosa Symphony Youth Ensembles', 'youth', 38.4401897, -122.7135981, 'Santa Rosa', 'San Francisco Bay Area', 'CA',
+  'https://www.srsymphony.org/education-community/youth-ensembles/', 'https://www.srsymphony.org/education-community/auditions-membership/', 'The Santa Rosa Symphony''s youth orchestras, with students from schools across Sonoma, Napa and Marin counties. The main group is the Santa Rosa Symphony Youth Orchestra, formed in 1959 and led by Jaco Wong. Below it are the Aspirante and Debut youth orchestras, and there is also a string chamber orchestra that plays without a conductor, a jazz ensemble, and Saturday string classes for beginners from age 5 to adult. For 2026–27, tuition runs from $450 to $775 a season. Orchestra auditions for 2026–27 were in August 2026; the beginner string classes need no audition. Its pages don''t say where rehearsals are held.',
+  '{"status":"verified","value":"2026–27 season (September to May for most groups)","source":"https://www.srsymphony.org/education-community/youth-ensembles/","asOf":"2026-12-29"}'::jsonb, '{5,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
+  '{"status":"verified","value":"Youth Orchestra: Sundays 4:30–7:30 PM. Aspirante: Saturdays 11:00 AM–1:00 PM. Debut: Saturdays 9:00–10:45 AM. Young People''s Chamber Orchestra: Monday evenings. String Orchestra Workshop: Saturday mornings. The page gives no place","source":"https://www.srsymphony.org/education-community/youth-ensembles/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"A September to May season (to March for the chamber orchestra). Advanced groups require private lessons and regular practice at home","source":"https://www.srsymphony.org/education-community/youth-ensembles/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.srsymphony.org/education-community/auditions-membership/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"For 2026–27, per season: Youth Orchestra $775, Aspirante $600, Debut $550, Young People''s Chamber Orchestra $450, String Orchestra Workshop $550 (partial session $350), Jazz Ensemble $575. 5% sibling discount; half tuition for joining Debut, Aspirante or the Youth Orchestra after January","source":"https://www.srsymphony.org/education-community/auditions-membership/","asOf":"2026-12-29"}'::jsonb,
+  'Good fit if you''re in Sonoma, Napa or Marin County and want published prices and a path from beginner string classes to an advanced symphony.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-rosa-symphony-youth', 0, 'Santa Rosa Symphony Youth Orchestra', 'Advanced', '{12,23}'::int[], 'Full orchestra. Asks for earlier orchestra training and private lessons. The 2026–27 season includes a retreat, a concerto competition, side-by-sides with the Santa Rosa Symphony and a tour to South Korea. Exceptional younger students are accepted.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-rosa-symphony-youth', 1, 'Young People''s Chamber Orchestra', 'Advanced', '{12,23}'::int[], 'String group that plays without a conductor, led by Aaron Westman; by audition and invitation. Mondays, September to March. Exceptional younger students are accepted.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-rosa-symphony-youth', 2, 'Aspirante Youth Orchestra', 'Intermediate', '{10,18}'::int[], 'Intermediate to advanced full orchestra. Asks for at least three years on the instrument and a year in Debut or similar. Exceptional younger students are accepted.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-rosa-symphony-youth', 3, 'Debut Youth Orchestra', 'Beginner', '{9,15}'::int[], 'Beginning to intermediate full orchestra. Asks for at least two years on the instrument.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-rosa-symphony-youth', 4, 'String Orchestra Workshop', 'Beginner', '{5,99}'::int[], 'Saturday string classes for beginners, from age 5 to adult. No audition.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('santa-rosa-symphony-youth', 0, '2027-01-29'::date, 'Concerto Competition Showcase Recital', NULL, 'All of this season''s Youth Orchestra concerto competition entrants play. Open to the public; the date may change', '{"status":"unverified"}'::jsonb, 'https://www.srsymphony.org/wp-content/uploads/2026/09/YO-26-27-Competition-Info_-Appl.pdf');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('santa-rosa-symphony-youth', 0, 'Intermediate', 'Debut, Aspirante and Youth Orchestra, and Young People''s Chamber Orchestra: orchestral instruments', '{"status":"verified","value":"For 2026–27: August 22, 23, 29 and 30, 2026, by appointment. Late applications are considered case by case","source":"https://www.srsymphony.org/education-community/auditions-membership/","asOf":"2026-12-29"}'::jsonb, 'upcoming', NULL, '2026-08-30'::date, '{9,23}'::int[], 'Register online; no walk-ins. The audition takes 10 to 20 minutes before at least two judges, with a separate packet for each level. Returning members audition every season. Harp and piano places are up to the conductor. Dates for 2027–28 aren''t on the page.', 'https://www.srsymphony.org/education-community/auditions-membership/');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-rosa-symphony-youth', 0, 'https://www.srsymphony.org/education-community/auditions-membership/', 'Auditions and membership 2026–27 (dates, tuition, aid; changed August 25, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-rosa-symphony-youth', 1, 'https://www.srsymphony.org/education-community/youth-ensembles/', 'Youth Ensembles (each group: ages, rehearsals, level, history; changed September 9, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-rosa-symphony-youth', 2, 'https://www.srsymphony.org/wp-content/uploads/2026/09/YO-26-27-Competition-Info_-Appl.pdf', 'Youth Orchestra concerto competition 2026–27 (January 29, 2027 recital)', '2026-12-29'::date);
+
+-- sfsyo — San Francisco Symphony Youth Orchestra
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'sfsyo', 'San Francisco Symphony Youth Orchestra', 'youth', 37.77797, -122.420646, 'San Francisco (Davies Symphony Hall)', 'San Francisco Bay Area', 'CA',
+  'https://www.sfsymphony.org/EducationCommunity/SFS-Youth-Orchestra', 'https://www.sfsymphony.org/Education/SFS-Youth-Orchestra/SFS-Youth-Orchestra-auditions', 'The San Francisco Symphony''s youth orchestra: one tuition-free, pre-professional orchestra of over 100 musicians, founded in 1981 and led by Radu Paponiu. It chooses its players from more than 200 applicants each season. Members get weekly coaching from San Francisco Symphony musicians before the full rehearsal, and must be able to get to Davies Symphony Hall for everything. Players must be 20 or under at the first rehearsal in mid-September and live, or expect to live, in the greater Bay Area. Its pages give no minimum age (the first members in 1981 were 11 to 20) and no rehearsal times.',
+  '{"status":"verified","value":"2026–27 season (five concerts, November to May)","source":"https://www.sfsymphony.org/getmedia/1c8b0343-2245-4878-a7c0-ff5506e75eeb/SF-Symphony-Youth-Orchestra-Bio-2026-27.pdf","asOf":"2026-12-29"}'::jsonb, '{11,20}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
+  '{"status":"verified","value":"Weekly: coaching sessions with San Francisco Symphony musicians, then a full rehearsal with the Music Director. Its page gives no times","source":"https://www.sfsymphony.org/getmedia/1c8b0343-2245-4878-a7c0-ff5506e75eeb/SF-Symphony-Youth-Orchestra-Bio-2026-27.pdf","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"The complete rehearsal and concert schedule, all at Davies Symphony Hall; for musicians \"prepared for a serious commitment to challenging repertoire\"","source":"https://www.sfsymphony.org/Education/SFS-Youth-Orchestra/SFS-Youth-Orchestra-auditions","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"verified","value":"Free: the training program is tuition-free","source":"https://www.sfsymphony.org/getmedia/1c8b0343-2245-4878-a7c0-ff5506e75eeb/SF-Symphony-Youth-Orchestra-Bio-2026-27.pdf","asOf":"2026-12-29"}'::jsonb,
+  'Good fit if your teen is an advanced player ready for hard orchestral music, can commit to the whole season, and can get to San Francisco every week.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('sfsyo', 0, 'San Francisco Symphony Youth Orchestra', 'Pre-professional', '{11,20}'::int[], 'One full orchestra of over 100 musicians. Players must be 20 or under at the first rehearsal in mid-September; its pages give no minimum age (the 1981 founding members were 11 to 20).');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('sfsyo', 0, '2027-02-28'::date, 'Youth Orchestra concert with concerto winner Aeneas Yu', NULL, 'Keiko Abe: Prism Rhapsody for Marimba and Orchestra (Aeneas Yu, 2025–26 Concerto Competition winner); rest of the program not given', '{"status":"unverified"}'::jsonb, 'https://www.sfsymphony.org/getmedia/1c8b0343-2245-4878-a7c0-ff5506e75eeb/SF-Symphony-Youth-Orchestra-Bio-2026-27.pdf');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('sfsyo', 1, '2027-03-21'::date, '11th Bay Area Youth Orchestra Festival', NULL, 'Joint benefit concert with four other Bay Area youth orchestras', '{"status":"unverified"}'::jsonb, 'https://www.sfsymphony.org/getmedia/1c8b0343-2245-4878-a7c0-ff5506e75eeb/SF-Symphony-Youth-Orchestra-Bio-2026-27.pdf');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('sfsyo', 2, '2027-05-23'::date, 'Youth Orchestra concert', NULL, NULL, '{"status":"unverified"}'::jsonb, 'https://www.sfsymphony.org/getmedia/1c8b0343-2245-4878-a7c0-ff5506e75eeb/SF-Symphony-Youth-Orchestra-Bio-2026-27.pdf');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('sfsyo', 0, 'Pre-professional', 'Orchestral strings, woodwinds, brass and percussion; keyboard', '{"status":"verified","value":"Applications October 1 – February 1 each year, for the following season; preliminary videos due March 15, live rounds expected late May and early June. If places stay empty, the form reopens by July 1 and closes in early August","source":"https://www.sfsymphony.org/Education/SFS-Youth-Orchestra/SFS-Youth-Orchestra-auditions","asOf":"2026-12-29"}'::jsonb, 'open', '2026-10-01'::date, '2027-02-01'::date, '{11,20}'::int[], 'First a video, then a live audition at Davies Symphony Hall: scales, one unaccompanied solo of no more than 5 minutes, orchestral excerpts, and possibly sight-reading. Each instrument has one audition day (violin may have two), and other dates are unlikely. Players must be 20 or under at the first rehearsal in mid-September and live, or expect to live, in the greater Bay Area. The page gives no minimum age and no fee. Its last update note is from June 2025, so check the dates there.', 'https://www.sfsymphony.org/Education/SFS-Youth-Orchestra/SFS-Youth-Orchestra-auditions');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('sfsyo', 0, 'https://www.sfsymphony.org/getmedia/1c8b0343-2245-4878-a7c0-ff5506e75eeb/SF-Symphony-Youth-Orchestra-Bio-2026-27.pdf', 'Youth Orchestra biography 2026–27 (concert dates, size, history, tuition-free)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('sfsyo', 1, 'https://www.sfsymphony.org/Education/SFS-Youth-Orchestra/SFS-Youth-Orchestra-auditions', 'How to audition (yearly application dates, age limit, where players live, what to prepare; last update note June 10, 2025)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('sfsyo', 2, 'https://www.sfsymphony.org/EducationCommunity/SFS-Youth-Orchestra', 'SFS Youth Orchestra (overview: pre-professional, tuition-free, sectionals; newest dated item is January 2024)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('sfsyo', 3, 'https://www.sfsymphony.org/SanFrancisco/media/SanFrancisco/2026-27-Season-Calendar.pdf', '2026–27 season calendar (lists the Youth Orchestra with Radu Paponiu)', '2026-12-29'::date);
+
+-- ypso-berkeley — Young People's Symphony Orchestra
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'ypso-berkeley', 'Young People''s Symphony Orchestra', 'youth', 37.867026, -122.26164, 'Berkeley', 'San Francisco Bay Area', 'CA',
+  'https://ypsomusic.org/', 'https://ypsomusic.org/how-to-join', 'One full symphony orchestra for young players, founded in 1936; it calls itself California''s oldest youth orchestra, and 2026–27 is its 90th anniversary season. David Ramadanoff is the music director, and the 2026–27 roster lists 85 musicians. Members are typically between 11 and 21. It rehearses on Monday nights during the school year, with some Sunday sessions and a weekend retreat in late September, and plays most of its concerts at First Church Berkeley. Its pages don''t give the rehearsal time or place, or the tuition.',
+  '{"status":"verified","value":"90th Anniversary Season, 2026/2027","source":"https://www.ypsomusic.org/events","asOf":"2026-12-29"}'::jsonb, '{11,21}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
+  '{"status":"verified","value":"Weekly Monday nights during the school season, plus some Sunday intensives. The page gives no time or place","source":"https://ypsomusic.org/how-to-join","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Weekly rehearsals, the subscription concerts (four in 2026–27), the Bay Area youth orchestra festival (BAYOF) and a weekend retreat in late September. The page also lists a mandatory summer 2026 tour. Some absences are allowed under its member handbook","source":"https://ypsomusic.org/how-to-join","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":true,"source":"https://ypsomusic.org/","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified","source":"https://ypsomusic.org/how-to-join"}'::jsonb,
+  'Good fit if your child is about 11 to 21, wants one full symphony orchestra with a long history, and is free on Monday nights.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('ypso-berkeley', 0, 'Young People''s Symphony Orchestra', 'Advanced', '{11,21}'::int[], 'A single full orchestra with strings, winds, brass, percussion and harp. Members are typically 11 to 21. Its audition page doesn''t name a playing level; players prepare a solo and orchestral excerpts.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('ypso-berkeley', 0, '2027-02-20'::date, 'Winter Concert', 'First Church Berkeley', 'Tchaikovsky: Romeo and Juliet; Gabriela Lena Frank: Three Latin American Dances; more, including Vaughan Williams (7:30 PM)', '{"status":"unverified","source":"https://www.ypsomusic.org/tickets"}'::jsonb, 'https://www.ypsomusic.org/events');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('ypso-berkeley', 1, '2027-05-01'::date, 'Spring Concert', 'First Church Berkeley', 'Verdi: Overture to La forza del destino; Dvořák: Symphony No. 6; more to be added (7:30 PM)', '{"status":"unverified","source":"https://www.ypsomusic.org/tickets"}'::jsonb, 'https://www.ypsomusic.org/events');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('ypso-berkeley', 2, '2027-06-06'::date, '90th Anniversary Pops Concert', 'To be announced', 'With YPSO alumni; planned music includes Márquez: Danzón No. 2 (3:00 PM)', '{"status":"unverified","source":"https://www.ypsomusic.org/tickets"}'::jsonb, 'https://www.ypsomusic.org/events');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('ypso-berkeley', 0, 'Advanced', 'Violin, viola, cello, bass, bassoon, horn, trumpet, trombone, tuba, percussion', '{"status":"verified","value":"Rolling auditions for the 2026–27 season; the page (updated August 19, 2026) gives no closing date","source":"https://ypsomusic.org/how-to-join","asOf":"2026-12-29"}'::jsonb, 'open', NULL, NULL, '{11,21}'::int[], 'Two steps: a video of up to 10 minutes (a solo or several pieces, with hands, face and instrument always in view), with results typically in 7 to 10 days; then, if invited, an in-person audition at First Congregational Church in Oakland, with excerpts. No application fee. Players are typically 11 to 21; ask about special circumstances.', 'https://ypsomusic.org/how-to-join');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('ypso-berkeley', 0, 'https://ypsomusic.org/how-to-join', 'Auditions (2026–27 open sections, two steps, ages, commitments; updated August 19, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('ypso-berkeley', 1, 'https://www.ypsomusic.org/events', 'Current Season Events, 2026–27 (concert dates and programs)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('ypso-berkeley', 2, 'https://ypsomusic.org/', 'Homepage (founded 1936, music director, open sections, scholarship assistance)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('ypso-berkeley', 3, 'https://www.ypsomusic.org/musicians', '26–27 Musicians Roster (85 players by section)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('ypso-berkeley', 4, 'https://www.ypsomusic.org/tickets', 'Ticket information (season packages; free for students with ID and for ages 13 and under with a ticketed adult)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('ypso-berkeley', 5, 'https://www.ypsomusic.org/intro', 'Introduction (four concerts, Carmel Valley retreat, 90th anniversary)', '2026-12-29'::date);
+
+-- cal-poly-symphony — Cal Poly Symphony
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'cal-poly-symphony', 'Cal Poly Symphony', 'collegiate', 35.30059, -120.66004, 'San Luis Obispo (Cal Poly)', 'Central Coast', 'CA',
+  'https://symphony.calpoly.edu/', NULL, 'Cal Poly''s own student orchestra, a full orchestra of 80 to 85 players. Only Cal Poly students can join, by audition. Auditions are at the start of the school year; students who miss them can write to the conductor about an audition to join in spring. For everyone else, it plays public concerts at the Performing Arts Center in San Luis Obispo. In October 2026 it played side by side with the San Luis Obispo Youth Symphony, and its spring 2027 season ends with Mahler''s Symphony No. 1. Its season page doesn''t give ticket prices.',
+  '{"status":"verified","value":"2026–27 season","source":"https://symphony.calpoly.edu/season","asOf":"2026-12-29"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
+  '{"status":"verified","value":"Tuesdays and Thursdays, 4:00–5:50 PM","source":"https://symphony.calpoly.edu/join","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Two rehearsals a week. New and returning members audition every year","source":"https://symphony.calpoly.edu/join","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
+  'Good fit if you''re a Cal Poly student who wants to keep playing in a full orchestra, or a family in San Luis Obispo looking for a big symphony concert.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('cal-poly-symphony', 0, 'Cal Poly Symphony', 'Advanced', '{18,99}'::int[], 'A full orchestra of 80 to 85 Cal Poly students. Its pages give no minimum age.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('cal-poly-symphony', 0, '2027-04-03'::date, 'Cal Poly Band and Orchestra Festival', 'Miossi Hall, Performing Arts Center, San Luis Obispo', '6:30 PM, with the Cal Poly bands. Program to be announced', '{"status":"unverified","source":"https://symphony.calpoly.edu/season"}'::jsonb, 'https://symphony.calpoly.edu/season');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('cal-poly-symphony', 1, '2027-04-10'::date, 'Cal Poly Open House Showcase', 'Miossi Hall, Performing Arts Center, San Luis Obispo', '7:30 PM, with choirs, wind bands, Arab Music Ensemble and jazz. Program to be announced', '{"status":"unverified","source":"https://symphony.calpoly.edu/season"}'::jsonb, 'https://symphony.calpoly.edu/season');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('cal-poly-symphony', 2, '2027-05-07'::date, 'Season Finale: Mahler 1', 'Miossi Hall, Performing Arts Center, San Luis Obispo', '7:30 PM. Mahler, Symphony No. 1 in D major, "Titan"', '{"status":"unverified","source":"https://symphony.calpoly.edu/season"}'::jsonb, 'https://symphony.calpoly.edu/season');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('cal-poly-symphony', 0, 'https://symphony.calpoly.edu/', 'Home page (80 to 85 members; for Cal Poly student musicians)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('cal-poly-symphony', 1, 'https://symphony.calpoly.edu/join', 'Join (Cal Poly students only, fall 2026 auditions, rehearsal times)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('cal-poly-symphony', 2, 'https://symphony.calpoly.edu/season', '2026–2027 Season (concert dates and programs)', '2026-12-29'::date);
+
+-- el-sistema-pajaro-valley — El Sistema Santa Cruz / Pajaro Valley Youth Orchestra
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'el-sistema-pajaro-valley', 'El Sistema Santa Cruz / Pajaro Valley Youth Orchestra', 'youth', 36.92, -121.763611, 'Watsonville', 'Central Coast', 'CA',
+  'https://elsistema-sc-pajarovalley.org/', NULL, 'A free music program with a youth orchestra for students of the Pajaro Valley Unified School District (PVUSD), in Watsonville and the Pajaro Valley. Only the district''s students in 4th to 12th grade can join, and instruments are provided. The school district''s page, which names no season, describes beginner, junior and advanced youth orchestra levels of about 25 students each, which meet twice a week. It also lists a pre-orchestra program at four elementary schools, and a mariachi group that orchestra honors students may join. Its pages give grades, not exact ages, and don''t give rehearsal places or concert dates for 2026–27.',
+  '{"status":"verified","value":"Fall 2026 (classes started August 17)","source":"https://elsistema-sc-pajarovalley.org/","asOf":"2026-12-29"}'::jsonb, '{9,18}'::int[], '{}'::public.instrument[],
+  '{"status":"unverified","source":"https://elsistema-sc-pajarovalley.org/programs"}'::jsonb, '{"status":"verified","value":"Youth orchestra groups meet twice a week (from the school district''s page, which names no season)","source":"https://www.pvusd.net/subsites/Expanded-Learning/Programs/El-Sistema/index.html","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified","source":"https://elsistema-sc-pajarovalley.org/"}'::jsonb, '{"status":"verified","value":"Free for 4th to 12th grade students in PVUSD, instruments provided","source":"https://elsistema-sc-pajarovalley.org/","asOf":"2026-12-29"}'::jsonb,
+  'Good fit if your child is in 4th to 12th grade at a Pajaro Valley Unified school and you want free orchestra classes with an instrument included.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('el-sistema-pajaro-valley', 0, 'Youth Orchestra, beginner level', 'Beginner', '{9,18}'::int[], 'One of three levels of about 25 students each. Free for PVUSD students in 4th to 12th grade; its pages give no separate grades for each level.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('el-sistema-pajaro-valley', 1, 'Youth Orchestra, junior level', 'Intermediate', '{9,18}'::int[], 'The middle level, about 25 students.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('el-sistema-pajaro-valley', 2, 'Youth Orchestra, advanced level', 'Advanced', '{9,18}'::int[], 'The top level, about 25 students. Its own site''s spring 2025 page lists honors and junior orchestras. Honors students may also join the mariachi group.');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('el-sistema-pajaro-valley', 0, 'https://elsistema-sc-pajarovalley.org/', 'Home page (Fall 2026 registration; free for 4th to 12th grade students in PVUSD; instruments provided)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('el-sistema-pajaro-valley', 1, 'https://www.pvusd.net/subsites/Expanded-Learning/Programs/El-Sistema/index.html', 'PVUSD Expanded Learning, El Sistema (levels, sizes, twice a week, pre-orchestra schools; page names no season)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('el-sistema-pajaro-valley', 2, 'https://elsistema-sc-pajarovalley.org/programs', 'Programs (honors and junior orchestras; the times shown are from spring 2025)', '2026-12-29'::date);
+
+-- folk-orchestra-santa-barbara — Folk Orchestra of Santa Barbara
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'folk-orchestra-santa-barbara', 'Folk Orchestra of Santa Barbara', 'community', 34.4225667, -119.6971, 'Santa Barbara', 'Central Coast', 'CA',
+  'https://folkorchestrasb.com/', NULL, 'An orchestra of about 30 local musicians that plays folk music from around the world, arranged by its founder and music director, Adam Phillips. It mixes violins, violas, cellos and basses with mandolins, guitars, harp, flute, whistles and bagpipes. It was founded in January 2017, and 2026–27 is its tenth anniversary season. Concerts are in Santa Barbara, at places such as the Presidio Chapel and Trinity Church, and in Los Olivos. New players join by audition. Its pages give no minimum age, rehearsal times, or whether players pay or are paid.',
+  '{"status":"verified","value":"2026–27 season (its 10th anniversary)","source":"https://folkorchestrasb.com/","asOf":"2026-12-29"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Harp"}'::public.instrument[],
+  '{"status":"unverified","source":"https://folkorchestrasb.com/"}'::jsonb, '{"status":"unverified","source":"https://folkorchestrasb.com/"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
+  'Good fit if you''re an adult string, folk or wind player who would enjoy arrangements of folk music, or a family looking for a concert that isn''t the usual classical program.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('folk-orchestra-santa-barbara', 0, 'Folk Orchestra of Santa Barbara', 'Advanced', '{18,99}'::int[], 'About 30 players: violins, violas, cellos, basses, guitars, mandolins, harp, flute, whistles and bagpipes. Its pages give no minimum age or playing level; they only say that players audition.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('folk-orchestra-santa-barbara', 0, '2027-01-30'::date, 'Nordic', 'Trinity Church, 1500 State Street, Santa Barbara', '4 PM', '{"status":"verified","value":35,"source":"https://folkorchestrasb.com/tickets/ols/products/nordic---saturday-130-trinity-church-sb-4pm","asOf":"2026-12-29"}'::jsonb, 'https://folkorchestrasb.com/tickets/ols/products/nordic---saturday-130-trinity-church-sb-4pm');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('folk-orchestra-santa-barbara', 1, '2027-01-31'::date, 'Nordic', 'St. Mark''s in the Valley, Los Olivos', '4 PM', '{"status":"verified","value":35,"source":"https://folkorchestrasb.com/tickets/ols/products/nordic---sunday-131-st-marks-los-olivos-4pm","asOf":"2026-12-29"}'::jsonb, 'https://folkorchestrasb.com/tickets/ols/products/nordic---sunday-131-st-marks-los-olivos-4pm');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('folk-orchestra-santa-barbara', 2, '2027-03-12'::date, 'Irish/Celtic', 'Presidio Chapel, Santa Barbara', '7 PM', '{"status":"verified","value":40,"source":"https://folkorchestrasb.com/tickets/ols/products/irishceltic---friday-312-presidio-chapel-sb-7pm","asOf":"2026-12-29"}'::jsonb, 'https://folkorchestrasb.com/tickets/ols/products/irishceltic---friday-312-presidio-chapel-sb-7pm');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('folk-orchestra-santa-barbara', 3, '2027-05-11'::date, '10 Year Anniversary Concert', 'Lobero Theatre, Santa Barbara', NULL, '{"status":"unverified","source":"https://folkorchestrasb.com/"}'::jsonb, 'https://folkorchestrasb.com/');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('folk-orchestra-santa-barbara', 0, 'Advanced', 'Folk and orchestral instruments; the page names no openings', '{"status":"unverified","source":"https://folkorchestrasb.com/"}'::jsonb, 'upcoming', NULL, NULL, '{18,99}'::int[], 'Its home page invites interested players to write or call its music director for an audition. It gives no dates, requirements, fee or minimum age.', 'https://folkorchestrasb.com/');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('folk-orchestra-santa-barbara', 0, 'https://folkorchestrasb.com/', 'Home page (about 30 players, founded 2017, 2026–27 tickets, May 11, 2027 anniversary concert, how to ask for an audition)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('folk-orchestra-santa-barbara', 1, 'https://folkorchestrasb.com/the-musicians!', 'The Musicians! (roster and instruments)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('folk-orchestra-santa-barbara', 2, 'https://folkorchestrasb.com/tickets/ols/products/nordic---saturday-130-trinity-church-sb-4pm', 'Tickets: Nordic, Saturday 1/30, Trinity Church (time, place, price)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('folk-orchestra-santa-barbara', 3, 'https://folkorchestrasb.com/tickets/ols/products/nordic---sunday-131-st-marks-los-olivos-4pm', 'Tickets: Nordic, Sunday 1/31, St. Mark''s, Los Olivos (time, place, price)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('folk-orchestra-santa-barbara', 4, 'https://folkorchestrasb.com/tickets/ols/products/irishceltic---friday-312-presidio-chapel-sb-7pm', 'Tickets: Irish/Celtic, Friday 3/12, Presidio Chapel (time, place, price)', '2026-12-29'::date);
+
+-- santa-barbara-strings — Santa Barbara Strings
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'santa-barbara-strings', 'Santa Barbara Strings', 'youth', 34.435534, -119.630312, 'Montecito (El Montecito Presbyterian Church)', 'Central Coast', 'CA',
+  'https://www.santabarbarastrings.org/', 'https://www.santabarbarastrings.org/audition-info', 'A nonprofit string program for ages 4 to 19, with three string orchestras by level: Toccata, Sinfonietta and Vivace. It rehearses on Sunday afternoons at El Montecito Presbyterian Church in the Santa Barbara area. Brand-new players start in its Early Strings Training Program, a group lesson once a month. Players at the Sinfonietta or Vivace level can add a coached chamber group. The orchestras play two concerts a season at Hahn Hall. Its pages don''t give ages for each orchestra.',
+  '{"status":"verified","value":"2026–27 season (rehearsals from September 6, 2026 through mid-May 2027)","source":"https://www.santabarbarastrings.org/calendar","asOf":"2026-12-29"}'::jsonb, '{4,19}'::int[], '{"Strings"}'::public.instrument[],
+  '{"status":"verified","value":"Sundays at El Montecito Presbyterian Church, 1455 East Valley Road: Toccata and Sinfonietta 2:30–3:30 PM, Vivace 3:30–5:30 PM. No rehearsals December 16 – January 9; they resume January 10, 2027 (2026–27 calendar)","source":"https://www.santabarbarastrings.org/calendar","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Weekly rehearsals and two concerts a season for the string orchestras. Chamber groups add an hour of weekly coaching and two showcases","source":"https://www.santabarbarastrings.org/tuition","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.santabarbarastrings.org/tuition","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"For September 2026 – May 2027: Toccata $700, Sinfonietta $900, Vivace $1,000; Early Strings Training Program (beginners) $300; chamber groups $900. Scholarships for the string orchestras and chamber groups, by request form, where there is financial need","source":"https://www.santabarbarastrings.org/tuition","asOf":"2026-12-29"}'::jsonb,
+  'Good fit if your child plays a string instrument, or wants to start, and you''d like a strings-only program with a place for complete beginners.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-barbara-strings', 0, 'Early Strings Training Program', 'Beginner', '{4,19}'::int[], 'For brand-new string students: a 60-minute group lesson once a month, on a Sunday. Its pages give no separate age range. $300 for 2026–27.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-barbara-strings', 1, 'Toccata Orchestra', 'Beginner', '{4,19}'::int[], 'A first group experience for young players: solfege, ear training, note reading, traditional fiddle music, and Suzuki and non-Suzuki pieces. Its pages give no separate age range. $700 for 2026–27.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-barbara-strings', 2, 'Sinfonietta Orchestra', 'Intermediate', '{4,19}'::int[], 'For players largely at the level of Suzuki Books 1–4. Its pages give no separate age range. $900 for 2026–27.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-barbara-strings', 3, 'Vivace Orchestra', 'Advanced', '{4,19}'::int[], 'For players at the level of Suzuki Books 5–10. They study Baroque concerti grossi and Classical, Romantic and modern pieces in a two-hour rehearsal. Its pages give no separate age range. $1,000 for 2026–27.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('santa-barbara-strings', 0, '2027-05-08'::date, 'Spring Concert', 'Hahn Hall, Music Academy of the West', '4 PM', '{"status":"unverified","source":"https://www.santabarbarastrings.org/calendar"}'::jsonb, 'https://www.santabarbarastrings.org/calendar');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('santa-barbara-strings', 1, '2027-05-16'::date, 'Spring Chamber Ensembles Recital', 'El Montecito Presbyterian Church, Sanctuary', '4 PM', '{"status":"unverified","source":"https://www.santabarbarastrings.org/calendar"}'::jsonb, 'https://www.santabarbarastrings.org/calendar');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('santa-barbara-strings', 0, 'Beginner', 'String instruments', '{"status":"verified","value":"It is accepting new members for the 2027 spring season (January to May). The page gives no audition date or deadline for that; families write to ask","source":"https://www.santabarbarastrings.org/","asOf":"2026-12-29"}'::jsonb, 'open', NULL, NULL, '{4,19}'::int[], 'The main 2026–27 round was in August 2026: videos by August 22, in person on August 23. Everyone re-auditions each year. Prepare a solo at your level without piano, and a scale (three octaves if you can, otherwise two). Beginners in Suzuki Book 1 or earlier skip the scale and play a piece they know. A video must be one unbroken take. Brand-new string players go to the Early Strings Training Program instead. Its pages don''t mention an audition fee.', 'https://www.santabarbarastrings.org/audition-info');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-barbara-strings', 0, 'https://www.santabarbarastrings.org/', 'Home page (ages 4 to 19; accepting new members for spring 2027)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-barbara-strings', 1, 'https://www.santabarbarastrings.org/audition-info', 'Audition Info (2026/2027 season: what to prepare, the levels, August 2026 dates)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-barbara-strings', 2, 'https://www.santabarbarastrings.org/calendar', '2026–2027 Calendar (rehearsal days, times and place; concerts; read as a copy saved November 27, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-barbara-strings', 3, 'https://www.santabarbarastrings.org/tuition', 'Tuition (September 2026 – May 2027, scholarships)', '2026-12-29'::date);
+
+-- santa-barbara-symphony-youth — Santa Barbara Symphony Youth Ensembles
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'santa-barbara-symphony-youth', 'Santa Barbara Symphony Youth Ensembles', 'youth', 34.4216, -119.6999, 'Santa Barbara', 'Central Coast', 'CA',
+  'https://thesymphony.org/education/youth-ensembles-audition-information/', 'https://thesymphony.org/education/youth-ensembles-audition-information/', 'The Santa Barbara Symphony''s youth orchestra program, with three groups by level: the Camerata Ensemble (beginner), the Philharmonia Orchestra (intermediate) and the Santa Barbara Youth Symphony (advanced). Its concert page describes Camerata and Philharmonia as for students in 2nd to 10th grade, and the Youth Symphony as for 8th to 12th grade. Everyone auditions each year, and the conductors place each student by skill. The program calls itself the only youth orchestra program in the region connected to a professional symphony. Its regular concerts are free, at Hahn Hall and the Lobero Theatre. Its pages don''t say where rehearsals are, or give an audition date or deadline.',
+  '{"status":"verified","value":"2026–27 season","source":"https://thesymphony.org/education/youth-ensembles-audition-information/","asOf":"2026-12-29"}'::jsonb, '{7,18}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
+  '{"status":"verified","value":"Youth Symphony: Sundays 6:00–8:30 PM, September through May. The other two groups also rehearse on Sundays; their times are under each group. The pages don''t say where","source":"https://www.thesymphony.org/education/youth-symphony","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"A nine-month season with weekly rehearsals and three public concerts, for the Youth Symphony. Students are also expected to practice daily, play in their school music program and attend at least five Symphony concerts; families volunteer for social or fundraising events","source":"https://www.thesymphony.org/education/youth-symphony","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":true,"source":"https://thesymphony.org/education/youth-ensembles-audition-information/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Youth Symphony: $780 for the nine-month 2026–27 program. The other two groups cost less; their prices are under each group. Need-based scholarships, payment plans and sibling discounts are available, and admitted musicians aren''t turned away due to finances","source":"https://www.thesymphony.org/education/youth-symphony","asOf":"2026-12-29"}'::jsonb,
+  'Good fit if your child has at least a year of playing behind them and you want one program they can grow through, from a first ensemble to an advanced symphony.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-barbara-symphony-youth', 0, 'Camerata Ensemble', 'Beginner', '{7,16}'::int[], 'For players early in their training, with at least one year on a string, wind, brass or percussion instrument. They play in string ensembles or concert bands and join the full symphonic orchestra. Led by Marisa McLeod. The concert page gives 2nd to 10th grade for Camerata and Philharmonia together. Sundays 1:00–2:30 PM. $540 for 2026–27.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-barbara-symphony-youth', 1, 'Philharmonia Orchestra', 'Intermediate', '{7,16}'::int[], 'For students with two or more years on their instrument. It performs as a full orchestra, a string ensemble and a symphonic wind band. Led by Marisa McLeod. Sundays 3:00–5:00 PM. $650 for 2026–27.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-barbara-symphony-youth', 2, 'Santa Barbara Youth Symphony', 'Advanced', '{13,18}'::int[], 'The top group, for accomplished players from Santa Barbara and Ventura counties, 8th to 12th grade. Led by Dr. Daniel Gee. $780 for 2026–27.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('santa-barbara-symphony-youth', 0, '2027-02-27'::date, 'Camerata Ensemble & Philharmonia Orchestra Winter Concert', 'Hahn Hall, Music Academy of the West, Santa Barbara', '3 PM. Features trombonist Julian Carrera', '{"status":"verified","value":0,"source":"https://thesymphony.org/concerts-events/orchestra-concerts/youth-ensembles-concerts/","asOf":"2026-12-29"}'::jsonb, 'https://thesymphony.org/concerts-events/orchestra-concerts/youth-ensembles-concerts/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('santa-barbara-symphony-youth', 1, '2027-02-28'::date, 'Santa Barbara Youth Symphony Winter Concert', 'Lobero Theatre, Santa Barbara', '4 PM. Rimsky-Korsakov, Concerto for Trombone and Military Band (Julian Carrera, trombone); Coleridge-Taylor, Ballade in A minor; Florence Price, Symphony No. 1', '{"status":"verified","value":0,"source":"https://thesymphony.org/concerts-events/orchestra-concerts/youth-ensembles-concerts/","asOf":"2026-12-29"}'::jsonb, 'https://thesymphony.org/concerts-events/orchestra-concerts/youth-ensembles-concerts/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('santa-barbara-symphony-youth', 2, '2027-05-02'::date, 'Combined Spring Concert (all three groups)', 'Lobero Theatre, Santa Barbara', '4 PM. Reinecke, Flute Concerto in D major, first movement (Damian Magaña, flute), and more', '{"status":"verified","value":0,"source":"https://thesymphony.org/concerts-events/orchestra-concerts/youth-ensembles-concerts/","asOf":"2026-12-29"}'::jsonb, 'https://thesymphony.org/concerts-events/orchestra-concerts/youth-ensembles-concerts/');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('santa-barbara-symphony-youth', 0, 'Intermediate', 'Strings, woodwinds, brass and percussion', '{"status":"verified","value":"Applications for 2026–27 are taken online. The page gives no audition date or deadline","source":"https://thesymphony.org/education/youth-ensembles-audition-information/","asOf":"2026-12-29"}'::jsonb, 'open', NULL, NULL, '{7,18}'::int[], 'Apply with the online form on its audition page, which links the requirements for strings, winds and brass, and percussion. All new and returning students audition every year, and the conductors choose the group. Youth Symphony applications are taken case by case. In 2026–27 the page especially wants oboe, bassoon, French horn, viola and double bass in all three groups. It doesn''t mention an audition fee.', 'https://thesymphony.org/education/youth-ensembles-audition-information/');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-barbara-symphony-youth', 0, 'https://thesymphony.org/education/youth-ensembles-audition-information/', 'Youth Ensembles audition information (2026–27 season, levels, who is needed, scholarships; page changed November 11, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-barbara-symphony-youth', 1, 'https://www.thesymphony.org/education/youth-symphony', 'Youth Symphony (2026–27 tuition, Sunday rehearsals, commitment)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-barbara-symphony-youth', 2, 'https://thesymphony.org/education/camerata-ensemble/', 'Camerata Ensemble (2026–27 tuition, rehearsal time, experience needed)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-barbara-symphony-youth', 3, 'https://thesymphony.org/education/philharmonia-orchestra/', 'Philharmonia Orchestra (2026–27 tuition, rehearsal time, experience needed)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-barbara-symphony-youth', 4, 'https://thesymphony.org/concerts-events/orchestra-concerts/youth-ensembles-concerts/', 'Youth Ensembles Concerts (2027 dates, programs, free admission, grade ranges; page changed December 4, 2026)', '2026-12-29'::date);
+
+-- santa-cruz-county-youth-symphony — Santa Cruz County Youth Symphony
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'santa-cruz-county-youth-symphony', 'Santa Cruz County Youth Symphony', 'youth', 36.981363, -121.980476, 'Santa Cruz (Live Oak)', 'Central Coast', 'CA',
+  'https://sccys.org/', 'https://sccys.org/audition-info/', 'A youth symphony for intermediate and advanced players ages 10 to 20, established in 1966. It rehearses on Sunday evenings at VHM Christian School in Santa Cruz and plays concerts at UC Santa Cruz and Cabrillo College, plus a family concert with the adult Santa Cruz Symphony. The same organization runs a Chamber Music Academy, and Santa Cruz Chamber Strings for beginning to intermediate string players in elementary to high school. Chamber Strings was on hold in fall 2026 for lack of registrations, and hopes to restart in March 2027. There is no fee to audition.',
+  '{"status":"verified","value":"2026–27 season","source":"https://sccys.org/concerts/","asOf":"2026-12-29"}'::jsonb, '{6,20}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
+  '{"status":"verified","value":"Youth Symphony: Sundays 6:15–8:30 PM (arrive by 6:00) at VHM Christian School, 427 Capitola Road Extension, Santa Cruz, from its 2026 handbook","source":"https://sccys.org/wp-content/uploads/2026/09/Musicians-Handbook-2026.pdf","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"A full school year with three concert sets, and attendance at all rehearsals and concerts. Each family raises $200 or gives 20 volunteer hours; there is a $200 opt-out","source":"https://sccys.org/wp-content/uploads/2026/09/Musicians-Handbook-2026.pdf","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":true,"source":"https://sccys.org/tuition-for-our-3-programs/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Youth Symphony $860 for the school year ($100 off for siblings), payable in two parts and pro-rated for players who join mid-year. Chamber Strings $350 per session. Families who opt out of volunteering pay $200 more. No one is turned away due to financial need. The page names no season","source":"https://sccys.org/tuition-for-our-3-programs/","asOf":"2026-12-29"}'::jsonb,
+  'Good fit if your child already plays at an intermediate level or above and wants a full orchestra on Sunday evenings, or is a younger string player who could start in Chamber Strings.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-cruz-county-youth-symphony', 0, 'Youth Symphony', 'Advanced', '{10,20}'::int[], 'The full orchestra: strings, woodwinds, brass and percussion, for intermediate and advanced players. Professional musicians lead sectionals before concerts.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('santa-cruz-county-youth-symphony', 1, 'Santa Cruz Chamber Strings', 'Beginner', '{6,18}'::int[], 'For beginning to intermediate violin, viola, cello and bass players in elementary, middle or high school, at any skill level. Two sessions a year of 9 or 10 Monday rehearsals (3:30–4:45 PM, United Methodist Church, 250 California Street) and a performance. It was on hold in fall 2026 and hopes to resume in spring 2027, starting March 8. Its page gives grades, not exact ages.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('santa-cruz-county-youth-symphony', 0, '2027-02-28'::date, 'Family Concert with the Santa Cruz Symphony', 'Santa Cruz Civic Auditorium', '2 PM. Prokofiev, Peter and the Wolf', '{"status":"unverified","source":"https://sccys.org/concerts/"}'::jsonb, 'https://sccys.org/concerts/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('santa-cruz-county-youth-symphony', 1, '2027-05-23'::date, 'Youth Symphony Spring Concert', 'Samper Recital Hall, Cabrillo College, Aptos', '3 PM. Program to be announced. The page expects it to sell out. $5 for 18 and under, $10 for college students 19–24, $15 for seniors, $20 for adults', '{"status":"verified","value":5,"source":"https://sccys.org/concerts/","asOf":"2026-12-29"}'::jsonb, 'https://sccys.org/concerts/');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('santa-cruz-county-youth-symphony', 0, 'Advanced', 'Strings, woodwinds and brass (the 2026–27 page says all instruments except percussion)', '{"status":"verified","value":"The main 2026–27 auditions were on August 29, 2026. New players can also join in January (winter set) or March (spring set); the page says to write to arrange a time","source":"https://sccys.org/audition-info/","asOf":"2026-12-29"}'::jsonb, 'open', NULL, NULL, '{10,20}'::int[], 'Youth Symphony. Fill in the online application form first. Prepare major scales (three octaves for strings, two for winds), a piece or étude of about three minutes, and excerpts it sends. There is no audition fee. Everyone re-auditions each year. Players commit to all rehearsals and concerts; the audition page strongly encourages private lessons but doesn''t require them, while its handbook says they are expected.', 'https://sccys.org/audition-info/');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('santa-cruz-county-youth-symphony', 1, 'Beginner', 'Violin, viola, cello, bass', '{"status":"verified","value":"Spring 2027 session: apply by February 22, 2027. Auditions are tentatively March 1 and rehearsals start March 8. The page says the program was on hold in fall 2026 because too few players registered, and that it hopes to resume in spring","source":"https://sccys.org/chamber-strings/","asOf":"2026-12-29"}'::jsonb, 'open', NULL, '2027-02-22'::date, '{6,18}'::int[], 'Santa Cruz Chamber Strings. For elementary, middle and high school students of any skill level. Apply with its 2026–27 form; the director then writes to applicants. $350 per session, with financial aid on request.', 'https://sccys.org/chamber-strings/');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-cruz-county-youth-symphony', 0, 'https://sccys.org/audition-info/', 'Audition Information (2026–27 dates, what to prepare, joining mid-season)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-cruz-county-youth-symphony', 1, 'https://sccys.org/faqs/', 'FAQs (ages 10 to 20, instruments, no audition fee)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-cruz-county-youth-symphony', 2, 'https://sccys.org/tuition-for-our-3-programs/', 'Tuition for Our 3 Programs (amounts, discounts, financial aid, volunteer opt-out)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-cruz-county-youth-symphony', 3, 'https://sccys.org/concerts/', 'Current Concert Season 2026–2027 (dates, places, prices; read as a copy saved December 24, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-cruz-county-youth-symphony', 4, 'https://sccys.org/wp-content/uploads/2026/09/Musicians-Handbook-2026.pdf', 'Musicians'' Handbook 2026 (rehearsal day, time and place; commitment)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-cruz-county-youth-symphony', 5, 'https://sccys.org/programs-2/symphony/', 'Symphony Orchestra (level, established in 1966)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('santa-cruz-county-youth-symphony', 6, 'https://sccys.org/chamber-strings/', 'Santa Cruz Chamber Strings (on hold in fall 2026; spring 2027 dates)', '2026-12-29'::date);
+
+-- slo-youth-symphony — San Luis Obispo Youth Symphony
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'slo-youth-symphony', 'San Luis Obispo Youth Symphony', 'youth', 35.292527, -120.65649, 'San Luis Obispo', 'Central Coast', 'CA',
+  'https://slosymphony.org/music-education/youth-symphony/', 'https://slosymphony.org/music-education/youth-symphony/ys-auditions/', 'The San Luis Obispo Symphony''s youth orchestra program, founded in 1965 and part of the Symphony since 2006. It has four groups by level: Preparatory Strings (beginning), Academy String Orchestra and Symphonic Winds (both intermediate), and Concert Orchestra, the advanced full orchestra. All of them rehearse on Mondays at San Luis Obispo United Methodist Church. Players are high school seniors or younger, and everyone auditions every year. Its pages give no minimum age and no audition dates.',
+  '{"status":"verified","value":"2026–27 season","source":"https://slosymphony.org/music-education/youth-symphony/","asOf":"2026-12-29"}'::jsonb, '{6,18}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
+  '{"status":"verified","value":"Mondays at San Luis Obispo United Methodist Church: Preparatory Strings 4:00–5:00 PM, Symphonic Winds 4:30–6:00 PM, Academy Strings 5:15–7:00 PM, Concert Orchestra 4:30–6:30 PM. The page is for 2026–27 but still shows a September 2025 start date above these times","source":"https://slosymphony.org/music-education/youth-symphony/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Weekly Monday rehearsals. The 2026–27 page lists concerts in November, December, March and May. It welcomes everyone to audition whatever their finances","source":"https://slosymphony.org/music-education/youth-symphony/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":true,"source":"https://slosymphony.org/music-education/youth-symphony/","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"$650 per year. Discounts for siblings and for students in their school band or orchestra. Scholarships by need","source":"https://slosymphony.org/music-education/youth-symphony/","asOf":"2026-12-29"}'::jsonb,
+  'Good fit if your child is anywhere from a first string group to an advanced full orchestra, and Monday afternoons in San Luis Obispo work for your family.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('slo-youth-symphony', 0, 'Preparatory Strings', 'Beginner', '{6,18}'::int[], 'A beginning string group that teaches ensemble playing, teamwork and orchestra etiquette. The audition asks for a Bach minuet (Suzuki Book 1 or higher), simple sight reading and scales. No minimum age given.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('slo-youth-symphony', 1, 'Academy String Orchestra', 'Intermediate', '{6,18}'::int[], 'Strings, playing Baroque through modern music; it sometimes joins Symphonic Winds as a full orchestra. The audition asks for a piece at Suzuki Book 3 or above. No minimum age given.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('slo-youth-symphony', 2, 'Symphonic Winds', 'Intermediate', '{6,18}'::int[], 'Winds, brass and percussion, playing wind band music. No minimum age given.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('slo-youth-symphony', 3, 'Concert Orchestra', 'Advanced', '{6,18}'::int[], 'The top full orchestra, with advanced strings, winds, brass and percussion. The audition asks for a solo of about a page (violins at Suzuki Book 6 or higher), three-octave scales for strings and advanced sight reading. No minimum age given.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('slo-youth-symphony', 0, '2027-03-08'::date, 'Youth Symphony concert', 'CPAC (written this way on its page)', '6:30 PM', '{"status":"unverified","source":"https://slosymphony.org/music-education/youth-symphony/"}'::jsonb, 'https://slosymphony.org/music-education/youth-symphony/');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('slo-youth-symphony', 1, '2027-05-17'::date, 'Youth Symphony concert', 'CPAC (written this way on its page)', '6:30 PM', '{"status":"unverified","source":"https://slosymphony.org/music-education/youth-symphony/"}'::jsonb, 'https://slosymphony.org/music-education/youth-symphony/');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('slo-youth-symphony', 0, 'Intermediate', 'Strings, winds, brass, percussion', '{"status":"unverified","source":"https://slosymphony.org/music-education/youth-symphony/ys-auditions/"}'::jsonb, 'upcoming', NULL, NULL, '{6,18}'::int[], 'For high school seniors or younger. Fill in the 2026–27 registration form (one per student) and pay the $35 audition fee, which is non-refundable and due every year; the page asks families to write to its education coordinator for audition details. Each student is placed in the group that fits. What to prepare differs by group: a prepared piece or solo, scales and sight reading. The page encourages everyone to audition whatever their finances.', 'https://slosymphony.org/music-education/youth-symphony/ys-auditions/');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('slo-youth-symphony', 0, 'https://slosymphony.org/music-education/youth-symphony/', 'Youth Symphony (2026–27: groups, rehearsals, tuition, concerts, history; page changed December 4, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('slo-youth-symphony', 1, 'https://slosymphony.org/music-education/youth-symphony/ys-auditions/', 'Youth Symphony Auditions (2026–27 registration, fee, what each group asks for; page changed July 14, 2026)', '2026-12-29'::date);
+
+-- ucsb-chamber-orchestra — UCSB Chamber Orchestra
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'ucsb-chamber-orchestra', 'UCSB Chamber Orchestra', 'collegiate', 34.415447, -119.844593, 'Santa Barbara (UC Santa Barbara)', 'Central Coast', 'CA',
+  'https://music.ucsb.edu/participate/ensembles/chamber-orchestra', 'https://music.ucsb.edu/participate/ensembles/chamber-orchestra', 'UC Santa Barbara''s chamber orchestra, led by Andy Radford, which plays one concert each quarter. Everyone auditions, and it is a university course that students enroll in. Its page doesn''t clearly say whether community members can play in it, so ask the director first. It rehearses on Monday evenings in Lotte Lehmann Concert Hall on campus. The page gives no minimum age or cost.',
+  '{"status":"verified","value":"2026–27 academic year (first rehearsal September 28, 2026)","source":"https://music.ucsb.edu/participate/ensembles/chamber-orchestra","asOf":"2026-12-29"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
+  '{"status":"verified","value":"Mondays, 7:00–9:30 PM, Lotte Lehmann Concert Hall","source":"https://music.ucsb.edu/participate/ensembles/chamber-orchestra","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"One rehearsal a week and three concerts a year, one per quarter. Students who pass the audition enroll in it as a course","source":"https://music.ucsb.edu/participate/ensembles/chamber-orchestra","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
+  'Good fit if you''re a UC Santa Barbara student, or an experienced adult player nearby who is ready to ask about joining a university orchestra.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('ucsb-chamber-orchestra', 0, 'UCSB Chamber Orchestra', 'Advanced', '{18,99}'::int[], 'Plays music from the orchestral repertoire. The page asks for excerpts by instrument, and mentions trumpet, trombone, tuba and percussion by name; it gives no full list of instruments and no minimum age.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('ucsb-chamber-orchestra', 0, '2027-03-08'::date, 'UCSB Chamber Orchestra winter concert', 'Lotte Lehmann Concert Hall, UC Santa Barbara', '7:30 PM. Free for enrolled UCSB students', '{"status":"unverified","source":"https://music.ucsb.edu/events/quarterly-events"}'::jsonb, 'https://music.ucsb.edu/events/quarterly-events');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('ucsb-chamber-orchestra', 0, 'Advanced', 'Orchestral instruments; percussionists ask the director', '{"status":"verified","value":"The 2026–27 auditions were on September 25, 26 and 27, 2026, and are otherwise held as needed. New players who join in winter or spring must audition","source":"https://music.ucsb.edu/participate/ensembles/chamber-orchestra","asOf":"2026-12-29"}'::jsonb, 'upcoming', NULL, NULL, '{18,99}'::int[], 'About 10 minutes: a solo and set orchestral excerpts for your instrument. Trumpet, trombone and tuba play a piece of their choice and sight-read instead. Anyone who played in fall 2026 does not re-audition that year. The page describes sign-up only for students and doesn''t clearly say whether community members can play.', 'https://music.ucsb.edu/participate/ensembles/chamber-orchestra');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('ucsb-chamber-orchestra', 0, 'https://music.ucsb.edu/participate/ensembles/chamber-orchestra', 'Chamber Orchestra (2026–2027: auditions, rehearsals, enrollment; read as a copy saved December 18, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('ucsb-chamber-orchestra', 1, 'https://music.ucsb.edu/events/quarterly-events', 'Quarterly events, Winter 2027 (concert March 8, 2027; read as a copy saved December 16, 2026)', '2026-12-29'::date);
+
+-- westmont-orchestra — Westmont College Orchestra
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'westmont-orchestra', 'Westmont College Orchestra', 'collegiate', 34.4497888, -119.6593305, 'Montecito (Westmont College)', 'Central Coast', 'CA',
+  'https://www.westmont.edu/music/westmont-orchestra', NULL, 'Westmont College''s own student orchestra, conducted by Dr. Ruth Lin. Its pages describe it as an all-student ensemble of about 50 players, and its auditions are for Westmont''s students; they don''t mention outside players. It was founded in 2006, plays full orchestra, string orchestra and small-ensemble music, and tours every year. For families, its fall and spring orchestra concerts at Page Hall and Hahn Hall are free; the Christmas Festival is ticketed ($27). Its pages don''t give rehearsal times.',
+  '{"status":"verified","value":"2026–27 season","source":"https://www.westmont.edu/music/orchestra-audition","asOf":"2026-12-29"}'::jsonb, '{18,99}'::int[], '{"Strings","Winds","Brass","Percussion","Harp"}'::public.instrument[],
+  '{"status":"unverified","source":"https://www.westmont.edu/music/westmont-orchestra"}'::jsonb, '{"status":"verified","value":"Two major concerts each semester, a Christmas concert with the choirs, a spring major-works program with the College Choir, and a yearly tour","source":"https://www.westmont.edu/music/westmont-orchestra","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb,
+  'Good fit if you''re a Westmont student on any orchestral instrument, or a family nearby looking for free orchestra concerts.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('westmont-orchestra', 0, 'Westmont College Orchestra', 'Advanced', '{18,99}'::int[], 'About 50 student musicians. The college places every student who auditions in an ensemble, and welcomes band players with no orchestra experience. Its pages give no minimum age.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('westmont-orchestra', 0, '2027-03-05'::date, 'Orchestra Concerto Concert', 'Hahn Hall', '7 PM', '{"status":"verified","value":0,"source":"https://www.westmont.edu/music/concerts","asOf":"2026-12-29"}'::jsonb, 'https://www.westmont.edu/music/concerts');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('westmont-orchestra', 1, '2027-03-07'::date, 'Orchestra Concerto Concert', 'Page Hall', '3 PM', '{"status":"verified","value":0,"source":"https://www.westmont.edu/music/concerts","asOf":"2026-12-29"}'::jsonb, 'https://www.westmont.edu/music/concerts');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('westmont-orchestra', 0, 'https://www.westmont.edu/music/westmont-orchestra', 'Westmont Orchestra (size, founding, conductor, concerts, tours; read as a copy saved October 6, 2026)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('westmont-orchestra', 1, 'https://www.westmont.edu/music/orchestra-audition', '2026–27 Orchestra Auditions (Westmont students, instruments needed)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('westmont-orchestra', 2, 'https://www.westmont.edu/music/concerts', 'Music Concerts & Events (Fall 2026 and Spring 2027 dates, free admission; read as a copy saved November 20, 2026)', '2026-12-29'::date);
+
+-- yosal — Youth Orchestra Salinas (YOSAL)
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'yosal', 'Youth Orchestra Salinas (YOSAL)', 'youth', 36.67917, -121.61778, 'Salinas', 'Central Coast', 'CA',
+  'https://www.yosal.org/', 'https://www.yosal.org/apply', 'A free, El Sistema-inspired music program for young people in Monterey County, with classes on weekday afternoons. Its site gives its address as 1122 East Alisal Street (Vineyard Church), Salinas, but doesn''t say separately where each class meets. Children start in 1st or 2nd grade in a choir class called OrcheSTARS!, and from 3rd grade move through Overture (beginners), Prelude, Intermezzo and the Youth Symphony. There is also a mariachi band. There is no tuition, and each player is lent an instrument for the season. Applications for 2026–27 are closed, and its site has a form to join the waitlist. Its pages give grades, not exact ages.',
+  '{"status":"verified","value":"2026–27 academic year","source":"https://www.yosal.org/apply","asOf":"2026-12-29"}'::jsonb, '{6,18}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
+  '{"status":"verified","value":"Weekday afternoons, as listed on its programs page. OrcheSTARS! Mon, Wed, Fri (1st grade 3:30–4:30 PM, 2nd grade 4:30–5:30 PM). Overture 3:30–4:30 PM on Mon, plus Tue (winds, brass, percussion) or Wed (strings). Prelude 3:30–4:30 PM on Mon, plus Thu (winds, brass, percussion) or Fri (strings). Intermezzo and Youth Symphony Mon 4:30–6:30 PM, plus 5:30–6:30 PM on Tue and Thu (winds, brass, percussion) or Wed and Fri (strings)","source":"https://www.yosal.org/our-program","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Two or three weekdays a week, depending on the group. Families commit to consistent attendance, open communication and active participation","source":"https://www.yosal.org/our-program","asOf":"2026-12-29"}'::jsonb, '{"status":"unverified","source":"https://www.yosal.org/our-program"}'::jsonb, '{"status":"verified","value":"Free for all accepted students, with an instrument on loan for the season","source":"https://www.yosal.org/our-program","asOf":"2026-12-29"}'::jsonb,
+  'Good fit if you''re near Salinas and want a free program that starts from zero, lends the instrument and meets several afternoons a week.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('yosal', 0, 'OrcheSTARS!', 'Beginner', '{6,8}'::int[], 'A choir class for 1st and 2nd graders, before they start an instrument in 3rd grade.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('yosal', 1, 'Overture', 'Beginner', '{8,18}'::int[], 'The starting point on an instrument, for beginners in 3rd to 12th grade.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('yosal', 2, 'Prelude', 'Beginner', '{8,18}'::int[], 'For students who have finished a year of Overture. New students in 3rd grade or above with some experience may audition for placement.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('yosal', 3, 'Intermezzo', 'Intermediate', '{8,18}'::int[], 'For students who have finished a year of Prelude. New students in 3rd grade or above with more than two years of experience may audition.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('yosal', 4, 'YOSAL Youth Symphony', 'Advanced', '{8,18}'::int[], 'The most advanced orchestra. Its page gives no separate age or grade. Its players can also audition for the Mariachi Banda.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('yosal', 0, '2027-05-28'::date, 'Spring Concert', 'Sherwood Hall', NULL, '{"status":"unverified","source":"https://www.yosal.org/events"}'::jsonb, 'https://www.yosal.org/events');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('yosal', 0, 'Beginner', 'Strings, winds, brass, percussion', '{"status":"verified","value":"Applications for the 2026–27 academic year are closed; the page has a form to join the waitlist. No dates are given for the next year","source":"https://www.yosal.org/apply","asOf":"2026-12-29"}'::jsonb, 'upcoming', NULL, NULL, '{6,18}'::int[], 'Beginners don''t need experience: Overture takes 3rd to 12th graders, and OrcheSTARS! takes 1st and 2nd graders. New students in 3rd grade or above who already play may audition for Prelude, or for Intermezzo with more than two years of experience. The program is free. Its pages don''t mention an application fee or say where families must live.', 'https://www.yosal.org/our-program');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('yosal', 0, 'https://www.yosal.org/', 'Home page (free El Sistema-inspired program for youth in Monterey County; address)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('yosal', 1, 'https://www.yosal.org/our-program', 'Our Programs (groups, grades, class times, free tuition, instruments lent)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('yosal', 2, 'https://www.yosal.org/apply', 'Apply Online (2026–2027 applications closed; waitlist form)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('yosal', 3, 'https://www.yosal.org/events', 'Events (2027 events: Spring Concert May 28)', '2026-12-29'::date);
+
+-- youth-music-monterey — Youth Music Monterey County
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'youth-music-monterey', 'Youth Music Monterey County', 'youth', 36.491673, -121.718514, 'Carmel Valley', 'Central Coast', 'CA',
+  'https://www.youthmusicmonterey.org/junior-and-honors-orchestras', 'https://www.youthmusicmonterey.org/audition-form', 'Two youth orchestras for students from across Monterey County: the Junior Youth Orchestra, for ages 7 and up at a young intermediate level, and the Honors Orchestra, for more advanced players up to age 20. Both rehearse on Wednesdays at Hidden Valley Music Seminars in Carmel Valley and play three concerts a year at Sunset Center in Carmel. Orchestra players can also join its chamber, brass or woodwind groups at no extra cost. It runs an Orchestra in the Schools program too, with its own registration. Its pages don''t mention an audition fee.',
+  '{"status":"verified","value":"2026–27 season (rehearsals began August 19, 2026; last concert May 9, 2027)","source":"https://www.youthmusicmonterey.org/orchestra","asOf":"2026-12-29"}'::jsonb, '{7,20}'::int[], '{"Strings","Winds","Brass","Percussion"}'::public.instrument[],
+  '{"status":"verified","value":"Wednesdays, August through May, at Hidden Valley Music Seminars, 104 W. Carmel Valley Road: Junior Youth Orchestra 4:30–6:00 PM, Honors Orchestra 6:30–8:30 PM","source":"https://www.youthmusicmonterey.org/audition","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Weekly rehearsals, three concerts and a one-day retreat in January for each orchestra (2026–27). Families register every year","source":"https://www.youthmusicmonterey.org/orchestra","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":true,"source":"https://www.youthmusicmonterey.org/tuition-aid","asOf":"2026-12-29"}'::jsonb, '{"status":"verified","value":"Junior Youth and Honors Orchestras: $1,500 a year, or three payments of $500, or $150 a month for 10 months. $100 off for each extra child. Tuition assistance by need, with a form and a tax return; students who qualify can also apply for help with private lessons, which isn''t guaranteed. Families are asked to do six volunteer duties. The page names no season beside these amounts","source":"https://www.youthmusicmonterey.org/tuition-aid","asOf":"2026-12-29"}'::jsonb,
+  'Good fit if your child is 7 or older, already plays, and you can get to Carmel Valley on Wednesday afternoons or evenings.', NULL, '2026-12-29'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('youth-music-monterey', 0, 'Junior Youth Orchestra', 'Intermediate', '{7,20}'::int[], 'For students age 7 and up, playing young intermediate repertoire. As a guide, first violins need two-octave scales and Suzuki Books 4–5 or the equivalent, and cellos at least two years of playing. Its page gives no upper age.');
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('youth-music-monterey', 1, 'Honors Orchestra', 'Advanced', '{7,20}'::int[], 'For students up to age 20, playing young advanced repertoire. As a guide, first violins need three-octave scales and Suzuki Book 7 or above, or the equivalent. Its page gives no minimum age.');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('youth-music-monterey', 0, '2027-02-28'::date, 'Dreams and Drama', 'Sunset Center, Carmel', 'Junior Youth Orchestra and Honors Orchestra', '{"status":"unverified","source":"https://www.youthmusicmonterey.org/season"}'::jsonb, 'https://www.youthmusicmonterey.org/season');
+insert into public.performances (org_id, position, date, title, venue, program, "from", source) values ('youth-music-monterey', 1, '2027-05-09'::date, 'A Home Away from Home', 'Sunset Center, Carmel', 'Junior Youth Orchestra and Honors Orchestra; final concert of the season', '{"status":"unverified","source":"https://www.youthmusicmonterey.org/season"}'::jsonb, 'https://www.youthmusicmonterey.org/season');
+insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('youth-music-monterey', 0, 'Intermediate', 'Strings, woodwinds, brass, percussion', '{"status":"verified","value":"The start-of-season auditions for 2026–27 are closed. Players can still ask for an individual audition through its form","source":"https://www.youthmusicmonterey.org/audition","asOf":"2026-12-29"}'::jsonb, 'open', NULL, NULL, '{7,20}'::int[], 'Season auditions are held in May and August, live and in person; exact dates for the next round aren''t posted. Placement is up to the music director and starts with the next concert set. What to prepare depends on the instrument and orchestra: scales, a short solo or étude for winds and brass, rhythms and rudiments for percussion, and sight reading. Its pages don''t mention an audition fee.', 'https://www.youthmusicmonterey.org/audition');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('youth-music-monterey', 0, 'https://www.youthmusicmonterey.org/junior-and-honors-orchestras', 'Junior and Honors Orchestras (ages, levels, rehearsals, three concerts a year)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('youth-music-monterey', 1, 'https://www.youthmusicmonterey.org/orchestra', 'For Orchestra (2026–27 dates, retreats, rehearsals, when auditions are held)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('youth-music-monterey', 2, 'https://www.youthmusicmonterey.org/season', '2026–2027 Season (concert titles and dates)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('youth-music-monterey', 3, 'https://www.youthmusicmonterey.org/audition', 'Audition Requirements (2026–27 round closed, individual auditions, what to prepare)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('youth-music-monterey', 4, 'https://www.youthmusicmonterey.org/audition-form', 'Audition Form (August and May auditions, placement)', '2026-12-29'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('youth-music-monterey', 5, 'https://www.youthmusicmonterey.org/tuition-aid', 'Tuition Assistance (tuition, payment plans, aid)', '2026-12-29'::date);
 
 commit;

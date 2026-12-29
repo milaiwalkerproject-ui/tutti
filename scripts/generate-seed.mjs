@@ -44,11 +44,11 @@ export function buildSeed(data) {
   for (const o of data.organizations) {
     w(cmt(`-- ${o.id} — ${o.name}`));
     w("insert into public.organizations (");
-    w("  id, name, type, lat, lng, area, metro, website, apply_url, blurb,");
+    w("  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,");
     w("  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,");
     w("  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by");
     w(") values (");
-    w(`  ${q(o.id)}, ${q(o.name)}, ${q(o.type)}, ${o.lat}, ${o.lng}, ${q(o.area)}, ${q(o.metro)},`);
+    w(`  ${q(o.id)}, ${q(o.name)}, ${q(o.type)}, ${o.lat}, ${o.lng}, ${q(o.area)}, ${q(o.metro)}, ${q(o.state ?? "CA")},`);
     w(`  ${q(o.website)}, ${txt(o.applyUrl)}, ${q(o.blurb)},`);
     w(`  ${jsonb(o.season)}, ${intArr(o.ages)}, ${enumArr(o.instruments, "public.instrument")},`);
     w(`  ${jsonb(o.rehearsal)}, ${jsonb(o.commitment)}, ${jsonb(o.financialAid)}, ${jsonb(o.tuition)},`);

@@ -38,6 +38,14 @@ hasn't, finish that first; a second metro multiplies whatever is unfinished.
 > "publish" in the run's chat) working down `EXPANSION-QUEUE.md`. Oregon and Washington need one shape change first: a state
 > on each listing (§2.3's ", CA" suffix).
 
+> **Decision record (Milai, 2026-12-29).** "Keep expanding for another 200 … expand the area if
+> needed." One large batch on branch `listings/expand-200`, separate from the weekday run (which keeps
+> filling in Southern California on `listings/next`): the rest of California, then Oregon and
+> Washington, then Nevada and Arizona. Every listing now carries its **state** (schema, sync script,
+> an additive migration that is **not applied** until she says so, and the place line in the app).
+> Same rules as always: official pages only, a second Claude checks every batch, everything
+> `in_review`. The count, the review list and the skipped groups are in `EXPANSION-200.md`.
+
 ---
 
 ## 0 · What deciding metro #2 takes (read this part only, to decide)
