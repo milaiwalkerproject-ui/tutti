@@ -125,7 +125,8 @@ organizations from `EXPANSION-QUEUE.md` — same rules as every listing here: of
 pages only, every fact verified with source and as-of date or left unverified, pin
 checked, `sources[]` filled, `lastVerified` = the day it was checked. Each run adds its
 batch to **one open pull request** (branch `listings/next`) and sends Milai a short
-summary. The pull request description lists every listing in it with its sources and
+summary. How much it does each day follows the level in `RUN-BUDGET.md` (Milai, 2026-12-29:
+less when her weekly Claude usage runs low). The pull request description lists every listing in it with its sources and
 anything that needs her call. A second Claude checks every batch before the summary goes
 out (below).
 

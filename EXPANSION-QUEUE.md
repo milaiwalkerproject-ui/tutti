@@ -5,7 +5,8 @@ California, then the rest of California, then Oregon and Washington). Read with
 `CURATION.md` (the manual), `SCHEMA.md` → *Regions*, and `EXPANSION-PLAYBOOK.md`.*
 
 **How it runs.** A scheduled task in Milai's Claude.ai project runs once each weekday.
-It takes the next **four** rows marked `next`, top to bottom (youth orgs first —
+It takes the next rows marked `next` (up to **four** write-ups and eight activity checks at
+the `full` level of `RUN-BUDGET.md`, fewer at a lighter one), top to bottom (youth orgs first —
 families first), checks each is still running, writes it up per `CURATION.md` as an
 `in_review` draft, adds the batch to the one open pull request (branch
 `listings/next`), and updates this file in that same pull request. Nothing reaches
