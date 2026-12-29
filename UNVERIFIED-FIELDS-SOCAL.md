@@ -696,3 +696,58 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 - **Not swept yet:** the League of American Orchestras directory, and arts council directories that list member groups by name (no search found one).
 
 **How the run went.** 40 web look-ups of the 85 allowed; no permission card came up. One redirect wasn't followed (a Wikipedia address that moved to another host), and the Orchestra Collective's likely site wasn't opened because no search returned it. Next in line: Pasadena Conservatory of Music (row 57), then the college rows 60–71, then the San Gabriel Valley Symphony and New City Sinfonia.
+
+### 2026-12-29 — 2 drafted, 5 on hold, 1 dropped · waiting for Milai's "publish"
+
+**Symphony of the Verdugos** (`symphony-of-the-verdugos`) and **Occidental Symphony Orchestra** (`occidental-so`), the two of the eight rows checked today that show this season on their own pages and say that players from outside the college can join. `lastVerified` and every `asOf`: 2026-12-29. Occidental's audition page could only be read as a copy saved on 2026-12-23; the card uses it for the audition note and the commitment line (everyone re-auditions each fall).
+
+**The second check.** A separate Claude compared 20 facts with 6 saved pages: 14 matched, 5 were overstated and 1 wasn't on any page, all six on Occidental's card, and all six were changed. A second look at the new wording: 20 of 20 matched.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `occidental-so` | Ages (card, group, audition) | 14–99, "14 is the usual age for ninth grade" | 18–99: no page gives a minimum age; the text says high school students have played in it as community members, so ask the director |
+| `occidental-so` | Area | Eagle Rock, Los Angeles (Occidental College) | Los Angeles (Occidental College): no saved page says Eagle Rock |
+| `occidental-so` | Audition window | "During the first week of each semester" | fall auditions are in orientation week (August 24 in 2026), spring ones in the first week of the spring semester, date not posted yet |
+| `occidental-so` | Description | "no spring 2027 concerts are posted yet" | "check their site for spring 2027 concerts": its Concerts page wasn't read |
+
+- Side notes, also acted on: the Occidental audition note says how viola and bass players borrow a college instrument; the Glendale audition note says to ask whether you'll register for the class and what it costs.
+- Side note left as it is: Occidental's pages disagree on the weekday of the August 24, 2026 audition (Sunday on its main page, Monday on its audition page; it was a Monday), so the card gives no weekday.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `symphony-of-the-verdugos` | Glendale Community College, 1500 North Verdugo Road, Glendale, where it rehearses (Auditorium 4) and plays (the auditorium stage). | Mapcarta's page for Glendale Community College at that address (34.166891, -118.228342). Wikipedia's and Wikiwand's pages for the college gave no coordinates, and a wikipedia.org address from a search moved to another host and wasn't followed. |
+| `occidental-so` | Occidental College, where its concerts (Thorne Hall) and auditions (Bird Studio) are. Its pages give no rehearsal place for this season. | Wikiwand's copy of Wikipedia's Occidental College page (34.1271, -118.2109, read as a saved copy). No page opened today gives the college's street address. |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **Both typed collegiate.** Symphony of the Verdugos is a 1-unit college class (Music 146 in fall, 147 in spring) whose page also calls it the Glendale College Community Orchestra, for auditioned players from all over Los Angeles County and the college's music students: the same call as Palomar and Grossmont. Occidental calls its orchestra "a student and community orchestra" that serves as the community orchestra for Northeast Los Angeles.
+2. **Occidental's ages: 18–99, the checker's wording.** The draft had 14–99, as on Chapman's card: its 2025–26 roster lists high school students among its community members, and its November 2026 concert roster includes one. But no page says high school students may audition or gives a minimum age, so the card keeps 18–99, and its text says high school students have played and to ask the director. With 18–99 the age filter won't show it for a 15-year-old. Milai's call.
+3. **No concerts on either card.** Their fall 2026 concerts are over (Glendale: October 4 and December 6; Occidental: November 14), and neither shows spring 2027 dates on the pages read. Glendale's page says it performs in October, December, April and June. Occidental's main page mentions a March 25 collaboration with the Pasadena Youth Symphony and the Occidental Jazz Ensemble, with no year; it isn't on the card.
+4. **Glendale's instruments:** strings, winds and percussion, as its page names them. Brass isn't named, so the card doesn't list it, and a brass player using the instrument filter won't see it.
+5. **Costs say "Check their site" on both.** Glendale's orchestra runs as a college class, but its page doesn't say whether players from the community register or pay. Occidental's pages don't say whether community members pay or sign up for its class (MUSC 130).
+6. **Level "Advanced" on both,** Tutti's label for auditioned college orchestras. Glendale's audition is any prepared piece plus sight-reading.
+7. **Names left off:** the rosters name every player, high school students among them; the cards name only the conductors.
+
+**Where pages are old or disagree**
+
+- **Occidental's audition page** was read as a copy saved December 23, 2026. Its main page gives the fall audition as "Sunday, August 24", its audition page as "Monday, August 24" (August 24, 2026 was a Monday).
+- **Occidental's Meet the Orchestra page** is the 2025–26 roster, with features from 2020 to 2024; used only for who plays in it.
+- **Glendale's calendar** covers fall 2026 only (updated November 30, 2026).
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Symphony of the Verdugos** — audition dates; tuition or class fees; financial aid. Not posted yet: spring 2027 concerts.
+- **Occidental Symphony Orchestra** — rehearsals; what community members pay; financial aid. Not posted yet: spring 2027 concerts and audition date.
+
+**Checked, not written up** (eight checks is the day's limit)
+
+- **Pasadena Conservatory of Music** (row 57) — `dropped`, Milai can flip it: [its chamber music page](https://pasadenaconservatory.org/departments/chamber-music/) (changed August 28, 2026) is a 2026–27 program of small coached groups (ages 8+ and 11–18, by video audition, Mondays from August 31, 2026, $1,080 to $2,160), and its strings page has Suzuki group classes. No orchestra for young players.
+- **El Camino College Symphony Orchestra** (row 60) — now `hold`: [its page](https://www.elcamino.edu/academics/divisions/fine-arts/music/ensembles/instrumental/symphony-orchestra.php) says "CONCERTS: TBA" and still names Dr. Joanna Medawar Nachef, who [planned to retire](https://www.elcamino.edu/news/el-camino-college-to-present-30th-anniversary-concert-to-celebrate-conductor-dr-joanna-medawar-nachef.php) after 2024–25 (college news, May 28, 2025). It calls itself "a college and community orchestra" but also says all members are enrolled El Camino students. Two more searches found nothing dated for 2026–27.
+- **Santa Monica College Symphony Orchestra** (row 61) — now `hold`: [its orchestra page](https://www.smc.edu/academics/academic-departments/music/orchestra/index.php) (updated May 3, 2026) still shows spring 2026, and none of its pages says whether community members can join (its ensemble auditions page is from spring 2021). A Santa Monica Daily Press listing (October 30, 2026) has a November 1, 2026 concert; that isn't its own page.
+- **MiraCosta College Symphony Orchestra** (row 63) — now `hold`: playing this year ([the music department's auditions page](https://miracosta.edu/academics/degree-and-certificate-programs/creative-and-applied-arts/music/auditions.html) gives an open audition on August 12, 2026 and Wednesday rehearsals), but no page of its own says whether non-students can join or gives a concert date; searches found only KPBS, Visit Oceanside and San Diego Magazine listings.
+- **Santa Ana College Symphony** (row 64) — now `hold`: [its page](https://sac.edu/division/fpa/music/symphony) (an undated saved copy) is a college–community orchestra for Orange County adult players, with "no additional tuition cost" for community members, but gives no dates, and the college's [events page](https://sac.edu/music/Events/Pages/default.aspx) still shows fall 2025. A good fit once it posts a concert.
+- **UC Irvine Symphony Orchestra** (row 65) — now `hold`, for Milai: playing ([February 10, 2027, free](https://www.arts.uci.edu/events/uci-symphony-orchestra-express-winter-2027)), but [its department's audition page](https://music.arts.uci.edu/node/2933) opens its ensembles to UCI students; only the Concert Choir also takes community members. Same question as the Claremont Concert Orchestra.
+
+**How the run went.** 42 web look-ups of the 85 allowed (18 searches, 24 pages); no permission card came up. One redirect wasn't followed (a wikipedia.org address that moved to en.wikipedia.org), and nine pages came back as saved copies (the ones a card or the queue rests on are marked). Only two write-ups today: the other six rows had no dated 2026–27 page of their own, no page saying outside players can join, or no orchestra. The live database was healthy, with every migration applied. Next in line: rows 67–71 (Cal State Fullerton, Irvine Valley College, Pomona College, UC Riverside, CSU Bakersfield), then the San Gabriel Valley Symphony and New City Sinfonia.
