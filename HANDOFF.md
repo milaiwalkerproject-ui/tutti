@@ -24,7 +24,7 @@ Not a ticketing platform and not a competitor to any single orchestra's site —
 
 ## 2. Current state (2026-12-15)
 
-**Live** at **https://tutti-orchestra.com** since July 2026: 49 published, curated organizations across Southern California (27 youth, 12 professional, 6 community, 4 collegiate) in six regions — Greater Los Angeles, Orange County, San Diego County, Ventura County, Kern County, Inland Empire.
+**Live** at **https://tutti-orchestra.com** since July 2026: 71 published, curated organizations across Southern California (28 youth, 17 professional, 18 community, 8 collegiate) in six regions — Greater Los Angeles, Orange County, San Diego County, Ventura County, Kern County, Inland Empire.
 
 **What works**
 - Map-first landing (Leaflet + Stadia tiles), location search, **Near me**, quick-location chips, note-head pins coloured by type.

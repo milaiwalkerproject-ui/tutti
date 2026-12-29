@@ -276,7 +276,7 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 - **MSLM Chamber Orchestra** — hold. MSLM's [events page](https://www.mslmorchestra.com/events/) shows nothing after June 2026. MSLM's youth orchestras are live on Tutti and the page shows nothing new for them either, so check them first in the February sweep.
 - **San Diego Young Artists Symphony** — dropped. Two searches found no site and nothing dated.
 
-### 2026-12-18 — 3 drafted, 2 on hold · waiting for Milai's "publish"
+### 2026-12-18 — 3 drafted, 2 on hold · published 2026-12-29 (Milai: "Ok and publish")
 
 **Orchestra Santa Monica** (`orchestra-santa-monica`), **Santa Monica Symphony** (`sm-symphony`) and **Southern California Philharmonic** (`socal-phil`). All three show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-18, except Santa Monica Symphony's audition window (2026-12-09, the date of the copy it was read from).
 
@@ -333,7 +333,7 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 
 **How the run went.** 75 web look-ups of the 85 allowed. One page open brought up a permission card: a Wikipedia link a search gave as wikipedia.com redirected to wikipedia.org. It timed out after about five minutes and was withdrawn; nothing else waited on it, and Mapcarta gave the coordinates instead. Next runs: don't open wikipedia.com links; search Mapcarta instead. The queue had the wrong site for the Southern California Philharmonic (it is socalphil.org).
 
-### 2026-12-21 — 4 drafted, 0 on hold · waiting for Milai's "publish"
+### 2026-12-21 — 4 drafted, 0 on hold · published 2026-12-29 (Milai: "Ok and publish")
 
 **The Chapman Orchestra** (`chapman-orchestra`), **California Chamber Orchestra** (`cal-chamber`), **Bach Collegium San Diego** (`bach-collegium-sd`) and **Burbank Philharmonic Orchestra** (`burbank-phil`). All four show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-21.
 
@@ -401,7 +401,7 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 
 **How the run went.** 83 web look-ups of the 85 allowed. No permission card came up. A few searches limited to one site failed with an error and worked on a second try. For next runs: no search returned Burbank's Concerts page or any Chapman orchestra dates, so leave those two for the February sweep.
 
-### 2026-12-22 — 4 drafted, 0 on hold · waiting for Milai's "publish"
+### 2026-12-22 — 4 drafted, 0 on hold · published 2026-12-29 (Milai: "Ok and publish")
 
 **Peninsula Symphony** (`pensym`), **Downey Symphony Orchestra** (`downey-so`), **Whittier Regional Symphony** (`whittier-rs`) and **Corona Symphony Orchestra** (`corona-so`). All four show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-22, except two facts read from copies saved on 2026-12-21 (Downey's April 10 ticket price and Whittier's competition dates), which carry that date.
 
@@ -471,7 +471,7 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 
 **How the run went.** 55 web look-ups of the 85 allowed. No permission card came up. Searches limited to the group's own site found pages that plain searches missed (Downey, Whittier, Corona, and today's activity checks). For next runs: Temecula Valley Symphony and La Mirada Symphony are first in line, then Sea Coast, South Coast and Moorpark.
 
-### 2026-12-23 — 4 drafted, 1 on hold · waiting for Milai's "publish"
+### 2026-12-23 — 4 drafted, 1 on hold · published 2026-12-29 (Milai: "Ok and publish")
 
 **Temecula Valley Symphony** (`temecula-vs`), **La Mirada Symphony** (`la-mirada-symphony`), **Sea Coast Symphony** (`sea-coast-symphony`) and **South Coast Symphony** (`south-coast-symphony`). All four show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-23, except Sea Coast's season line, read from a copy of its home page saved on 2026-12-22, which carries that date.
 
@@ -533,7 +533,7 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 
 **How the run went.** 56 web look-ups of the 85 allowed. **One permission card came up**, and it was withdrawn unanswered after a wait: a page opened from a search result (Wikipedia, for Temecula Valley High School) redirected from www.wikipedia.org to en.wikipedia.org, and opening the redirected address asked for permission. The pin came from Mapcarta instead. For next runs: never open an address that a redirect gives; search again for the page. Searches limited to the group's own site found every page used today. Only three `next` rows are left in Stage 1 (Moorpark, Orchestra Nova LA and Tesserae Baroque), so the next run will also sweep for new Southern California names (EXPANSION-PLAYBOOK.md §3), youth first.
 
-### 2026-12-24 — 3 drafted, 0 on hold · waiting for Milai's "publish"
+### 2026-12-24 — 3 drafted, 0 on hold · published 2026-12-29 (Milai: "Ok and publish")
 
 **Moorpark Symphony Orchestra** (`moorpark-so`), **Orchestra Nova LA** (`orchestra-nova-la`) and **Tesserae Baroque** (`tesserae-baroque`), the last three `next` rows in Stage 1. All three show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-24. Orchestra Nova LA's and Tesserae's concerts pages could only be read as copies saved on 2026-12-23; their concerts come from those pages, but no verified fact rests on them (their home pages, read today, list the same concerts).
 
@@ -593,7 +593,7 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 
 **How the run went.** 64 web look-ups of the 85 allowed. **One permission card came up, by mistake:** a news article's address was typed with an extra word ("open-to-all" instead of "open-all") instead of being copied from the search result. It was withdrawn unanswered after about five minutes; nothing else waited on it, and the page opened at once from its exact address after a new search. For next runs: copy every address exactly as the search gives it. One page (the Jr. Philharmonic's) sent the reader from https back to http; that redirect wasn't followed. Searches limited to the group's own site again found every page used for the three write-ups. Next in line: Los Angeles Youth Philharmonic, then the `next (check activity)` rows, youth first.
 
-### 2026-12-25 — 1 drafted, 6 on hold, 1 dropped · waiting for Milai's "publish"
+### 2026-12-25 — 1 drafted, 6 on hold, 1 dropped · published 2026-12-29 (Milai: "Ok and publish")
 
 **Los Angeles Youth Philharmonic** (`la-youth-phil`), the only one of the eight rows checked today that shows this season on its own pages. `lastVerified` and every `asOf`: 2026-12-25. Its Rehearsal Schedule could only be read as a copy saved on 2026-12-14; it is for summer 2026 and is used only for where it rehearsed then (the description and the pin).
 
@@ -645,7 +645,7 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 
 **How the run went.** 36 web look-ups of the 85 allowed; no permission card came up. One redirect wasn't followed (the Jr. Philharmonic's site, https back to http), and one page failed at its own site (New Hope's events page). Only one write-up today: the other seven rows had no current season on their own pages or no page of their own. Next in line: rows 52–55 (the City of Oxnard's program, MUSICA!, Renaissance Institute of Music and the Orchestra Collective of Orange County), all `next (check activity)`. After them Stage 1 has no `next` rows left, so that run sweeps the parts of `EXPANSION-PLAYBOOK.md` §3 not swept yet (college orchestras that take community players, county arts council lists, school-district music pages), youth first.
 
-### 2026-12-28 — 1 drafted, 3 on hold, 3 dropped · waiting for Milai's "publish"
+### 2026-12-28 — 1 drafted, 3 on hold, 3 dropped · published 2026-12-29 (Milai: "Ok and publish")
 
 **Grossmont Symphony Orchestra** (`grossmont-so`), the only one of the eight rows checked today that shows this season on its own pages. `lastVerified` and every `asOf`: 2026-12-28. Its audition page could only be read as a copy saved on 2026-10-24; the card uses it only for the audition note ("by audition only", which its main page, read today, also says, and its older deadline).
 
@@ -697,7 +697,7 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 
 **How the run went.** 40 web look-ups of the 85 allowed; no permission card came up. One redirect wasn't followed (a Wikipedia address that moved to another host), and the Orchestra Collective's likely site wasn't opened because no search returned it. Next in line: Pasadena Conservatory of Music (row 57), then the college rows 60–71, then the San Gabriel Valley Symphony and New City Sinfonia.
 
-### 2026-12-29 — 2 drafted, 5 on hold, 1 dropped · waiting for Milai's "publish"
+### 2026-12-29 — 2 drafted, 5 on hold, 1 dropped · published 2026-12-29 (Milai: "Ok and publish")
 
 **Symphony of the Verdugos** (`symphony-of-the-verdugos`) and **Occidental Symphony Orchestra** (`occidental-so`), the two of the eight rows checked today that show this season on their own pages and say that players from outside the college can join. `lastVerified` and every `asOf`: 2026-12-29. Occidental's audition page could only be read as a copy saved on 2026-12-23; the card uses it for the audition note and the commitment line (everyone re-auditions each fall).
 
@@ -753,3 +753,5 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 **How the run went.** 42 web look-ups of the 85 allowed (18 searches, 24 pages); no permission card came up. One redirect wasn't followed (a wikipedia.org address that moved to en.wikipedia.org), and nine pages came back as saved copies (the ones a card or the queue rests on are marked). Only two write-ups today: the other six rows had no dated 2026–27 page of their own, no page saying outside players can join, or no orchestra. The live database was healthy, with every migration applied. Next in line: rows 67–71 (Cal State Fullerton, Irvine Valley College, Pomona College, UC Riverside, CSU Bakersfield), then the San Gabriel Valley Symphony and New City Sinfonia.
 
 **Milai's reply (2026-12-29, in the run's chat).** A school's own orchestra, one that doesn't audition players from outside the school, is listed as the school's orchestra, with its website and info but no audition info. That is now a standing call in `CURATION.md`, and rows 27 (Claremont Concert Orchestra) and 65 (UC Irvine) are back to `next` for the next run. Asked her whether MiraCosta (row 63), whose pages describe only a college class, should be listed the same way. Still open from her reply: whether ages would read better as school levels than as numbers, and whether "Ok" (on the Peninsula Symphony deadline) means "publish". She also asked for a suggestion on the Cloudflare branch builds.
+
+**Milai's second reply (2026-12-29).** "Change it to 18 and up": cards now say "18 and up" (or "14 and up") wherever a range ends at 99, the data's "no upper limit"; the data and the Player age filter are unchanged. "Approved": MiraCosta (row 63) is listed as the college's own orchestra too, so it is back to `next`, and the standing call in `CURATION.md` names it. Cloudflare: she will untick the branch builds later. "Ok and publish": all 22 drafts in pull request #7 (the runs of 2026-12-18 to 2026-12-29) published, merged and loaded into the live database.

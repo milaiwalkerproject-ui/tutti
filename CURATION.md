@@ -206,7 +206,9 @@ needs Milai's OK first.
   players from outside the school), list it anyway, with its website and the usual information,
   say in the blurb that it's the school's own orchestra and only its students can join, and leave
   out the audition. The other rules still apply: dated proof of this season on its own pages, a pin.
-  (First cases: Claremont Concert Orchestra, UC Irvine Symphony Orchestra.)
+  The same goes when its pages describe only a college class and don't say whether outside
+  players can join (Milai approved, 2026-12-29: MiraCosta). (First cases: Claremont Concert
+  Orchestra, UC Irvine Symphony Orchestra, MiraCosta College Symphony Orchestra.)
 
 **Loading merged listings into the live database** (never the seed — it wipes Saved lists):
 1. `node scripts/new-orgs-sql.mjs > new-orgs.sql` — inserts every listing in `data.json`
