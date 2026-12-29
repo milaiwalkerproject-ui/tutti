@@ -10414,6 +10414,9 @@ const fmtDate = iso => { const d=new Date(iso+"T00:00:00"); return {m:MONTHS[d.g
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
 const esc = s => String(s==null?"":s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+/* An age range as parents read it. In the data 99 means "no upper limit" (CHECKER-BRIEF.md),
+   so cards say "18 and up", never "18–99" (Milai, 2026-12-29). */
+const ageSpan = r => (r[1] >= 99 ? `${r[0]} and up` : `${r[0]}–${r[1]}`);
 
 /* great-circle distance in miles */
 function distanceMi(aLat,aLng,bLat,bLng){
@@ -10513,7 +10516,7 @@ function renderResults(){
   wrap.innerHTML =
     `<div class="results__count">${list.length} result${list.length!==1?"s":""}</div>` +
     list.map(o=>{
-      const ageTxt = o.type==="professional" ? "Adult / pro" : `Ages ${o.ages[0]}–${o.ages[1]}`;
+      const ageTxt = o.type==="professional" ? "Adult / pro" : `Ages ${ageSpan(o.ages)}`;
       const open = openAuditionCount(o);
       const dist = fmtDist(orgDistance(o));
       const cmpOn = compareSet.has(o.id);
@@ -10642,7 +10645,7 @@ function openDetail(id, recenter=true){
     <div class="tier">
       <div class="tier__top">
         <span class="tier__name">${esc(e.name)}</span>
-        <span class="tier__age">Ages ${e.ages[0]}–${e.ages[1]} · ${esc(e.level)}</span>
+        <span class="tier__age">Ages ${ageSpan(e.ages)} · ${esc(e.level)}</span>
       </div>
       <p class="tier__desc">${esc(e.desc)}</p>
     </div>`).join("");
@@ -10675,7 +10678,7 @@ function openDetail(id, recenter=true){
       </div>
       <div class="audrow__meta">
         <b>${esc(a.instruments)}</b><br>
-        ${vHTML(a.window, a.source || o.website)} · ages ${a.ages[0]}–${a.ages[1]}<br>
+        ${vHTML(a.window, a.source || o.website)} · ages ${ageSpan(a.ages)}<br>
         ${esc(a.note)}
       </div>
     </div>`).join("");
@@ -10985,7 +10988,7 @@ function orgMiniCard(o){
     </div>
     <div class="aud-card__rows">
       ${hasReviews(o)?`<div class="kv">${starSvgStroke()}<span><b>${o.reviews.rating.toFixed(1)}</b> · ${o.reviews.count} reviews</span></div>`:""}
-      <div class="kv">${noteIcon()}<span><b>${o.ensembles.length}</b> ensembles · ${o.type==="professional"?"adult/pro":"ages "+o.ages[0]+"–"+o.ages[1]}</span></div>
+      <div class="kv">${noteIcon()}<span><b>${o.ensembles.length}</b> ensembles · ${o.type==="professional"?"adult/pro":"ages "+ageSpan(o.ages)}</span></div>
     </div>
     <div class="aud-card__foot">
       <button class="linkout" data-open="${o.id}">View details</button>
@@ -11034,7 +11037,7 @@ function openCompare(){
     ["Financial aid", o=>{const f=o.financialAid; if(f&&f.status==="not_applicable")return "—"; if(f&&f.status==="verified")return f.value?"<b style='color:var(--teal)'>Available</b>":"Not offered"; return checkSite((f && f.source) || o.website);}],
     ["Upcoming concerts listed", o=>`<b>${upcomingPerformances(o).length}</b>`, {bestHigh:orgs.map(x=>upcomingPerformances(x).length)}],
     ["Ensembles / tiers", o=>`<b>${o.ensembles.length}</b>`, {bestHigh:orgs.map(x=>x.ensembles.length)}],
-    ["Player ages", o=>o.type==="professional"?"Adult / pro":`${o.ages[0]}–${o.ages[1]}`],
+    ["Player ages", o=>o.type==="professional"?"Adult / pro":ageSpan(o.ages)],
     ["Instruments", o=>(o.instruments||[]).join(", ")],
     ["Rehearsals", o=>vHTML(o.rehearsal,o.website)||"—"],
     ["Commitment", o=>vHTML(o.commitment,o.website)||"—"],
@@ -11086,7 +11089,7 @@ function audCard(a){
       <div class="aud-card__rows">
         <div class="kv">${noteIcon()}<span><b>Instruments:</b> ${esc(a.instruments)}</span></div>
         <div class="kv">${calIcon()}<span><b>${closed?"Last round":"When"}:</b> ${vHTML(a.window, a.source || a.website)}</span></div>
-        <div class="kv">${userIcon()}<span><b>Ages ${a.ages[0]}–${a.ages[1]}.</b> ${esc(a.note)}</span></div>
+        <div class="kv">${userIcon()}<span><b>Ages ${ageSpan(a.ages)}.</b> ${esc(a.note)}</span></div>
       </div>
       <div class="aud-card__foot">
         <a class="linkout" href="${esc(a.applyUrl||a.website)}" target="_blank" rel="noopener">${closed?"Next round on their site":"Audition info"} ${extSvg()}</a>
