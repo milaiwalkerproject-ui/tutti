@@ -76,7 +76,7 @@ This has two knock-on effects for the **2.3 HTML rebuild** (flagging now so they
 | `website` | uri | ✓ | the authoritative source we route to |
 | `applyUrl` | uri/null | | "Apply" target; falls back to `website` |
 | `blurb` | string | ✓ | editorial description |
-| `ages` | [min,max] | ✓ | overall org range |
+| `ages` | [min,max] | ✓ | overall org range. `99` = no upper limit: cards say "18 and up", never "18–99" (Milai, 2026-12-29) |
 | `ensembles` | array | ✓ | **at least one** |
 | `season` | verifiable | | label like "2026–27 Season" |
 | `instruments` | enum[] | | Strings/Winds/Brass/Percussion/Harp |

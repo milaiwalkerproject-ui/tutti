@@ -193,7 +193,7 @@ writer's mistake.
 To check a listing that is already live, do the same with its id. Changing a live listing still
 needs Milai's OK first.
 
-**Two standing calls for new listings (Milai, 2026-12-15)**
+**Standing calls for new listings (Milai, 2026-12-15 and 2026-12-29)**
 - **Mostly college or graduate students → `collegiate`, never `youth`.** "Youth orchestra"
   reads as a children's orchestra. It doesn't matter whether a university runs it, whether
   its name says "young", or whether it also takes some younger players: say in the blurb who
@@ -201,6 +201,14 @@ needs Milai's OK first.
 - **Rehearsals that move around → pin the place its own page calls the default**, and say in
   the rehearsal line that the place changes. No default on its pages? The usual rule applies:
   its street address, or hold it.
+- **A school's own orchestra → list it as the school's orchestra, with no audition information**
+  (Milai, 2026-12-29). When a college orchestra takes only its own students (it doesn't audition
+  players from outside the school), list it anyway, with its website and the usual information,
+  say in the blurb that it's the school's own orchestra and only its students can join, and leave
+  out the audition. The other rules still apply: dated proof of this season on its own pages, a pin.
+  The same goes when its pages describe only a college class and don't say whether outside
+  players can join (Milai approved, 2026-12-29: MiraCosta). (First cases: Claremont Concert
+  Orchestra, UC Irvine Symphony Orchestra, MiraCosta College Symphony Orchestra.)
 
 **Loading merged listings into the live database** (never the seed — it wipes Saved lists):
 1. `node scripts/new-orgs-sql.mjs > new-orgs.sql` — inserts every listing in `data.json`

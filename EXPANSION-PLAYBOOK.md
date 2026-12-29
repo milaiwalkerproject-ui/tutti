@@ -242,7 +242,9 @@ process now:
    - City/county arts council program lists; school-district music/VAPA pages
      (they name the feeder youth ensembles).
    - University and conservatory community/prep divisions (the Colburn
-     pattern) and collegiate orchestras that admit community players.
+     pattern) and collegiate orchestras that admit community players. A college orchestra
+     only for its own students is listed too, as the school's own orchestra, with no
+     audition information (Milai, 2026-12-29; `CURATION.md` → standing calls).
    - The metro's professional orchestras (parents also find auditions and
      concerts through Tutti; LA lists both types).
    - Plain search sweeps: "<metro> youth orchestra", "youth symphony",
