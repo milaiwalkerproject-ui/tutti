@@ -1,5 +1,5 @@
 {
-  "version": "3.4.1",
+  "version": "3.4.2",
   "metro": "West Coast",
   "generatedAt": "2026-12-30",
   "organizations": [
@@ -3121,7 +3121,7 @@
         "status": "verified",
         "value": "2026–27 performance season; tuition and registration due July 31, 2026",
         "source": "https://www.civicyouthorchestra.org/tuition-and-registration",
-        "asOf": "2026-07-06"
+        "asOf": "2026-12-30"
       },
       "ages": [
         5,
@@ -3137,7 +3137,7 @@
         "status": "verified",
         "value": "Saturdays 9:00 AM–noon (Prelude 9–11 AM) at Classical Academy High School — PLC, 130 Woodward Avenue, Escondido",
         "source": "https://www.civicyouthorchestra.org/tuition-and-registration",
-        "asOf": "2026-07-06"
+        "asOf": "2026-12-30"
       },
       "commitment": {
         "status": "verified",
@@ -3152,7 +3152,7 @@
         "status": "verified",
         "value": "$725–$975 per season by ensemble (Prelude $725; Symphony Orchestra $975); $85 registration fee included; due July 31, 2026",
         "source": "https://www.civicyouthorchestra.org/tuition-and-registration",
-        "asOf": "2026-07-06"
+        "asOf": "2026-12-30"
       },
       "goodFit": "Good fit for North County families who want affordable Saturday-morning training with room to grow into a full symphony.",
       "reviews": null,
@@ -3228,18 +3228,17 @@
           "instruments": "All orchestral instruments — placement across all seven ensembles",
           "window": {
             "status": "verified",
-            "value": "July 18, 2026 is the last audition for the 2026–27 season",
-            "source": "https://www.civicyouthorchestra.org/",
-            "asOf": "2026-07-06"
+            "value": "For the 2027–28 season: Saturday, May 8 and Saturday, May 15, 2027, plus a Saturday in July (date to be announced)",
+            "source": "https://www.civicyouthorchestra.org/audition-information",
+            "asOf": "2026-12-30"
           },
-          "status": "open",
-          "closesOn": "2026-07-18",
+          "status": "upcoming",
           "ages": [
             5,
             22
           ],
-          "note": "Open to new students and current students moving up; placement determined by audition in spring and summer.",
-          "source": "https://www.civicyouthorchestra.org/"
+          "note": "For new students and current students moving up; live, by appointment, with a CYO conductor in Escondido. $25 audition fee. The online request form was being updated on December 30, 2026, so check back.",
+          "source": "https://www.civicyouthorchestra.org/audition-information"
         }
       ],
       "sources": [
@@ -3251,15 +3250,20 @@
         {
           "url": "https://www.civicyouthorchestra.org/tuition-and-registration",
           "label": "2026–27 Tuition & Registration (tuition table, deadlines)",
-          "retrievedAt": "2026-07-06"
+          "retrievedAt": "2026-12-30"
         },
         {
           "url": "https://www.civicyouthorchestra.org/our-ensembles",
           "label": "Our Ensembles (7 graded ensembles, requirements)",
           "retrievedAt": "2026-07-06"
+        },
+        {
+          "url": "https://www.civicyouthorchestra.org/audition-information",
+          "label": "Auditions (2027–28 dates and fee)",
+          "retrievedAt": "2026-12-30"
         }
       ],
-      "lastVerified": "2026-07-06",
+      "lastVerified": "2026-12-30",
       "listingStatus": "published",
       "provenanceType": "curated"
     },
@@ -5629,16 +5633,19 @@
           "level": "Advanced",
           "instruments": "Young Artist Competition: a chance to play with the orchestra",
           "window": {
-            "status": "unverified",
-            "source": "https://www.csusb.edu/music/ensembles/symphony-orchestra"
+            "status": "verified",
+            "value": "Applications are due Wednesday, February 3, 2027; auditions are Thursday, February 4, 2027, 6:00–8:00 PM for pre-college students",
+            "source": "https://www.csusb.edu/sites/default/files/upload/file/2026/Young%20Artist%20Competition%20Flyer_Form_1-2027%20WEB.pdf",
+            "asOf": "2026-12-30"
           },
-          "status": "upcoming",
+          "status": "open",
           "ages": [
             14,
             18
           ],
-          "note": "For ninth to twelfth graders who take private lessons. CSUSB music majors can enter too. Finalists perform with the orchestra.",
-          "source": "https://www.csusb.edu/music/ensembles/symphony-orchestra"
+          "note": "For ninth to twelfth graders who take private lessons (the form says ages 12–18). Play a concerto movement or another solo work with orchestra parts, 5 to 15 minutes. CSUSB music majors can enter too. Finalists get to play with the orchestra at its March 2027 concert. The web page still lists the dates as to be announced; they are on the application form.",
+          "source": "https://www.csusb.edu/sites/default/files/upload/file/2026/Young%20Artist%20Competition%20Flyer_Form_1-2027%20WEB.pdf",
+          "closesOn": "2027-02-03"
         }
       ],
       "sources": [
@@ -5676,6 +5683,11 @@
           "url": "https://www.csusb.edu/cege/open-university/open-university-fees",
           "label": "Open University fees (per unit)",
           "retrievedAt": "2026-12-16"
+        },
+        {
+          "url": "https://www.csusb.edu/sites/default/files/upload/file/2026/Young%20Artist%20Competition%20Flyer_Form_1-2027%20WEB.pdf",
+          "label": "Young Artist Competition 2026–27 flyer and application form (PDF: dates, ages, requirements)",
+          "retrievedAt": "2026-12-30"
         }
       ],
       "lastVerified": "2026-12-16",
@@ -5908,8 +5920,10 @@
         "status": "unverified"
       },
       "tuition": {
-        "status": "unverified",
-        "source": "https://www.powaysymphonyorchestra.org/musician-info"
+        "status": "verified",
+        "value": "$109 for the winter 2027 term (January 25 to March 15, seven Mondays), paid through Poway Adult School",
+        "source": "https://acrobat.adobe.com/id/urn:aaid:sc:US:ac9e42c7-a09a-4768-8cfb-6514cf1e17a7",
+        "asOf": "2026-12-30"
       },
       "goodFit": "Good fit if you're an adult player, especially on strings, at a medium to advanced level, or a family looking for a full orchestra concert in inland North County.",
       "reviews": null,
@@ -6008,6 +6022,11 @@
           "url": "https://www.powaysymphonyorchestra.org/contact-us",
           "label": "Contact (email only)",
           "retrievedAt": "2026-12-16"
+        },
+        {
+          "url": "https://acrobat.adobe.com/id/urn:aaid:sc:US:ac9e42c7-a09a-4768-8cfb-6514cf1e17a7",
+          "label": "Poway Adult School Winter 2027 catalog, page 45 (orchestra class: fee and dates)",
+          "retrievedAt": "2026-12-30"
         }
       ],
       "lastVerified": "2026-12-16",
