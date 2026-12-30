@@ -9455,7 +9455,7 @@
       "metro": "Greater Los Angeles",
       "website": "https://colleges.claremont.edu/jointmusicprogram/orchestras/about/",
       "applyUrl": null,
-      "blurb": "The orchestra of the Joint Music Program of Claremont McKenna, Harvey Mudd, Pitzer and Scripps Colleges, founded in 1977 and led by Professor David Cubek. It's the colleges' own orchestra for their students, music majors and many others, in what its page calls a friendly, non-competitive setting. Its About page says community members and professional musicians from the Los Angeles area also take part, but no page says how players from outside the colleges can join, and none gives a minimum age, so ask the director. In 2026–27 it plays Liszt's Totentanz and other works on March 6–7, 2027 and Mozart's Requiem with several choirs on May 1–2, 2027, at Garrison Theater, Scripps College. Its pages don't give ticket prices.",
+      "blurb": "The orchestra of the Joint Music Program of Claremont McKenna, Harvey Mudd, Pitzer and Scripps Colleges, founded in 1977 and led by Professor David Cubek. It's the colleges' own orchestra for their students, music majors and many others, in what its page calls a friendly, non-competitive setting. Its About page says community members and professional musicians from the Los Angeles area also take part, but no page says how players from outside the colleges can join, and none gives a minimum age, so ask the director. In 2026–27 it plays Liszt's Totentanz and other works on March 6–7, 2027 and Mozart's Requiem with several choirs on May 1–2, 2027, at Garrison Theater, Scripps College. Check their site for ticket prices.",
       "season": {
         "status": "verified",
         "value": "2026–27 season",
@@ -9492,7 +9492,7 @@
             18,
             99
           ],
-          "desc": "One orchestra for students of the four colleges, music majors and others, with sectionals led by coaches; its About page says community members and professional musicians from the Los Angeles area also take part. New members audition. Its pages give no minimum age."
+          "desc": "One orchestra for students of the four colleges, music majors and others, with varying degrees of musical expertise and sectionals led by coaches; its About page says community members and professional musicians from the Los Angeles area also take part. New members audition. Its pages give no minimum age."
         }
       ],
       "performances": [
@@ -9591,7 +9591,7 @@
             18,
             99
           ],
-          "desc": "The college's symphony orchestra class (MUS 170A), conducted by Prof. Branden Muresan. Its pages give no minimum age and don't say whether people who aren't MiraCosta students can join."
+          "desc": "The college's symphony orchestra class (MUS 170A), conducted by Prof. Branden Muresan. Players audition by the first week of classes or by appointment. Its pages give no minimum age and don't say whether people who aren't MiraCosta students can join."
         }
       ],
       "performances": [],
@@ -9605,6 +9605,11 @@
         {
           "url": "https://www.miracosta.edu/academics/degree-and-certificate-programs/creative-and-applied-arts/music/music-performances/orchestra.html",
           "label": "Orchestra (two videos, the newest titled 2019; no dates, rehearsals or who can join)",
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://miracosta.edu/office-of-the-president/public-information-office/miracosta-college-locations-maps.html",
+          "label": "MiraCosta College locations and maps (the 430-seat Concert Hall is at the Oceanside Campus)",
           "retrievedAt": "2026-12-30"
         }
       ],
