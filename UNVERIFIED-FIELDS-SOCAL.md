@@ -755,3 +755,61 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 **Milai's reply (2026-12-29, in the run's chat).** A school's own orchestra, one that doesn't audition players from outside the school, is listed as the school's orchestra, with its website and info but no audition info. That is now a standing call in `CURATION.md`, and rows 27 (Claremont Concert Orchestra) and 65 (UC Irvine) are back to `next` for the next run. Asked her whether MiraCosta (row 63), whose pages describe only a college class, should be listed the same way. Still open from her reply: whether ages would read better as school levels than as numbers, and whether "Ok" (on the Peninsula Symphony deadline) means "publish". She also asked for a suggestion on the Cloudflare branch builds.
 
 **Milai's second reply (2026-12-29).** "Change it to 18 and up": cards now say "18 and up" (or "14 and up") wherever a range ends at 99, the data's "no upper limit"; the data and the Player age filter are unchanged. "Approved": MiraCosta (row 63) is listed as the college's own orchestra too, so it is back to `next`, and the standing call in `CURATION.md` names it. Cloudflare: she will untick the branch builds later. "Ok and publish": all 22 drafts in pull request #7 (the runs of 2026-12-18 to 2026-12-29) published, merged and loaded into the live database.
+
+### 2026-12-30 — 4 drafted, 0 on hold
+
+**Claremont Concert Orchestra** (`claremont-concert-orchestra`), **MiraCosta College Symphony Orchestra** (`miracosta-so`), **UC Irvine Symphony Orchestra** (`uci-so`) and **Cal State Fullerton Symphony Orchestra** (`csuf-so`). The first three are the rows Milai cleared on 2026-12-29 to list as a school's own orchestra, with no audition info; Cal State Fullerton is the next row in line, and its pages describe a college class, like MiraCosta's. All four show this season on their own pages. `lastVerified` and every `asOf`: 2026-12-30. Six of the pages they rest on came back as saved copies (Claremont's events page, December 29; MiraCosta's auditions page, December 29; UC Irvine's February 10 concert page, December 28; Cal State Fullerton's ensembles page, November 7; two undated UC Irvine pages); their source lines say so.
+
+**The second check.** A separate Claude compared 33 facts with 13 saved pages: 30 matched, 2 were overstated and 1 wasn't on any saved page, and all three were changed. A second look at the new wording (16 facts on the two changed cards, with one more page): 16 of 16 matched.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `claremont-concert-orchestra` | Description | "Its pages don't give ticket prices." | "Check their site for ticket prices.": its rehearsals page says prices are on a CCO Concerts page, which wasn't read |
+| `miracosta-so` | Group | no word about an audition | "Players audition by the first week of classes or by appointment." |
+| `miracosta-so` | Area ("Oceanside") | on no saved page | now rests on the college's [locations page](https://miracosta.edu/office-of-the-president/public-information-office/miracosta-college-locations-maps.html): its 430-seat Concert Hall is at the Oceanside Campus |
+
+- Side note acted on: Claremont's group line now quotes its page's "varying degrees of musical expertise", next to the "Advanced" label.
+- Side notes left as they are: Claremont's spring 2027 auditions (students email Prof. Cubek) and UC Irvine's fall audition days stay off the cards, as Milai asked for these rows (see judgment call 1); UC Irvine's spring 2027 concert page has ticket prices ($10 to $21) but no date, so it isn't on the card; MiraCosta's auditions page still calls August 12, 2026 its "next" open audition.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `claremont-concert-orchestra` | Scripps College, Claremont: it rehearses (usually Mondays) and plays at Garrison Theater, Scripps College Performing Arts Center, 241 East 10th Street, on that campus. | An archived copy (October 6, 2021) of Wikipedia's Scripps College article (34.103528, -117.710667). Two searches found no Mapcarta page for the theater (a MapQuest page came up; map services aren't used), and Wikiwand's copy of the article gave no coordinates. |
+| `miracosta-so` | MiraCosta College's Oceanside Campus, where its Concert Hall (OC2406) is and where it rehearses on Wednesdays. | Wikipedia's MiraCosta College article (33.19000, -117.30222), the college's own point. Two searches found no Mapcarta page. |
+| `uci-so` | UC Irvine, where it rehearses (MM 220A, the orchestra room) and plays its Symphony Express series (Winifred Smith Hall). | A full copy of Wikipedia's UC Irvine article at wiki.riteme.site (33.64556, -117.84250): the campus's point, not the music building's. Four searches found no Mapcarta page for the arts buildings; two Wikiwand copies and a copy of the Claire Trevor School of the Arts article gave no coordinates. |
+| `csuf-so` | Cal State Fullerton. None of its pages read today gives a rehearsal place or street address. | A full copy of Wikipedia's Cal State Fullerton article at wiki.neonvagabond.xyz (33.88056, -117.88528). |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **UC Irvine: audition info left off, as Milai asked on 2026-12-29, though its own page now says community members can audition.** Her call came when the only page found opened the department's ensembles to UCI students. Today [the orchestra's own page](https://www.arts.uci.edu/music/ensembles/symphony-orchestra) (2026–27) says auditions "are also open to faculty, staff, and community members"; UCI students are 95% of its 65–70 players. The description says so, but the card has no audition section. Its fall 2026 auditions were September 22 (strings) and September 23 (winds, brass, percussion, harp and piano), by appointment, during Welcome Week. Question for Milai: add the audition? It would show "Closed for this round" until next fall's dates are posted.
+2. **Claremont: listed as the colleges' own orchestra, but without "only its students can join".** The standing call says to write that, but [its About page](https://colleges.claremont.edu/jointmusicprogram/orchestras/about/) says community members and professional musicians from the Los Angeles area also take part. No page says how they join, so the card says that and to ask the director.
+3. **Cal State Fullerton written up as the university's own orchestra** (the MiraCosta call): [its ensembles page](https://www.fullerton.edu/arts/music/students/ensembles/index.html) says string music majors must audition and register for MUS 406A and "Others may audition", without saying whether people from outside the university can. Its card is thin: no rehearsals, concerts or prices on the pages read.
+4. **All four typed collegiate, ages 18–99,** each card saying no page gives a minimum age.
+5. **Level "Advanced" on all four,** Tutti's label for auditioned college orchestras. Claremont's page also says it serves students "with varying degrees of musical expertise" in a friendly, non-competitive setting; its group line says so.
+6. **Instruments left empty on Claremont, MiraCosta and Cal State Fullerton:** their pages read today don't name the sections (the same open question as before). UC Irvine's page names strings, winds, brass, percussion, harp and piano.
+7. **No concerts on the MiraCosta and Cal State Fullerton cards:** none dated on their own pages. Their season rows say "Fall 2026", from their August 2026 audition dates.
+8. **Claremont's ticket prices say "Check their site":** its events page lists none, and its CCO Concerts page wasn't read.
+
+**Where pages are old or disagree**
+
+- **Claremont's** About page was last changed March 7, 2026 and its rehearsals page March 9, 2026 (it says "typically" Mondays); its audition page August 11, 2026.
+- **MiraCosta's** orchestra page has only two videos, the newest titled 2019; its auditions page still calls August 12, 2026 the "next" open audition.
+- **UC Irvine's** spring 2027 concert page shows "Date & Time" placeholders. Its department ensembles page (an undated saved copy) reads like a choir page: it opens the department's ensembles to all UCI students by audition and names Dr. Stephen Tucker.
+- **Cal State Fullerton's** orchestra audition page is gone (it shows "Page Not Found", last published April 14, 2026) and its facilities page is an empty template (May 8, 2026). Its ensembles page (last published August 31, 2026) has one jazz audition date with the year 2025 among 2026 dates.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Claremont Concert Orchestra** — commitment; tuition or class fees; financial aid; ticket prices; instruments.
+- **MiraCosta College Symphony Orchestra** — commitment; tuition or class fees; financial aid; instruments. Not posted yet: concert dates.
+- **UC Irvine Symphony Orchestra** — what community members pay; financial aid. Not posted yet: the spring 2027 concert date and the quarterly Irvine Barclay Theatre concerts.
+- **Cal State Fullerton Symphony Orchestra** — rehearsals; commitment; tuition or class fees; financial aid; instruments. Not posted yet (on the pages read): concert dates.
+
+**Checked, not written up** (four write-ups is the day's limit; all four are playing this year and stay `next`)
+
+- **Irvine Valley College orchestra** (row 68): [its music auditions page](https://www.ivc.edu/dept/music/auditions) (© 2026) gives Symphony Orchestra auditions on Tuesday, August 11, 2026; [its instrumental music page](https://www.ivc.edu/dept/music/instrumental) says members come from college-aged students and community members of all ages and experiences, with three years of ensemble experience. No concert dates, rehearsal times or address on either page.
+- **Pomona College Orchestra** (row 69): [its 2026–27 dates](https://www.pomona.edu/orchestra/years-dates-and-repertoire) (changed October 13, 2026): free concerts at Bridges Hall of Music, 150 East 4th Street, with February 26 and 28 and April 16 and 18, 2027 still to come. [Its auditions page](https://www.pomona.edu/orchestra/auditions) (changed July 9, 2026): auditions September 5–6, 2026, sign-up sheets in the Thatcher Music Building; it doesn't say whether non-students can join.
+- **UC Riverside orchestra** (row 70): [winter concerts](https://events.ucr.edu/event/winter-ucr-orchestra-2027) January 30, 2027 (8 PM) and January 31 (3 PM) at the University Theatre, $10 ($8 students and seniors, $6 children), director Ruth Charloff. Who can join not checked yet.
+- **CSU Bakersfield orchestra** (row 71): [its orchestra auditions page](https://www.csub.edu/music/orchestra-auditions.shtml) (undated): fall 2026 chair placement auditions for the BC/CSUB Orchestra on Monday, August 24; rehearsals on Mondays at CSUB (Music Building Room 128) and Wednesdays at Bakersfield College (Music Building Band Room), 7:00–8:45 PM. Who can join not stated.
+
+**How the run went.** 58 web look-ups of the 85 allowed (29 searches, 29 pages); no permission card came up. One redirect wasn't followed (MiraCosta's old performances page sends readers to the music department's home page). The pins took 21 of the look-ups: no Mapcarta page came up for any of the four campuses, and four Wikipedia copies had no coordinates. Cal State Fullerton's facilities page and its old audition page had nothing. The live database was healthy, with every migration applied (268 published listings, matching `data.json`). Next in line: Irvine Valley College, Pomona College, UC Riverside and CSU Bakersfield (rows 68–71), then the San Gabriel Valley Symphony and New City Sinfonia (rows 72–73).

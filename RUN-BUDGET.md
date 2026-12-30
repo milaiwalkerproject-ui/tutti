@@ -40,3 +40,4 @@ four weeks.
 |---|---|---|---|---|---|
 | 2026-12-28 | full (before this file) | 40 | 8 | 1 | |
 | 2026-12-29 | full (before this file) | 42, plus 2 after Milai's reply | 8 | 2 | Milai published 22 listings |
+| 2026-12-30 | full | 58 | 8 | 4 | no step-down: both earlier weekdays have a row |
