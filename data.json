@@ -9446,6 +9446,344 @@
       "provenanceType": "curated"
     },
     {
+      "id": "claremont-concert-orchestra",
+      "name": "Claremont Concert Orchestra",
+      "type": "collegiate",
+      "lat": 34.1035,
+      "lng": -117.7107,
+      "area": "Claremont (Scripps College)",
+      "metro": "Greater Los Angeles",
+      "website": "https://colleges.claremont.edu/jointmusicprogram/orchestras/about/",
+      "applyUrl": null,
+      "blurb": "The orchestra of the Joint Music Program of Claremont McKenna, Harvey Mudd, Pitzer and Scripps Colleges, founded in 1977 and led by Professor David Cubek. It's the colleges' own orchestra for their students, music majors and many others, in what its page calls a friendly, non-competitive setting. Its About page says community members and professional musicians from the Los Angeles area also take part, but no page says how players from outside the colleges can join, and none gives a minimum age, so ask the director. In 2026–27 it plays Liszt's Totentanz and other works on March 6–7, 2027 and Mozart's Requiem with several choirs on May 1–2, 2027, at Garrison Theater, Scripps College. Its pages don't give ticket prices.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season",
+        "source": "https://colleges.claremont.edu/jointmusicprogram/auditions/orchestra-auditions/",
+        "asOf": "2026-12-30"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "verified",
+        "value": "Usually Mondays, 6:45–9:30 PM with a break, at Garrison Theater, Scripps College Performing Arts Center. Some sectionals and special rehearsals are at other times (for example Wednesdays, 6:45–9:30 PM); the exact schedule is handed out at the first rehearsal",
+        "source": "https://colleges.claremont.edu/jointmusicprogram/orchestras/rehearsals-sectionals/",
+        "asOf": "2026-12-30"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if your player is heading to Claremont McKenna, Harvey Mudd, Pitzer or Scripps and wants to keep playing in a full orchestra whatever their major, or if you'd like to take a young player to hear a college orchestra in Claremont.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Claremont Concert Orchestra",
+          "level": "Advanced",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "One orchestra for students of the four colleges, music majors and others, with sectionals led by coaches; its About page says community members and professional musicians from the Los Angeles area also take part. New members audition. Its pages give no minimum age."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-03-06",
+          "title": "Liszt: Totentanz and other works",
+          "venue": "Garrison Theater, Scripps College, 241 East 10th Street, Claremont",
+          "program": "Liszt's Totentanz and other works, with guest pianist Alyssa Snow (Scripps '29). 7:30 PM. Repeats Sun Mar 7 at 2:00 PM.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://colleges.claremont.edu/jointmusicprogram/events/"
+        },
+        {
+          "date": "2027-05-01",
+          "title": "W. A. Mozart: Requiem",
+          "venue": "Garrison Theater, Scripps College, 241 East 10th Street, Claremont",
+          "program": "Mozart's Requiem and John Towers' Made in America, with the Claremont Concert Choir and Treble Singers, the Chaffey College Chamber Choir, the Whittier College Choir and four guest soloists, conducted by David Cubek. 7:30 PM. Repeats Sun May 2 at 2:00 PM.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://colleges.claremont.edu/jointmusicprogram/events/"
+        }
+      ],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://colleges.claremont.edu/jointmusicprogram/orchestras/about/",
+          "label": "Claremont Concert Orchestra: About (founded 1977; students of the four colleges, with community members and professional musicians from the Los Angeles area; last modified March 7, 2026)",
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://colleges.claremont.edu/jointmusicprogram/auditions/orchestra-auditions/",
+          "label": "Orchestra Auditions (2026–27 repertoire; fall 2026 and spring 2027 auditions for students; last modified August 11, 2026)",
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://colleges.claremont.edu/jointmusicprogram/events/",
+          "label": "Joint Music Program events from February 26, 2027 (orchestra concerts March 6–7 and May 1–2, 2027 at Garrison Theater; no prices; read as a copy saved December 29, 2026)",
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://colleges.claremont.edu/jointmusicprogram/orchestras/rehearsals-sectionals/",
+          "label": "Rehearsals & Sectionals (usually Mondays, 6:45–9:30 PM, at Garrison Theater; last modified March 9, 2026)",
+          "retrievedAt": "2026-12-30"
+        }
+      ],
+      "lastVerified": "2026-12-30",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "miracosta-so",
+      "name": "MiraCosta College Symphony Orchestra",
+      "type": "collegiate",
+      "lat": 33.19,
+      "lng": -117.3022,
+      "area": "Oceanside (MiraCosta College)",
+      "metro": "San Diego County",
+      "website": "https://www.miracosta.edu/academics/degree-and-certificate-programs/creative-and-applied-arts/music/music-performances/orchestra.html",
+      "applyUrl": null,
+      "blurb": "MiraCosta College's own orchestra, which runs as a college class (Symphony Orchestra, MUS 170A), conducted by Prof. Branden Muresan. Its pages describe it only as a class: they don't say whether players who aren't MiraCosta students can join, and they give no minimum age. The pages read for this listing give no concert dates or ticket prices, so check their site for this year's concerts.",
+      "season": {
+        "status": "verified",
+        "value": "Fall 2026 (the music department's open auditions were on August 12, 2026)",
+        "source": "https://miracosta.edu/academics/degree-and-certificate-programs/creative-and-applied-arts/music/auditions.html",
+        "asOf": "2026-12-30"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "verified",
+        "value": "Wednesdays, 6:30–9:35 PM, in the Concert Hall (room OC2406) at MiraCosta College",
+        "source": "https://miracosta.edu/academics/degree-and-certificate-programs/creative-and-applied-arts/music/auditions.html",
+        "asOf": "2026-12-30"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if you're a MiraCosta student, or planning to enroll, who plays an orchestral instrument and wants a Wednesday-evening symphony orchestra in Oceanside.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "MiraCosta College Symphony Orchestra",
+          "level": "Advanced",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "The college's symphony orchestra class (MUS 170A), conducted by Prof. Branden Muresan. Its pages give no minimum age and don't say whether people who aren't MiraCosta students can join."
+        }
+      ],
+      "performances": [],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://miracosta.edu/academics/degree-and-certificate-programs/creative-and-applied-arts/music/auditions.html",
+          "label": "Music auditions (open auditions August 12, 2026; Symphony Orchestra, MUS 170A, Wednesdays 6:30–9:35 PM in the Concert Hall; read as a copy saved December 29, 2026)",
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://www.miracosta.edu/academics/degree-and-certificate-programs/creative-and-applied-arts/music/music-performances/orchestra.html",
+          "label": "Orchestra (two videos, the newest titled 2019; no dates, rehearsals or who can join)",
+          "retrievedAt": "2026-12-30"
+        }
+      ],
+      "lastVerified": "2026-12-30",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "uci-so",
+      "name": "UC Irvine Symphony Orchestra",
+      "type": "collegiate",
+      "lat": 33.6456,
+      "lng": -117.8425,
+      "area": "Irvine (UC Irvine)",
+      "metro": "Orange County",
+      "website": "https://www.arts.uci.edu/music/ensembles/symphony-orchestra",
+      "applyUrl": null,
+      "blurb": "UC Irvine's orchestra, founded in 1966 and led by Dr. Geoffrey Pope, its Director of Orchestral Studies. It typically has 65–70 musicians, about half of them music majors, and UCI students make up 95% of its members. Its page says auditions are also open to faculty, staff and community members, but it gives no minimum age and doesn't say what community members pay, so ask the orchestra. It plays 7–9 concerts a year: quarterly concerts at the Irvine Barclay Theatre and the Symphony Express series at Winifred Smith Hall. The next one listed is a free Symphony Express concert on February 10, 2027; its spring 2027 concert page gives no date yet.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season",
+        "source": "https://www.arts.uci.edu/music/ensembles/symphony-orchestra",
+        "asOf": "2026-12-30"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion",
+        "Harp"
+      ],
+      "rehearsal": {
+        "status": "verified",
+        "value": "Tuesdays and Thursdays, 7:00–10:00 PM, in MM 220A, the orchestra room; rehearsals start promptly at 7:00 PM, so arrive 10 minutes early",
+        "source": "https://www.arts.uci.edu/music/ensembles/symphony-orchestra",
+        "asOf": "2026-12-30"
+      },
+      "commitment": {
+        "status": "verified",
+        "value": "By audition. Attendance and preparation are mandatory for performances, and it gives 7–9 concerts each academic year",
+        "source": "https://www.arts.uci.edu/music/ensembles/symphony-orchestra",
+        "asOf": "2026-12-30"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if you're an advanced player studying at UC Irvine, or an experienced adult player in Orange County who wants to ask about auditioning for a university orchestra.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "UCI Symphony Orchestra",
+          "level": "Advanced",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "A university orchestra of 65–70 players, open to advanced performers by audition: mostly UCI students, and its page says auditions are also open to faculty, staff and community members. Its pages give no minimum age."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-02-10",
+          "title": "UCI Symphony Orchestra Express",
+          "venue": "Winifred Smith Hall, UC Irvine",
+          "program": "An hour-long program curated and conducted by Geoffrey Pope. 8:00 PM, with a panel lecture at 7:30 PM.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.arts.uci.edu/events/uci-symphony-orchestra-express-winter-2027",
+            "asOf": "2026-12-30"
+          },
+          "source": "https://www.arts.uci.edu/events/uci-symphony-orchestra-express-winter-2027"
+        }
+      ],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://www.arts.uci.edu/music/ensembles/symphony-orchestra",
+          "label": "UCI Symphony (2026–27 season; who can join, community members included; Tuesday and Thursday rehearsals; where it plays; founded 1966)",
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://www.arts.uci.edu/events/uci-symphony-orchestra-express-winter-2027",
+          "label": "UCI Symphony Orchestra Express, February 10, 2027, 8:00 PM at Winifred Smith Hall, free (read as a copy saved December 28, 2026)",
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://www.arts.uci.edu/events/uci-symphony-orchestra-spring-2027",
+          "label": "UCI Symphony Orchestra spring 2027 concert (no date yet; tickets $10 to $21; read as a saved copy)",
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://music.arts.uci.edu/performance-opportunities",
+          "label": "Music department ensembles (open to all UCI students by audition; read as an undated saved copy)",
+          "retrievedAt": "2026-12-30"
+        }
+      ],
+      "lastVerified": "2026-12-30",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "csuf-so",
+      "name": "Cal State Fullerton Symphony Orchestra",
+      "type": "collegiate",
+      "lat": 33.8806,
+      "lng": -117.8853,
+      "area": "Fullerton (Cal State Fullerton)",
+      "metro": "Orange County",
+      "website": "https://www.fullerton.edu/arts/music/students/ensembles/index.html",
+      "applyUrl": null,
+      "blurb": "Cal State Fullerton's own symphony orchestra, which its School of Music's ensembles page calls the CSUF Symphony Orchestra, the class MUS 406A. String music majors must audition and register for it, and the page says others may audition too, but it doesn't say whether players from outside the university can join, and it gives no minimum age. None of the pages read for this listing give rehearsal times, a rehearsal place, concert dates or ticket prices, so check their site.",
+      "season": {
+        "status": "verified",
+        "value": "Fall 2026 semester (its orchestra auditions, by video, were due August 16, 2026)",
+        "source": "https://www.fullerton.edu/arts/music/students/ensembles/index.html",
+        "asOf": "2026-12-30"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if you're a Cal State Fullerton student, or heading there, who plays an orchestral instrument and wants a university symphony orchestra.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "CSUF Symphony Orchestra",
+          "level": "Advanced",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "The university's symphony orchestra class (MUS 406A). String music majors must take part; its page says others may audition. Its pages give no minimum age."
+        }
+      ],
+      "performances": [],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://www.fullerton.edu/arts/music/students/ensembles/index.html",
+          "label": "School of Music ensembles (CSUF Symphony Orchestra, MUS 406A: fall 2026 video auditions due August 16, 2026; last published August 31, 2026; read as a copy saved November 7, 2026)",
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://www.fullerton.edu/arts/music/students/ensembles/auditions/orchestra.php",
+          "label": "Orchestra placement auditions page (gone: it now shows 'Page Not Found')",
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://www.fullerton.edu/arts/music/about-us/facilities.html",
+          "label": "School of Music facilities (an empty page, last published May 8, 2026)",
+          "retrievedAt": "2026-12-30"
+        }
+      ],
+      "lastVerified": "2026-12-30",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
       "id": "bay-phil-youth-orchestra",
       "name": "Bay Philharmonic Youth Orchestra",
       "type": "youth",
