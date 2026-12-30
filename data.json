@@ -1,5 +1,5 @@
 {
-  "version": "3.4.0",
+  "version": "3.4.1",
   "metro": "West Coast",
   "generatedAt": "2026-12-30",
   "organizations": [
@@ -505,8 +505,10 @@
       "applyUrl": "https://www.glendaleyouthorchestra.com/auditions",
       "blurb": "An advanced, audition-based youth orchestra founded in 1989, performing three concerts each season at the Alex Theatre, with a members' concerto competition.",
       "season": {
-        "status": "unverified",
-        "source": "https://www.glendaleyouthorchestra.com/auditions"
+        "status": "verified",
+        "value": "2026–27 (38th season)",
+        "source": "https://www.glendaleyouthorchestra.com/concerts",
+        "asOf": "2026-12-30"
       },
       "ages": [
         12,
@@ -519,7 +521,10 @@
         "Percussion"
       ],
       "rehearsal": {
-        "status": "unverified"
+        "status": "verified",
+        "value": "Sundays 2:30–5:30 PM (its site doesn't say where)",
+        "source": "https://www.glendaleyouthorchestra.com/auditions",
+        "asOf": "2026-12-30"
       },
       "commitment": {
         "status": "unverified"
@@ -528,13 +533,13 @@
         "status": "verified",
         "value": true,
         "source": "https://www.glendaleyouthorchestra.com/auditions",
-        "asOf": "2026-06-22"
+        "asOf": "2026-12-30"
       },
       "tuition": {
         "status": "verified",
-        "value": "$875 per year (includes 5 concert tickets per concert)",
+        "value": "$900 per year, including 5 tickets for each concert; prorated if you join mid-season (6% fee if you pay online)",
         "source": "https://www.glendaleyouthorchestra.com/auditions",
-        "asOf": "2026-06-22"
+        "asOf": "2026-12-30"
       },
       "goodFit": "Good fit for an advanced Glendale-area player who wants symphonic repertoire and a concerto-competition opportunity.",
       "reviews": null,
@@ -549,20 +554,44 @@
           "desc": "Single full orchestra; classical, film, and world music."
         }
       ],
-      "performances": [],
+      "performances": [
+        {
+          "date": "2027-03-07",
+          "title": "Tchaikovsky Symphony No. 5",
+          "venue": "Alex Theatre, Glendale",
+          "program": "Tchaikovsky Symphony No. 5; its site also lists \"2027 Concert Winner(s)\". Sunday, 6:00 PM.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://www.glendaleyouthorchestra.com/concerts"
+        },
+        {
+          "date": "2027-05-16",
+          "title": "Starring the Orchestra: Music Hollywood Loves",
+          "venue": "Alex Theatre, Glendale",
+          "program": "Includes Poulenc's Double Piano Concerto with guest artists. Sunday, 6:00 PM.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://www.glendaleyouthorchestra.com/concerts"
+        }
+      ],
       "auditions": [
         {
           "level": "Advanced",
           "instruments": "All orchestral instruments",
           "window": {
-            "status": "unverified"
+            "status": "verified",
+            "value": "The main audition day was November 14, 2026; its site says there are more chances during the season, with no dates given",
+            "source": "https://www.glendaleyouthorchestra.com/auditions",
+            "asOf": "2026-12-30"
           },
-          "status": "upcoming",
+          "status": "open",
           "ages": [
             12,
             23
           ],
-          "note": "By appointment, typically late August before the season. Two prepared excerpts + two scales; merit-based. Check the site for the current date.",
+          "note": "Scales, excerpts and sight-reading, about 10 minutes. $35 application fee. Players must also be in their school music program. The ages shown (12 to 23) are from June 2026; its site no longer gives an age range, so ask.",
           "source": "https://www.glendaleyouthorchestra.com/auditions"
         }
       ],
@@ -570,7 +599,12 @@
         {
           "url": "https://www.glendaleyouthorchestra.com/auditions",
           "label": "GYO — Auditions",
-          "retrievedAt": "2026-06-22"
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://www.glendaleyouthorchestra.com/concerts",
+          "label": "GYO — Concerts",
+          "retrievedAt": "2026-12-30"
         },
         {
           "url": "https://www.glendaleyouthorchestra.com",
@@ -578,7 +612,7 @@
           "retrievedAt": "2026-06-22"
         }
       ],
-      "lastVerified": "2026-06-22",
+      "lastVerified": "2026-12-30",
       "listingStatus": "published",
       "provenanceType": "curated"
     },
@@ -1198,16 +1232,16 @@
       "metro": "Greater Los Angeles",
       "website": "https://icyola.org/",
       "applyUrl": "https://icyola.org/join-our-orchestra/",
-      "blurb": "Tuition-free, no-audition orchestra of roughly 125 young musicians rooted in South Los Angeles, widely described as the largest majority-Black youth orchestra in the country. Players rehearse weekly alongside professional mentor-artists and close each season on the Walt Disney Concert Hall stage.",
+      "blurb": "Orchestra of roughly 125 young musicians rooted in South Los Angeles, widely described as the largest majority-Black youth orchestra in the country. Players rehearse weekly with professional conductors and educators and close each season on the Walt Disney Concert Hall stage.",
       "season": {
         "status": "verified",
-        "value": "2025–26 concert season (theme: 'I, Too, Sing America'; season finale July 12, 2026)",
-        "source": "https://icyola.org/2025-26-season/",
-        "asOf": "2026-07-06"
+        "value": "2026–27 concert season (season finale July 11, 2027)",
+        "source": "https://icyola.org/2026-27-season/",
+        "asOf": "2026-12-30"
       },
       "ages": [
         10,
-        25
+        99
       ],
       "instruments": [
         "Strings",
@@ -1222,18 +1256,16 @@
         "status": "verified",
         "value": "Weekly rehearsals; 12–15 concerts annually",
         "source": "https://icyola.org/our-orchestra/",
-        "asOf": "2026-07-06"
+        "asOf": "2026-12-30"
       },
       "financialAid": {
         "status": "unverified"
       },
       "tuition": {
-        "status": "verified",
-        "value": "Free — no tuition, no auditions, no competition for seats",
-        "source": "https://icyola.org/join-our-orchestra/",
-        "asOf": "2026-07-06"
+        "status": "unverified",
+        "source": "https://icyola.org/join-our-orchestra/"
       },
-      "goodFit": "Good fit if you want a tuition-free, no-audition orchestra where beginners and advanced players grow side by side with professional mentors.",
+      "goodFit": "Good fit for a player with at least three years on their instrument and an intermediate level who wants to play a full season of concerts. Beginners aged 7 to 13 can look at the separate ICYOLA Academy.",
       "reviews": null,
       "ensembles": [
         {
@@ -1241,39 +1273,77 @@
           "level": "Intermediate",
           "ages": [
             10,
-            25
+            99
           ],
-          "desc": "Single mixed-level orchestra of approximately 125 members; advanced players mentor newer ones and professional mentor-artists rehearse and perform alongside students."
+          "desc": "Single orchestra of approximately 125 members aged 10 and up; weekly rehearsals are led by professional conductors and educators."
         }
       ],
       "performances": [
         {
-          "date": "2026-07-12",
-          "title": "18th Annual Season Finale Concert",
-          "venue": "Walt Disney Concert Hall",
-          "program": null,
+          "date": "2027-01-16",
+          "title": "Martin Luther King Jr. Day Concert",
+          "venue": "Skirball Cultural Center, Los Angeles",
+          "program": "Saturday, 7:00 PM.",
           "from": {
             "status": "unverified"
           },
-          "source": "https://icyola.org/2025-26-season/"
+          "source": "https://icyola.org/2026-27-season/"
+        },
+        {
+          "date": "2027-01-18",
+          "title": "Martin Luther King Jr. Day Concert",
+          "venue": "California African American Museum, Los Angeles",
+          "program": "Monday, 3:00 PM.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://icyola.org/2026-27-season/"
+        },
+        {
+          "date": "2027-02-07",
+          "title": "Black History Month Concert",
+          "venue": "Wilshire Ebell Theatre, Los Angeles",
+          "program": "Sunday, 4:00 PM.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://icyola.org/2026-27-season/"
+        },
+        {
+          "date": "2027-02-27",
+          "title": "Black History Month Concert",
+          "venue": "The Soraya, Northridge",
+          "program": "Saturday, 6:00 PM.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://icyola.org/2026-27-season/"
+        },
+        {
+          "date": "2027-07-11",
+          "title": "19th Annual Season Finale Concert",
+          "venue": "Walt Disney Concert Hall, Los Angeles",
+          "program": "Sunday, 3:00 PM.",
+          "from": {
+            "status": "unverified"
+          },
+          "source": "https://icyola.org/2026-27-season/"
         }
       ],
       "auditions": [
         {
-          "level": "Beginner",
-          "instruments": "All orchestral instruments — all skill levels welcome",
+          "level": "Intermediate",
+          "instruments": "All orchestral instruments",
           "window": {
-            "status": "verified",
-            "value": "Open enrollment — no audition; join any time via the interest form",
-            "source": "https://icyola.org/join-our-orchestra/",
-            "asOf": "2026-07-06"
+            "status": "unverified",
+            "source": "https://icyola.org/join-our-orchestra/"
           },
-          "status": "rolling",
+          "status": "open",
           "ages": [
             10,
-            25
+            99
           ],
-          "note": "No auditions — families submit an interest form and staff follow up; instruments can be provided if needed.",
+          "note": "For players with at least three years on their instrument and an intermediate level or above. Families send an interest form and staff follow up. Its site doesn't say now whether there is an audition or a fee, so ask.",
           "source": "https://icyola.org/join-our-orchestra/"
         }
       ],
@@ -1286,20 +1356,20 @@
         {
           "url": "https://icyola.org/join-our-orchestra/",
           "label": "Join Our Orchestra",
-          "retrievedAt": "2026-07-06"
+          "retrievedAt": "2026-12-30"
         },
         {
           "url": "https://icyola.org/our-orchestra/",
           "label": "Our Orchestra",
-          "retrievedAt": "2026-07-06"
+          "retrievedAt": "2026-12-30"
         },
         {
-          "url": "https://icyola.org/2025-26-season/",
-          "label": "2025–26 Concert Season",
-          "retrievedAt": "2026-07-06"
+          "url": "https://icyola.org/2026-27-season/",
+          "label": "2026–27 Concert Season",
+          "retrievedAt": "2026-12-30"
         }
       ],
-      "lastVerified": "2026-07-06",
+      "lastVerified": "2026-12-30",
       "listingStatus": "published",
       "provenanceType": "curated"
     },
@@ -1461,9 +1531,9 @@
       "blurb": "Santa Clarita's youth orchestra for nearly 40 years, with a beginner-to-advanced ensemble ladder and unusually adventurous programming that pairs classical repertoire with dancers, animators and cross-cultural works. Students can also join honors chamber music, a conducting program and travel opportunities.",
       "season": {
         "status": "verified",
-        "value": "Fall 2026 (semester-based; new members register by August 15, 2026)",
+        "value": "Spring 2027 (semester-based; new members register by February 14, 2027; rehearsals begin February 21)",
         "source": "https://www.scvyo.org/enroll-in-scvyo",
-        "asOf": "2026-07-06"
+        "asOf": "2026-12-30"
       },
       "ages": [
         8,
@@ -1477,24 +1547,24 @@
       ],
       "rehearsal": {
         "status": "verified",
-        "value": "Symphony Orchestra: Sundays 1:00–2:30 PM, Rancho Pico Jr. High School band room",
+        "value": "Symphony Orchestra: Sundays 1:00–2:30 PM, Rancho Pico Jr. High School band room. Spring rehearsals begin February 21, 2027",
         "source": "https://www.scvyo.org/orchestra",
-        "asOf": "2026-07-06"
+        "asOf": "2026-12-30"
       },
       "commitment": {
         "status": "verified",
         "value": "Semester-based enrollment; all students except continuing Prelude members re-audition each fall",
         "source": "https://www.scvyo.org/enroll-in-scvyo",
-        "asOf": "2026-07-06"
+        "asOf": "2026-12-30"
       },
       "financialAid": {
         "status": "unverified"
       },
       "tuition": {
         "status": "verified",
-        "value": "$420 per-semester ensemble fee (Symphony Orchestra, Spring 2026) plus $13 online processing fee; 10% sibling discount; payment plans available",
+        "value": "Spring 2027: $360 for Prelude, $420 for Symphony Orchestra or Novae Sinfonia, plus an online fee ($11 for Prelude, $13 for the others); 10% sibling discount; payment plans available",
         "source": "https://www.scvyo.org/payments/symphony-orchestra",
-        "asOf": "2026-07-06"
+        "asOf": "2026-12-30"
       },
       "goodFit": "Good fit if you want a friendly, community-minded orchestra in the Santa Clarita Valley that welcomes players from their first year through advanced repertoire.",
       "reviews": null,
@@ -1543,12 +1613,12 @@
           "instruments": "Strings, winds, brass, percussion, piano (Novae Sinfonia)",
           "window": {
             "status": "verified",
-            "value": "Live auditions July 25, 2026 (returning students) and August 15, 2026 (new students) at Rancho Pico Jr. High School; digital video auditions accepted in advance",
+            "value": "Live auditions January 24, 2027, or send a video at any time; new members register for spring by February 14, 2027",
             "source": "https://www.scvyo.org/enroll-in-scvyo",
-            "asOf": "2026-07-06"
+            "asOf": "2026-12-30"
           },
           "status": "open",
-          "closesOn": "2026-08-15",
+          "closesOn": "2027-02-14",
           "ages": [
             13,
             18
@@ -1561,12 +1631,12 @@
           "instruments": "Strings, winds, brass, percussion, piano (Symphony Orchestra)",
           "window": {
             "status": "verified",
-            "value": "Live auditions July 25, 2026 (returning students) and August 15, 2026 (new students) at Rancho Pico Jr. High School; digital video auditions accepted in advance",
+            "value": "Live auditions January 24, 2027, or send a video at any time; new members register for spring by February 14, 2027",
             "source": "https://www.scvyo.org/enroll-in-scvyo",
-            "asOf": "2026-07-06"
+            "asOf": "2026-12-30"
           },
           "status": "open",
-          "closesOn": "2026-08-15",
+          "closesOn": "2027-02-14",
           "ages": [
             10,
             16
@@ -1579,12 +1649,12 @@
           "instruments": "Strings, winds, brass, piano, percussion (Prelude Ensemble)",
           "window": {
             "status": "verified",
-            "value": "New students register for Fall 2026 by August 15, 2026",
+            "value": "Live auditions January 24, 2027, or send a video at any time; new members register for spring by February 14, 2027",
             "source": "https://www.scvyo.org/enroll-in-scvyo",
-            "asOf": "2026-07-06"
+            "asOf": "2026-12-30"
           },
           "status": "open",
-          "closesOn": "2026-08-15",
+          "closesOn": "2027-02-14",
           "ages": [
             8,
             13
@@ -1602,17 +1672,27 @@
         {
           "url": "https://www.scvyo.org/enroll-in-scvyo",
           "label": "Enroll in SCVYO (auditions)",
-          "retrievedAt": "2026-07-06"
+          "retrievedAt": "2026-12-30"
         },
         {
           "url": "https://www.scvyo.org/orchestra",
           "label": "Symphony Orchestra program page",
-          "retrievedAt": "2026-07-06"
+          "retrievedAt": "2026-12-30"
         },
         {
           "url": "https://www.scvyo.org/payments/symphony-orchestra",
           "label": "Symphony Orchestra fees",
-          "retrievedAt": "2026-07-06"
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://www.scvyo.org/payments/prelude",
+          "label": "Prelude Ensemble fees",
+          "retrievedAt": "2026-12-30"
+        },
+        {
+          "url": "https://www.scvyo.org/payments/novae-sinfonia",
+          "label": "Novae Sinfonia fees",
+          "retrievedAt": "2026-12-30"
         },
         {
           "url": "https://www.scvyo.org/about-scvyo",
@@ -1620,7 +1700,7 @@
           "retrievedAt": "2026-07-06"
         }
       ],
-      "lastVerified": "2026-07-06",
+      "lastVerified": "2026-12-30",
       "listingStatus": "published",
       "provenanceType": "curated"
     },
