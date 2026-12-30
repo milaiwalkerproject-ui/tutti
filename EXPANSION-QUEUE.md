@@ -113,6 +113,11 @@ they are playing.
 
 ## Stage 2 — the rest of California (saved `in_review`; each region launches on Milai's word)
 
+**Done in one go on 2026-12-29 (branch `listings/expand-200`, Milai's request).** Every row below was looked at then, and
+Oregon and Washington (Stage 3) were swept too: 208 new listings; Milai put the certain ones live on 2026-12-30 (197) and set 11 aside as `in_review`. `EXPANSION-200.md` has the list, the groups
+skipped with their reasons, and the ones written but held back. The rows below keep their old status words: check a name there
+before writing it up, so no group is listed twice.
+
 Region order — the most families first: San Francisco Bay Area → Central Coast → Sacramento Region →
 San Joaquin Valley → Coachella Valley → High Desert → North State. A region is ready to launch at
 roughly 15+ verified listings.
@@ -337,6 +342,5 @@ repeat those until the next yearly refresh. When a region's `next` rows run out,
 
 ## Stage 3 — Oregon and Washington
 
-Needs one shape change first, for Milai to approve: a **state** on each listing (schema,
-database, and the ", CA" the detail panel prints today), plus their regions. Not
-started.
+Swept on 2026-12-29 (see the note under Stage 2). Each listing now carries a **state**, and the regions exist. The database
+change (`20261229120000_state_and_west_coast_regions.sql`) is written and tested, and waits for Milai's yes.

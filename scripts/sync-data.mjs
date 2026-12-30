@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 // Tutti — one-command data sync. data.json is the only hand-edited copy of the
-// dataset; two generated copies must always match it byte-for-byte:
+// dataset; two generated copies must always match it:
 //
 //   1. supabase/seed.sql                          (built by scripts/generate-seed.mjs)
 //   2. the dataset embedded in tutti-orchestra-finder.html
-//      inside <script type="application/json" id="bootstrap-data">
+//      inside <script type="application/json" id="bootstrap-data"> (published listings only)
 //
 // Usage:
 //   node scripts/sync-data.mjs           validate data.json, rewrite both copies
@@ -196,6 +196,13 @@ function validate(value, schema, path, errors, rootSchema) {
   }
 }
 
+// Which state each region outside California is in. A region not named here is in
+// California. The database repeats this rule (20261229120000_state_and_west_coast_regions.sql).
+const STATE_OF_REGION = {
+  "Portland Area": "OR", "Willamette Valley": "OR", "Southern Oregon": "OR", "Central and Eastern Oregon": "OR", "Oregon Coast": "OR",
+  "Seattle Area": "WA", "South Sound": "WA", "Northwest Washington": "WA", "Olympic Peninsula": "WA", "Southwest Washington": "WA", "Central Washington": "WA", "Eastern Washington": "WA",
+};
+
 // Rules the schema itself cannot express. Shape errors are already recorded by
 // validate() at this point, so guard every access instead of assuming arrays.
 function extraChecks(data) {
@@ -211,6 +218,9 @@ function extraChecks(data) {
     const at = `organizations[${i}]`;
     if (seen.has(o.id)) errors.push(`${at}: duplicate org id "${o.id}"`);
     seen.add(o.id);
+    const wantState = STATE_OF_REGION[o.metro] ?? "CA";
+    if ((o.state ?? "CA") !== wantState)
+      errors.push(`${at} ("${o.id}"): region "${o.metro}" is in ${wantState}, but state says ${o.state ?? "CA (left out)"}`);
     ageOk(o.ages, `${at}.ages`);
     (Array.isArray(o.ensembles) ? o.ensembles : []).forEach((e, j) =>
       ageOk(e?.ages, `${at}.ensembles[${j}].ages`));
@@ -308,6 +318,11 @@ console.log(
   `✓ ${rel(DATA_PATH)} is valid (${data.organizations.length} organizations, ${published} published)`
 );
 
+// The page carries only what families may see. Drafts stay out of it: they would be
+// readable in the page's source, and hundreds of them would slow it down on a phone.
+const publishedOnly =
+  JSON.stringify({ ...data, organizations: data.organizations.filter((o) => o.listingStatus === "published") }, null, 2) + "\n";
+
 const currentHtml = readFileSync(HTML_PATH, "utf8");
 const targets = [
   {
@@ -319,7 +334,7 @@ const targets = [
   {
     path: HTML_PATH,
     current: currentHtml,
-    want: rebuildHtml(currentHtml, rawData),
+    want: rebuildHtml(currentHtml, publishedOnly),
     label: "embedded dataset",
   },
 ];
