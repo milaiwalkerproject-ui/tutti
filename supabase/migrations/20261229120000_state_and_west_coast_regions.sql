@@ -1,4 +1,4 @@
--- A state on every listing, and regions for Oregon, Washington, Nevada and Arizona.
+-- A state on every listing, and regions for Oregon and Washington.
 --
 -- Milai, 2026-12-15: grow along the West Coast; Oregon and Washington need a state on
 -- each listing first. Milai, 2026-12-29: add 200 more listings, "expand the area if
@@ -46,12 +46,7 @@ alter table public.organizations
     'Olympic Peninsula',
     'Southwest Washington',
     'Central Washington',
-    'Eastern Washington',
-    'Las Vegas Area',
-    'Northern Nevada',
-    'Phoenix Area',
-    'Southern Arizona',
-    'Northern Arizona'
+    'Eastern Washington'
   ));
 
 alter table public.organizations
@@ -59,8 +54,6 @@ alter table public.organizations
   check (state = case
     when metro in ('Portland Area', 'Willamette Valley', 'Southern Oregon', 'Central and Eastern Oregon', 'Oregon Coast') then 'OR'
     when metro in ('Seattle Area', 'South Sound', 'Northwest Washington', 'Olympic Peninsula', 'Southwest Washington', 'Central Washington', 'Eastern Washington') then 'WA'
-    when metro in ('Las Vegas Area', 'Northern Nevada') then 'NV'
-    when metro in ('Phoenix Area', 'Southern Arizona', 'Northern Arizona') then 'AZ'
     else 'CA' end);
 
 comment on column public.organizations.state is

@@ -926,7 +926,7 @@
 <script type="application/json" id="bootstrap-data">
 {
   "version": "3.3.0",
-  "metro": "Western United States",
+  "metro": "West Coast",
   "generatedAt": "2026-12-29",
   "organizations": [
     {
@@ -10436,8 +10436,8 @@ function fmtDist(mi){ return mi<10 ? mi.toFixed(1)+" mi" : Math.round(mi)+" mi";
    and a database CHECK all enforce that — so a guessed date can never drive a badge.
    The hand-set `status` no longer says "open" or "upcoming" on its own; only its
    "rolling" value (year-round) still counts, and only while the window was confirmed
-   within the last year. "Today" is Pacific time (Arizona is at most an
-   hour ahead, close enough for a date). */
+   within the last year. "Today" is Pacific time: every
+   listing is on the West Coast. */
 const TODAY = todayInLA();
 function todayInLA(){
   try{ return new Intl.DateTimeFormat("en-CA",{timeZone:"America/Los_Angeles",year:"numeric",month:"2-digit",day:"2-digit"}).format(new Date()); }
