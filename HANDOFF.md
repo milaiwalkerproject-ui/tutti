@@ -24,7 +24,7 @@ Not a ticketing platform and not a competitor to any single orchestra's site —
 
 ## 2. Current state (2026-12-15)
 
-**Live** at **https://tutti-orchestra.com** since July 2026: 71 published, curated organizations across Southern California (28 youth, 17 professional, 18 community, 8 collegiate) in six regions — Greater Los Angeles, Orange County, San Diego County, Ventura County, Kern County, Inland Empire.
+**Live** at **https://tutti-orchestra.com** since July 2026: 268 published, curated organizations (84 youth, 64 professional, 86 community, 34 collegiate): 183 in California, 33 in Oregon and 52 in Washington (since 2026-12-30; `EXPANSION-200.md`).
 
 **What works**
 - Map-first landing (Leaflet + Stadia tiles), location search, **Near me**, quick-location chips, note-head pins coloured by type.
@@ -134,7 +134,7 @@ Top-to-bottom: head (link-preview tags, `/config.js`, supabase-js) → `<style>`
 
 - **A fact is shown as a value only when it's `verified`** — value + cited `source` + `asOf`. Anything else renders **"Check their site"**. The database refuses a verified fact without source/as-of and an unverified fact with a value.
 - **Time-sensitive claims expire by themselves.** Audition badges come from confirmed dates; past concerts vanish. Never render a hand-set status as current.
-- **Only published listings reach parents** (RLS, and the view filters too). **Scope** is a closed list of thirteen California regions (DB CHECK); the six Southern California ones are live, the rest stay `in_review` until Milai launches them (SCHEMA.md → *Regions*).
+- **Only published listings reach parents** (RLS, and the view filters too). **Scope** is a closed list of regions in California, Oregon and Washington (DB CHECK). A listing Milai hasn't approved stays `in_review` (SCHEMA.md → *Regions*).
 - **Never invent or self-report ratings.** `reviews` stays `null`.
 - **Curated only.** No public submission form; suggestions arrive by email and a person checks them.
 - **Refresh:** two seasonal sweeps a year (late Feb, early June) plus a re-check for every report (CURATION.md).

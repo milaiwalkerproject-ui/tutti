@@ -13,8 +13,8 @@
     },
     "metro": {
       "type": "string",
-      "enum": ["Greater Los Angeles", "Southern California", "California"],
-      "description": "Scope guard. 'Greater Los Angeles' remains valid for the original single-region file; 'Southern California' is the multi-region dataset (Bakersfield to San Diego, coast to ~Irvine, ±50 miles); 'California' is the statewide dataset (Milai, 2026-12-15). Add values deliberately when expanding — keeps accidental scope creep out of the data."
+      "enum": ["Greater Los Angeles", "Southern California", "California", "West Coast"],
+      "description": "Scope guard. 'Greater Los Angeles' remains valid for the original single-region file; 'Southern California' is the multi-region dataset (Bakersfield to San Diego, coast to ~Irvine, ±50 miles); 'California' is the statewide dataset (Milai, 2026-12-15); 'West Coast' is the dataset once any listing outside California is added (Milai, 2026-12-29). Add values deliberately when expanding — keeps accidental scope creep out of the data."
     },
     "generatedAt": {
       "type": "string",
@@ -233,8 +233,13 @@
         "area": { "type": "string", "minLength": 1, "description": "Neighborhood/city label, e.g. 'Pasadena'." },
         "metro": {
           "type": "string",
-          "enum": ["Greater Los Angeles", "Orange County", "San Diego County", "Ventura County", "Kern County", "Inland Empire", "Central Coast", "Coachella Valley", "High Desert", "San Joaquin Valley", "San Francisco Bay Area", "Sacramento Region", "North State"],
+          "enum": ["Greater Los Angeles", "Orange County", "San Diego County", "Ventura County", "Kern County", "Inland Empire", "Central Coast", "Coachella Valley", "High Desert", "San Joaquin Valley", "San Francisco Bay Area", "Sacramento Region", "North State", "Portland Area", "Willamette Valley", "Southern Oregon", "Central and Eastern Oregon", "Oregon Coast", "Seattle Area", "South Sound", "Northwest Washington", "Olympic Peninsula", "Southwest Washington", "Central Washington", "Eastern Washington"],
           "description": "Region the org belongs to. The first six are Southern California (live); the other seven complete California (2026-12-15) and are listed in SCHEMA.md with the counties each covers. Add values deliberately when expanding scope."
+        },
+        "state": {
+          "type": "string",
+          "enum": ["CA", "OR", "WA"],
+          "description": "Two-letter state. Optional: a listing without it is in California. Must fit the region (scripts/sync-data.mjs and the database both check)."
         },
         "website": { "type": "string", "format": "uri", "description": "Official homepage. The authoritative source we route parents to." },
         "applyUrl": { "type": ["string", "null"], "format": "uri", "description": "Where the 'Apply' button goes. Falls back to website when null." },
