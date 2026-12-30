@@ -335,6 +335,13 @@ To leave one out: "drop <name>". The last column is what the writer was unsure a
 |---|---|---|---|---|---|
 | [Vancouver Symphony Orchestra USA](https://www.vancouversymphony.org/) | professional | Vancouver | 18 and up | Home and concerts pages: 2026–2027 season | Its audition page would not load, so auditions left empty. Start time on Jan 16 differs between pages (7:00 vs 7:30), so times left out. |
 
+## Before any of these go live
+
+1. Apply `supabase/migrations/20261229120000_state_and_west_coast_regions.sql` to the live database (it only adds; tested on a copy with the 71 live listings).
+2. Set the approved listings to `published`, run `node scripts/sync-data.mjs`, merge, and load them with `node scripts/new-orgs-sql.mjs`.
+3. Update the words families see: the rail subtitle, page description, quick-location buttons and start view still say Southern California.
+4. Closing soon when this was written: Berkeley Youth Orchestra (December 31), Camellia Symphony audition (January 6), Oregon East Symphony (January 7).
+
 ## Skipped, and why
 
 | Name | Area | Reason | Detail |
