@@ -813,3 +813,61 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 - **CSU Bakersfield orchestra** (row 71): [its orchestra auditions page](https://www.csub.edu/music/orchestra-auditions.shtml) (undated): fall 2026 chair placement auditions for the BC/CSUB Orchestra on Monday, August 24; rehearsals on Mondays at CSUB (Music Building Room 128) and Wednesdays at Bakersfield College (Music Building Band Room), 7:00–8:45 PM. Who can join not stated.
 
 **How the run went.** 58 web look-ups of the 85 allowed (29 searches, 29 pages); no permission card came up. One redirect wasn't followed (MiraCosta's old performances page sends readers to the music department's home page). The pins took 21 of the look-ups: no Mapcarta page came up for any of the four campuses, and four Wikipedia copies had no coordinates. Cal State Fullerton's facilities page and its old audition page had nothing. The live database was healthy, with every migration applied (268 published listings, matching `data.json`). Next in line: Irvine Valley College, Pomona College, UC Riverside and CSU Bakersfield (rows 68–71), then the San Gabriel Valley Symphony and New City Sinfonia (rows 72–73).
+
+### 2026-12-31 — 4 drafted, 1 on hold
+
+**Irvine Valley College Symphony Orchestra** (`ivc-so`), **Pomona College Orchestra** (`pomona-college-orchestra`), **UCR Orchestra** (`ucr-orchestra`) and **BC/CSUB Orchestra** (`bc-csub-orchestra`), queue rows 68–71. All four show this season on their own pages. Three of them say on their own pages that community members can join (Irvine Valley College, UC Riverside, BC/CSUB), so they are written up like Occidental and Chapman, with an audition section. Pomona's page says players from the greater Claremont community play in it, but not how they join, so it is written up like Claremont, with no audition section (judgment call 1). `lastVerified` and every `asOf`: 2026-12-31. Four of the pages they rest on came back as saved copies (Pomona's dates page and both Irvine Valley College pages, December 30; BC/CSUB's auditions page, December 20); their source lines say so.
+
+**The second check.** A separate Claude compared 44 facts with 10 saved pages: 41 matched and 3 were overstated, and all three were changed. Two of its side notes were acted on too (Pomona). A second look at the new wording (42 facts): 40 matched; the 2 overstated lines (UC Riverside) now use its wording.
+
+| Listing | Fact | Before | Now |
+|---|---|---|---|
+| `ivc-so` | Season | "Fall 2026 (its Symphony Orchestra auditions were on Tuesday, August 11, 2026)" | "Symphony Orchestra auditions listed for Tuesday, August 11, 2026 (its page names no season)" |
+| `ivc-so` | Audition, last day to get in | August 11, 2026 (the card would say "Closed for this round") | none: the page gives an audition day, not a deadline, so the card says "Dates: check their site" next to the August 11 date |
+| `bc-csub-orchestra` | Audition, last day to get in | August 24, 2026 | none: it is a chair placement (seating) audition and membership is open, so the card says "Dates: check their site" next to the August 24 date |
+| `pomona-college-orchestra` | Group (side note) | no word on how many winds and brass it takes | qualified string, harp and percussion players aren't capped; up to three of each woodwind (usually four flutes), six horns, four trumpets, three trombones and one tuba |
+| `pomona-college-orchestra` | Description (side note) | no word on late auditions | other audition times may be arranged, but late auditions may not be possible because the repertoire and assignments are set in advance |
+| `ucr-orchestra` | Description and audition note (second look) | "New players audition" (added after the first check) | "Its page links to audition information. For 2025–26, auditions were on September 22, 24 and 26, 2025": only last season's page describes auditions |
+
+- Side notes left as they are: no page read gives Irvine Valley College's city (the college's address, 5500 Irvine Center Drive, Irvine, comes from a copy of its Wikipedia article); "Advanced" isn't stated on any BC/CSUB page (judgment call 4).
+- Where the checker and Tutti's own rule differ (question 2 for Milai): `CURATION.md` says that with no deadline, the last day to get in is the last audition day. The checker reads a single audition day as not a deadline. The cards take the more careful reading.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `ivc-so` | Irvine Valley College, 5500 Irvine Center Drive, Irvine (the address in an IPFS copy of Wikipedia's article, which has no coordinates). Its pages give no rehearsal place. | latitude.to's page for Irvine Valley College (33.6727, -117.7733), which links to the Wikipedia article. Two searches found no Mapcarta page. |
+| `pomona-college-orchestra` | Bridges Hall of Music, 150 East 4th Street, Claremont, where it rehearses and plays. | Wikipedia's Bridges Hall of Music article (34.09722, -117.71389; read as a copy saved September 4, 2026). |
+| `ucr-orchestra` | UC Riverside. Its page gives no rehearsal room; Dr. Charloff's office is ARTS 164, and last season's auditions were in the Arts Building. | kidzsearch's copy of Wikipedia's UC Riverside article (33.97556, -117.33111), the campus point. No Mapcarta page came up; HandWiki's copy had no coordinates. |
+| `bc-csub-orchestra` | Cal State Bakersfield. It rehearses at both campuses (Mondays at CSUB, Wednesdays at Bakersfield College) and its pages call neither the default, so the pin is at CSUB, where its own pages and its auditions are, and the rehearsal line says the place changes. | A full copy (March 2026) of Wikipedia's CSU Bakersfield article at wiki.krisyotam.com (35.350, -119.104). |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **Pomona: no audition section, like Claremont.** Its main page says players from the other Claremont Colleges, other local colleges and the greater Claremont community play in it, and its auditions page says every new member auditions (September 5–6 in 2026), but no page says how someone from outside the colleges signs up. The description says all this and to ask the conductor. The same open question as UC Irvine and Claremont in the 2026-12-30 run.
+2. **Irvine Valley College: ages 18 and up, though its page says "all ages".** Its page says community members "of all ages and experiences" can take part, with three years of ensemble experience, but gives no minimum age, so the card uses Tutti's no-minimum range (18–99) and says so. With it, the age filter won't show it for a 16-year-old.
+3. **No "last day to get in" on the IVC and BC/CSUB auditions** (the checker's reading), so both show "Dates: check their site" instead of "Closed for this round".
+4. **Level "Advanced" on all four,** Tutti's label for auditioned college orchestras. BC/CSUB's membership is open to all CSUB and Bakersfield College students and to community members, and its audition is for seating; "Intermediate" would also be defensible.
+5. **UC Riverside's audition has no dates** (status `upcoming`, not `rolling`): its page says new members are admitted each fall, winter and spring quarter, which isn't year-round, so the card says "Dates: check their site".
+6. **Instruments left empty on UC Riverside and BC/CSUB:** their pages don't name the sections. Irvine Valley College's page names strings, woodwinds, brass and percussion; Pomona's auditions page names every section, harp included.
+7. **No concerts on three cards:** Irvine Valley College, UC Riverside and BC/CSUB show no dated upcoming concert on the pages read. UC Riverside's winter concerts (January 30–31, 2027), seen on the UCR events calendar on 2026-12-30, didn't come up in four searches today, so they aren't on the card.
+
+**Where pages are old or disagree**
+
+- **UC Riverside's** audition event page is for 2025–26 (September 22–26, 2025); used only to say auditions happened last season.
+- **BC/CSUB's** orchestras page is undated and mentions 2025 (its 2025 chair placement page and 2025 High School Honor Orchestra); its auditions page (fall 2026) is undated too.
+- **Irvine Valley College's** news story about its Performing Arts Center is from April 3, 2023 (a March 4, 2023 concert); in sources only.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **Irvine Valley College Symphony Orchestra** — rehearsals; commitment; tuition or class fees; financial aid. Not posted yet: concert dates and the next audition date.
+- **Pomona College Orchestra** — tuition or class fees; financial aid; how players from outside the colleges join.
+- **UCR Orchestra** — what community members pay; financial aid; instruments; 2026–27 audition dates. Not found today: concert dates.
+- **BC/CSUB Orchestra** — what community members pay; financial aid; instruments. Not posted yet: concert dates and the spring 2027 chair placement audition.
+
+**Checked, not written up**
+
+- **San Gabriel Valley Symphony** (row 72) — now `next`: [its own calendar](https://sgsymphony.org/calendar) lists past concerts up to September 11 and 12, 2026 (Video Games Live Festival Concerts at the San Gabriel Mission Playhouse) and no upcoming one yet; founded in 2025 in memory of the victims of the Monterey Park mass shooting. Who plays in it not checked yet. First in line for the next run.
+- **New City Sinfonia** (row 73) — now `hold`: two searches found no site of its own, only a fundraising page, a San Diego Reader band page and KPBS event listings (the newest October 18, 2026; none opened).
+- **Sweep for new names** (Orange, San Diego, Ventura and Kern counties and the Inland Empire ran out of `next` rows today): six searches, youth first, found nothing new. Southern California's queue now has one `next` row left.
+
+**How the run went.** 47 web look-ups of the 85 allowed (30 searches, 17 pages); no permission card came up. The pins took 15 of the look-ups again: no Mapcarta page came up in the three searches that asked for one, and two Wikipedia copies had no coordinates. Eight pages came back as saved copies: the four that the cards rest on (marked in their source lines) and four used only for pins. The sweep took 6 look-ups. The live database was healthy, with every migration applied. Next in line: the San Gabriel Valley Symphony (row 72); after it, Southern California's queue is empty and the runs move on to Stage 2's rows, checking `EXPANSION-200.md` first so no group is listed twice.
