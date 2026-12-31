@@ -1,7 +1,7 @@
 {
   "version": "3.4.2",
   "metro": "West Coast",
-  "generatedAt": "2026-12-30",
+  "generatedAt": "2026-12-31",
   "organizations": [
     {
       "id": "yola",
@@ -9785,6 +9785,388 @@
         }
       ],
       "lastVerified": "2026-12-30",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "ivc-so",
+      "name": "Irvine Valley College Symphony Orchestra",
+      "type": "collegiate",
+      "lat": 33.6727,
+      "lng": -117.7733,
+      "area": "Irvine (Irvine Valley College)",
+      "metro": "Orange County",
+      "website": "https://www.ivc.edu/dept/music/instrumental",
+      "applyUrl": null,
+      "blurb": "Irvine Valley College's symphony orchestra: a traditional orchestra of strings, woodwinds, brass and percussion, which includes the Ill-Tempered Chamber Players, a small group that often plays without a conductor. Its page says community members of all ages and experiences can take part alongside college-aged students, and that students should have three years of ensemble experience before joining: it isn't a beginning instrument or music-reading course. Its auditions page gives Tuesday, August 11, 2026 for the Symphony Orchestra's auditions (contact Prof. Mathieu Girardet). Its pages give no minimum age, rehearsal times, concert dates or costs, so check their site.",
+      "season": {
+        "status": "verified",
+        "value": "Fall 2026 (its Symphony Orchestra auditions were on Tuesday, August 11, 2026)",
+        "source": "https://www.ivc.edu/dept/music/auditions",
+        "asOf": "2026-12-31"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion"
+      ],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if you're an Irvine Valley College student, or a community player with at least three years of ensemble experience, who wants to play in a traditional symphony orchestra in Irvine.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "IVC Symphony Orchestra",
+          "level": "Advanced",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "A traditional orchestra of strings, woodwinds, brass and percussion for college-aged students and community members, with the Ill-Tempered Chamber Players, a small group that often plays without a conductor. Its page says community members of all ages and experiences can take part, with three years of ensemble experience, but gives no minimum age."
+        }
+      ],
+      "performances": [],
+      "auditions": [
+        {
+          "level": "Advanced",
+          "instruments": "Strings, winds, brass, percussion",
+          "window": {
+            "status": "verified",
+            "value": "Tuesday, August 11, 2026",
+            "source": "https://www.ivc.edu/dept/music/auditions",
+            "asOf": "2026-12-31"
+          },
+          "status": "upcoming",
+          "closesOn": "2026-08-11",
+          "ages": [
+            18,
+            99
+          ],
+          "note": "Contact Prof. Mathieu Girardet to audition. Its instrumental music page says community members of all ages and experiences can take part alongside college-aged students, and that students should have three years of ensemble experience before joining. The pages read give no audition place, fee, minimum age or date for the next round.",
+          "source": "https://www.ivc.edu/dept/music/auditions"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ivc.edu/dept/music/instrumental",
+          "label": "Instrumental music (the Symphony Orchestra; who can join: college-aged students and community members of all ages and experiences, with three years of ensemble experience; © 2026; read as a copy saved December 30, 2026)",
+          "retrievedAt": "2026-12-31"
+        },
+        {
+          "url": "https://www.ivc.edu/dept/music/auditions",
+          "label": "Music auditions (Symphony Orchestra auditions Tuesday, August 11, 2026, contact Prof. Mathieu Girardet; © 2026; read as a copy saved December 30, 2026)",
+          "retrievedAt": "2026-12-31"
+        },
+        {
+          "url": "https://www.ivc.edu/news/ivcs-performing-arts-center-features-collaborative-performances-and-diverse-lineup",
+          "label": "College news, April 3, 2023 (its Symphony Orchestra's March 4, 2023 concert on the Rezanoor Stage of the Performing Arts Center: an older season)",
+          "retrievedAt": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "pomona-college-orchestra",
+      "name": "Pomona College Orchestra",
+      "type": "collegiate",
+      "lat": 34.0972,
+      "lng": -117.7139,
+      "area": "Claremont (Pomona College)",
+      "metro": "Greater Los Angeles",
+      "website": "https://www.pomona.edu/orchestra",
+      "applyUrl": null,
+      "blurb": "Pomona College's orchestra, conducted by Professor Eric Lindholm. Most of its players are Pomona College students, and most members aren't music majors; its page says it also has players from Scripps, Harvey Mudd, Claremont McKenna, Pitzer, Claremont Graduate University, other local colleges and the greater Claremont community. Every new member auditions, on the first weekend after classes start each year (September 5–6 in 2026), with sign-up sheets posted in Thatcher, by the department office. Its pages don't say how players from outside the colleges sign up, and they give no minimum age, so ask the conductor. It rehearses on Tuesday and Thursday evenings at Bridges Hall of Music and plays four concert weekends a year there, with free admission. Still to come in 2026–27: February 26 and 28, 2027, with the winner of its 2026 concerto competition, and April 16 and 18, 2027, with the Pomona College Choir.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season",
+        "source": "https://www.pomona.edu/orchestra/years-dates-and-repertoire",
+        "asOf": "2026-12-31"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [
+        "Strings",
+        "Winds",
+        "Brass",
+        "Percussion",
+        "Harp"
+      ],
+      "rehearsal": {
+        "status": "verified",
+        "value": "Tuesdays and Thursdays, 6:30–8:30 PM, at Bridges Hall of Music",
+        "source": "https://www.pomona.edu/orchestra",
+        "asOf": "2026-12-31"
+      },
+      "commitment": {
+        "status": "verified",
+        "value": "Four concert weekends during the academic year, usually a Friday evening and a Sunday afternoon",
+        "source": "https://www.pomona.edu/orchestra/years-dates-and-repertoire",
+        "asOf": "2026-12-31"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if your player is heading to one of the Claremont Colleges and wants to keep playing in a full orchestra whatever their major, or if you'd like to take a young player to a free orchestra concert in Claremont.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "Pomona College Orchestra",
+          "level": "Advanced",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "One auditioned symphony orchestra, conducted by Eric Lindholm, with rotating seating instead of ranked chairs. Continuing members don't re-audition each year. Its pages give no minimum age."
+        }
+      ],
+      "performances": [
+        {
+          "date": "2027-02-26",
+          "title": "Program 3, with the winner of the 2026 concerto competition",
+          "venue": "Bridges Hall of Music (Little Bridges), 150 East 4th Street, Pomona College, Claremont",
+          "program": "Conducted by Eric Lindholm, featuring the winner of the 2026 PCO Concerto Competition; repertoire to be announced. 8:00 PM. Repeats Sun Feb 28 at 3:00 PM.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.pomona.edu/orchestra/years-dates-and-repertoire",
+            "asOf": "2026-12-31"
+          },
+          "source": "https://www.pomona.edu/orchestra/years-dates-and-repertoire"
+        },
+        {
+          "date": "2027-04-16",
+          "title": "Program 4, with the Pomona College Choir",
+          "venue": "Bridges Hall of Music (Little Bridges), 150 East 4th Street, Pomona College, Claremont",
+          "program": "Conducted by Eric Lindholm, with the Pomona College Choir (Donna M. Di Grazia, conductor); repertoire to be announced. 8:00 PM. Repeats Sun Apr 18 at 3:00 PM.",
+          "from": {
+            "status": "verified",
+            "value": 0,
+            "source": "https://www.pomona.edu/orchestra/years-dates-and-repertoire",
+            "asOf": "2026-12-31"
+          },
+          "source": "https://www.pomona.edu/orchestra/years-dates-and-repertoire"
+        }
+      ],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://www.pomona.edu/orchestra/years-dates-and-repertoire",
+          "label": "PCO performance dates, 2026–27 season (four programs at Bridges Hall of Music, free admission; changed October 13, 2026; read as a copy saved December 30, 2026)",
+          "retrievedAt": "2026-12-31"
+        },
+        {
+          "url": "https://www.pomona.edu/node/5572",
+          "label": "Pomona College Orchestra auditions (2026–27 auditions September 5 and 6; who must audition; section sizes; changed July 9, 2026)",
+          "retrievedAt": "2026-12-31"
+        },
+        {
+          "url": "https://www.pomona.edu/orchestra",
+          "label": "The Pomona College Orchestra (who plays in it; rehearsals Tuesdays and Thursdays, 6:30–8:30 PM, at Bridges Hall of Music; changed July 27, 2026)",
+          "retrievedAt": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "ucr-orchestra",
+      "name": "UCR Orchestra",
+      "type": "collegiate",
+      "lat": 33.9756,
+      "lng": -117.3311,
+      "area": "Riverside (UC Riverside)",
+      "metro": "Inland Empire",
+      "website": "https://music.ucr.edu/orchestra",
+      "applyUrl": null,
+      "blurb": "UC Riverside's orchestra, conducted by Dr. Ruth Charloff of the university's Department of Music. Its page says it welcomes students of all majors, and faculty, staff and community members too. It runs as a university course (MUS 160) that meets on Tuesday and Thursday afternoons, and new members can start in the fall, winter or spring quarter: fill in its 2026–27 interest form and contact Dr. Charloff about your instrument. Its recent programs include Ravel's Mother Goose Suite, Mahler's Songs of a Wayfarer and symphonies by Haydn, Mozart and Beethoven, and its page mentions a Family Concert series. Its pages give no minimum age, what community members pay, or this year's concert dates, so check their site.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 school year (its page has an interest form for 2026–27)",
+        "source": "https://music.ucr.edu/orchestra",
+        "asOf": "2026-12-31"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "verified",
+        "value": "Tuesdays and Thursdays, 4:10–5:50 PM (when its course meets; the page gives no room)",
+        "source": "https://music.ucr.edu/orchestra",
+        "asOf": "2026-12-31"
+      },
+      "commitment": {
+        "status": "verified",
+        "value": "A university course (MUS 160), taken for 1 or 2 credits, which can be repeated",
+        "source": "https://music.ucr.edu/orchestra",
+        "asOf": "2026-12-31"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if you're a UC Riverside student of any major, or a faculty, staff or community player in Riverside, who wants an orchestra that meets twice a week in the late afternoon.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "UCR Orchestra",
+          "level": "Advanced",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "The university's orchestra (the course MUS 160), conducted by Dr. Ruth Charloff, for students of all majors, faculty, staff and community members. New members join in the fall, winter or spring quarter. Its pages give no minimum age."
+        }
+      ],
+      "performances": [],
+      "auditions": [
+        {
+          "level": "Advanced",
+          "instruments": "Orchestra instruments; the page doesn't say which",
+          "window": {
+            "status": "verified",
+            "value": "New members are admitted each fall, winter and spring quarter; the pages read give no 2026–27 audition dates",
+            "source": "https://music.ucr.edu/orchestra",
+            "asOf": "2026-12-31"
+          },
+          "status": "upcoming",
+          "ages": [
+            18,
+            99
+          ],
+          "note": "Fill in its 2026–27 interest form, linked from its page, and contact Dr. Ruth Charloff (ruth.charloff@ucr.edu, 951-827-5412) about your instrument; the page also links to its audition information. Its pages give no minimum age, fee, or what community members pay.",
+          "source": "https://music.ucr.edu/orchestra"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://music.ucr.edu/orchestra",
+          "label": "UCR Orchestra (who can join; the course MUS 160, Tuesdays and Thursdays 4:10–5:50 PM; new members each quarter; 2026–27 interest form; last updated July 31, 2026)",
+          "retrievedAt": "2026-12-31"
+        },
+        {
+          "url": "https://events.ucr.edu/event/orchestra-auditions",
+          "label": "UCR Orchestra auditions for 2025–26 (September 22–26, 2025, Arts Building Room 159: an older season)",
+          "retrievedAt": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "bc-csub-orchestra",
+      "name": "BC/CSUB Orchestra",
+      "type": "collegiate",
+      "lat": 35.35,
+      "lng": -119.104,
+      "area": "Bakersfield (Cal State Bakersfield and Bakersfield College)",
+      "metro": "Kern County",
+      "website": "https://csub.edu/music/orchestras.shtml",
+      "applyUrl": null,
+      "blurb": "The orchestra that Cal State Bakersfield and Bakersfield College have run together since 2021, directed by Dr. Leo Sakomoto. Its page says membership is open to all CSUB and Bakersfield College students, whatever their major, and to members of the community, and that it plays a wide range of orchestral music. It rehearses on Monday evenings at CSUB and Wednesday evenings at Bakersfield College. Chair placement auditions are held at the beginning of each semester; the fall 2026 ones were on August 24, and every member, new or returning, was asked to take part. A limited number of university-owned instruments can be borrowed free of charge by students. Its pages give no minimum age, concert dates or what community members pay, so check their site.",
+      "season": {
+        "status": "verified",
+        "value": "Fall 2026 semester (its chair placement auditions were on August 24, 2026)",
+        "source": "https://csub.edu/music/orchestra-auditions.shtml",
+        "asOf": "2026-12-31"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "verified",
+        "value": "Mondays, 7:00–8:45 PM, in CSUB Music Building Room 128, and Wednesdays, 7:00–8:45 PM, in the Bakersfield College Music Building Band Room: the place changes with the day",
+        "source": "https://csub.edu/music/orchestra-auditions.shtml",
+        "asOf": "2026-12-31"
+      },
+      "commitment": {
+        "status": "verified",
+        "value": "Chair placement auditions at the beginning of each semester",
+        "source": "https://csub.edu/music/orchestras.shtml",
+        "asOf": "2026-12-31"
+      },
+      "financialAid": {
+        "status": "unverified"
+      },
+      "tuition": {
+        "status": "unverified"
+      },
+      "goodFit": "Good fit if you're an adult player in Bakersfield, or a CSUB or Bakersfield College student of any major, who wants an orchestra that rehearses two evenings a week.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "BC/CSUB Orchestra",
+          "level": "Advanced",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "One orchestra for CSUB and Bakersfield College students of any major and community musicians, directed by Dr. Leo Sakomoto. Players are seated by chair placement auditions at the start of each semester. Its pages give no minimum age."
+        }
+      ],
+      "performances": [],
+      "auditions": [
+        {
+          "level": "Advanced",
+          "instruments": "Orchestra instruments; the page doesn't say which",
+          "window": {
+            "status": "verified",
+            "value": "Fall 2026 chair placement auditions: Monday, August 24, 2026, 6:00–9:00 PM, in CSUB Music Building Room 127",
+            "source": "https://csub.edu/music/orchestra-auditions.shtml",
+            "asOf": "2026-12-31"
+          },
+          "status": "upcoming",
+          "closesOn": "2026-08-24",
+          "ages": [
+            18,
+            99
+          ],
+          "note": "Every member, new or returning, was asked to take part. Email Dr. Leo Sakomoto (lsakomoto@csub.edu) with the range of times that suits you, and you get a set 8-minute slot; the audition materials, with instructions for each instrument, are linked from the page. Its orchestras page says chair placement auditions are held at the beginning of each semester; the spring 2027 date isn't on the pages read. They give no minimum age or fee.",
+          "source": "https://csub.edu/music/orchestra-auditions.shtml"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://csub.edu/music/orchestra-auditions.shtml",
+          "label": "BC/CSUB Orchestra fall 2026 chair placement auditions (Monday, August 24, CSUB Music Building Room 127; rehearsals Mondays at CSUB and Wednesdays at Bakersfield College; undated; read as a copy saved December 20, 2026)",
+          "retrievedAt": "2026-12-31"
+        },
+        {
+          "url": "https://csub.edu/music/orchestras.shtml",
+          "label": "BC/CSUB Orchestra (who can join; the partnership since 2021; chair placement auditions each semester; instrument loans for students; undated, it mentions 2025)",
+          "retrievedAt": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31",
       "listingStatus": "in_review",
       "provenanceType": "curated"
     },
