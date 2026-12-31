@@ -9801,7 +9801,7 @@
       "blurb": "Irvine Valley College's symphony orchestra: a traditional orchestra of strings, woodwinds, brass and percussion, which includes the Ill-Tempered Chamber Players, a small group that often plays without a conductor. Its page says community members of all ages and experiences can take part alongside college-aged students, and that students should have three years of ensemble experience before joining: it isn't a beginning instrument or music-reading course. Its auditions page gives Tuesday, August 11, 2026 for the Symphony Orchestra's auditions (contact Prof. Mathieu Girardet). Its pages give no minimum age, rehearsal times, concert dates or costs, so check their site.",
       "season": {
         "status": "verified",
-        "value": "Fall 2026 (its Symphony Orchestra auditions were on Tuesday, August 11, 2026)",
+        "value": "Symphony Orchestra auditions listed for Tuesday, August 11, 2026 (its page names no season)",
         "source": "https://www.ivc.edu/dept/music/auditions",
         "asOf": "2026-12-31"
       },
@@ -9852,7 +9852,6 @@
             "asOf": "2026-12-31"
           },
           "status": "upcoming",
-          "closesOn": "2026-08-11",
           "ages": [
             18,
             99
@@ -9892,7 +9891,7 @@
       "metro": "Greater Los Angeles",
       "website": "https://www.pomona.edu/orchestra",
       "applyUrl": null,
-      "blurb": "Pomona College's orchestra, conducted by Professor Eric Lindholm. Most of its players are Pomona College students, and most members aren't music majors; its page says it also has players from Scripps, Harvey Mudd, Claremont McKenna, Pitzer, Claremont Graduate University, other local colleges and the greater Claremont community. Every new member auditions, on the first weekend after classes start each year (September 5–6 in 2026), with sign-up sheets posted in Thatcher, by the department office. Its pages don't say how players from outside the colleges sign up, and they give no minimum age, so ask the conductor. It rehearses on Tuesday and Thursday evenings at Bridges Hall of Music and plays four concert weekends a year there, with free admission. Still to come in 2026–27: February 26 and 28, 2027, with the winner of its 2026 concerto competition, and April 16 and 18, 2027, with the Pomona College Choir.",
+      "blurb": "Pomona College's orchestra, conducted by Professor Eric Lindholm. Most of its players are Pomona College students, and most members aren't music majors; its page says it also has players from Scripps, Harvey Mudd, Claremont McKenna, Pitzer, Claremont Graduate University, other local colleges and the greater Claremont community. Every new member auditions, on the first weekend after classes start each year (September 5–6 in 2026), with sign-up sheets posted in Thatcher, by the department office; other times may be arranged, but late auditions may not be possible because the repertoire and assignments are set in advance. Its pages don't say how players from outside the colleges sign up, and they give no minimum age, so ask the conductor. It rehearses on Tuesday and Thursday evenings at Bridges Hall of Music and plays four concert weekends a year there, with free admission. Still to come in 2026–27: February 26 and 28, 2027, with the winner of its 2026 concerto competition, and April 16 and 18, 2027, with the Pomona College Choir.",
       "season": {
         "status": "verified",
         "value": "2026–27 season",
@@ -9938,7 +9937,7 @@
             18,
             99
           ],
-          "desc": "One auditioned symphony orchestra, conducted by Eric Lindholm, with rotating seating instead of ranked chairs. Continuing members don't re-audition each year. Its pages give no minimum age."
+          "desc": "One auditioned symphony orchestra, conducted by Eric Lindholm, with rotating seating instead of ranked chairs. Continuing members don't re-audition each year. Qualified string, harp and percussion players aren't capped, but places for winds and brass are: up to three of each woodwind (usually four flutes), six horns, four trumpets, three trombones and one tuba. Its pages give no minimum age."
         }
       ],
       "performances": [
@@ -10001,7 +10000,7 @@
       "metro": "Inland Empire",
       "website": "https://music.ucr.edu/orchestra",
       "applyUrl": null,
-      "blurb": "UC Riverside's orchestra, conducted by Dr. Ruth Charloff of the university's Department of Music. Its page says it welcomes students of all majors, and faculty, staff and community members too. It runs as a university course (MUS 160) that meets on Tuesday and Thursday afternoons, and new members can start in the fall, winter or spring quarter: fill in its 2026–27 interest form and contact Dr. Charloff about your instrument. Its recent programs include Ravel's Mother Goose Suite, Mahler's Songs of a Wayfarer and symphonies by Haydn, Mozart and Beethoven, and its page mentions a Family Concert series. Its pages give no minimum age, what community members pay, or this year's concert dates, so check their site.",
+      "blurb": "UC Riverside's orchestra, conducted by Dr. Ruth Charloff of the university's Department of Music. Its page says it welcomes students of all majors, and faculty, staff and community members too. It runs as a university course (MUS 160) that meets on Tuesday and Thursday afternoons, and new members can start in the fall, winter or spring quarter: fill in its 2026–27 interest form and contact Dr. Charloff about your instrument. Its page links to audition information. For 2025–26, auditions were on September 22, 24 and 26, 2025; the 2026–27 dates aren't on the pages read. Its recent programs include Ravel's Mother Goose Suite, Mahler's Songs of a Wayfarer and symphonies by Haydn, Mozart and Beethoven, and its page mentions a Family Concert series. Its pages give no minimum age, what community members pay, or this year's concert dates, so check their site.",
       "season": {
         "status": "verified",
         "value": "2026–27 school year (its page has an interest form for 2026–27)",
@@ -10060,7 +10059,7 @@
             18,
             99
           ],
-          "note": "Fill in its 2026–27 interest form, linked from its page, and contact Dr. Ruth Charloff (ruth.charloff@ucr.edu, 951-827-5412) about your instrument; the page also links to its audition information. Its pages give no minimum age, fee, or what community members pay.",
+          "note": "Fill in its 2026–27 interest form, linked from its page, and contact Dr. Ruth Charloff (ruth.charloff@ucr.edu, 951-827-5412) about your instrument. Its page links to audition information; last year's (2025–26) orchestra held auditions, in September 2025. Its pages give no minimum age, fee, or what community members pay.",
           "source": "https://music.ucr.edu/orchestra"
         }
       ],
@@ -10145,7 +10144,6 @@
             "asOf": "2026-12-31"
           },
           "status": "upcoming",
-          "closesOn": "2026-08-24",
           "ages": [
             18,
             99
