@@ -1,7 +1,7 @@
 {
   "version": "3.4.2",
   "metro": "West Coast",
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "organizations": [
     {
       "id": "yola",
@@ -10165,6 +10165,151 @@
         }
       ],
       "lastVerified": "2026-12-31",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "sgv-symphony",
+      "name": "San Gabriel Valley Symphony",
+      "type": "professional",
+      "lat": 34.0984,
+      "lng": -118.1083,
+      "area": "San Gabriel (San Gabriel Mission Playhouse)",
+      "metro": "Greater Los Angeles",
+      "website": "https://sgsymphony.org/calendar",
+      "applyUrl": null,
+      "blurb": "A professional orchestra for the San Gabriel Valley, which its pages say was created by working musicians and local leaders. It was founded in 2025 in memory of the victims of the Monterey Park mass shooting and is run by the San Gabriel Valley Performing Arts Association, a nonprofit in Alhambra; Henry Shin is its music director. It says it wants to show young people in the area that a career in the arts is possible. Most of its concerts have been at the San Gabriel Mission Playhouse: a Mid-Autumn Festival concert (October 2025), a Lunar New Year Festival concert (January 2026), a festival concert in April 2026, and Video Games Live concerts on September 11 and 12, 2026. Its calendar shows no upcoming concert yet, so check their site.",
+      "season": {
+        "status": "verified",
+        "value": "Its calendar's newest concerts are September 11 and 12, 2026 (it names no season and shows no upcoming concert yet)",
+        "source": "https://sgsymphony.org/calendar",
+        "asOf": "2027-01-01"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "not_applicable"
+      },
+      "tuition": {
+        "status": "not_applicable"
+      },
+      "goodFit": "Good fit if you'd like to take your family to a professional orchestra concert in the San Gabriel Valley. It isn't a youth program.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "San Gabriel Valley Symphony",
+          "level": "Professional",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "The orchestra itself, led by music director Henry Shin. The pages read give no size, no minimum age and no audition information."
+        }
+      ],
+      "performances": [],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://sgsymphony.org/calendar",
+          "label": "Calendar (past concerts from August 23, 2025 to September 11 and 12, 2026, and no upcoming concert; founded in 2025; run by the San Gabriel Valley Performing Arts Association, Alhambra; read as a copy saved December 31, 2026)",
+          "retrievedAt": "2027-01-01"
+        },
+        {
+          "url": "https://www.sgsymphony.org/concerts/holiday-concert-a-san-gabriel-christmas",
+          "label": "A San Gabriel Christmas (a family holiday concert marked \"Coming Soon\", with no date; \"a professional orchestra created by working musicians and local leaders\"; music director Henry Shin; an undated saved copy)",
+          "retrievedAt": "2027-01-01"
+        },
+        {
+          "url": "https://sgsymphony.org/about/meet-the-orchestra",
+          "label": "Meet the orchestra (a one-line mission statement only; an undated saved copy)",
+          "retrievedAt": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01",
+      "listingStatus": "in_review",
+      "provenanceType": "curated"
+    },
+    {
+      "id": "sf-symphony",
+      "name": "San Francisco Symphony",
+      "type": "professional",
+      "lat": 37.778,
+      "lng": -122.4206,
+      "area": "San Francisco (Davies Symphony Hall)",
+      "metro": "San Francisco Bay Area",
+      "website": "https://sfsymphony.org/YourVisit/For-Families",
+      "applyUrl": null,
+      "blurb": "San Francisco's symphony orchestra, which plays most of its concerts at Davies Symphony Hall and has its own chorus, the San Francisco Symphony Chorus. Its 2026–27 season calendar runs from September 2026 through June 2027; later in the season it lists a Lunar New Year concert and films with live orchestra, such as Disney and Pixar's UP: In Concert. Its For Families page describes Music for Families concerts (recommended for ages 5–12, with younger children welcome), Día de los Muertos with family activities before the concert, the Deck the Hall holiday concert with sing-alongs, Peter and the Wolf played by its Youth Orchestra, and the yearly Lunar New Year event. Children must be at least 8 for regular concerts and at least 5 for family programs and some film showings; children under 3 can come only to Music for Families, Deck the Hall and Día de los Muertos. Everyone needs a ticket, and children under 12 sit with an adult. The pages read give no dates or prices for this season's family concerts, so check their site. Its Youth Orchestra has its own listing.",
+      "season": {
+        "status": "verified",
+        "value": "2026–27 season, September 2026 through June 2027",
+        "source": "https://www.sfsymphony.org/SanFrancisco/media/SanFrancisco/2026-27-Season-Calendar.pdf",
+        "asOf": "2027-01-01"
+      },
+      "ages": [
+        18,
+        99
+      ],
+      "instruments": [],
+      "rehearsal": {
+        "status": "unverified"
+      },
+      "commitment": {
+        "status": "unverified"
+      },
+      "financialAid": {
+        "status": "not_applicable"
+      },
+      "tuition": {
+        "status": "not_applicable"
+      },
+      "goodFit": "Good fit if you'd like to take your family to a major orchestra's family concerts at Davies Symphony Hall, or if your young musician would like to hear a full symphony orchestra.",
+      "reviews": null,
+      "ensembles": [
+        {
+          "name": "San Francisco Symphony",
+          "level": "Professional",
+          "ages": [
+            18,
+            99
+          ],
+          "desc": "The orchestra itself, at Davies Symphony Hall, with the San Francisco Symphony Chorus (director Jenny Wong). The pages read give no size and no ages for players. Its Youth Orchestra is a separate group."
+        }
+      ],
+      "performances": [],
+      "auditions": [],
+      "sources": [
+        {
+          "url": "https://www.sfsymphony.org/SanFrancisco/media/SanFrancisco/2026-27-Season-Calendar.pdf",
+          "label": "2026–27 season calendar (September 2026 through June 2027; the days in its grid are hard to read; an undated saved copy)",
+          "retrievedAt": "2027-01-01"
+        },
+        {
+          "url": "https://sfsymphony.org/YourVisit/For-Families",
+          "label": "For Families (family programs and the age rules for concerts; undated, and the page may not have loaded in full)",
+          "retrievedAt": "2027-01-01"
+        },
+        {
+          "url": "https://www.sfsymphony.org/Subscribe/Series/Music-for-Families",
+          "label": "Music for Families package (last season: October 11 and December 14, 2025 and February 14, 2026; recommended for ages 5–12; an undated saved copy)",
+          "retrievedAt": "2027-01-01"
+        },
+        {
+          "url": "https://www.sfsymphony.org/Event/Lunar-New-Year-(1)",
+          "label": "26th Annual Lunar New Year Concert and Banquet (February 28, 2026, now past; an undated saved copy)",
+          "retrievedAt": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01",
       "listingStatus": "in_review",
       "provenanceType": "curated"
     },

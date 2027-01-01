@@ -1,6 +1,6 @@
 -- GENERATED FILE — do not edit by hand.
 -- Source: data.json   Regenerate: node scripts/sync-data.mjs
--- Dataset version 3.4.2 · metro "West Coast" · generated 2026-12-31
+-- Dataset version 3.4.2 · metro "West Coast" · generated 2027-01-01
 
 begin;
 
@@ -1814,6 +1814,43 @@ insert into public.ensembles (org_id, position, name, level, ages, "desc") value
 insert into public.auditions (org_id, position, level, instruments, "window", status, opens_on, closes_on, ages, note, source) values ('bc-csub-orchestra', 0, 'Advanced', 'Orchestra instruments; the page doesn''t say which', '{"status":"verified","value":"Fall 2026 chair placement auditions: Monday, August 24, 2026, 6:00–9:00 PM, in CSUB Music Building Room 127","source":"https://csub.edu/music/orchestra-auditions.shtml","asOf":"2026-12-31"}'::jsonb, 'upcoming', NULL, NULL, '{18,99}'::int[], 'Every member, new or returning, was asked to take part. Email Dr. Leo Sakomoto (lsakomoto@csub.edu) with the range of times that suits you, and you get a set 8-minute slot; the audition materials, with instructions for each instrument, are linked from the page. Its orchestras page says chair placement auditions are held at the beginning of each semester; the spring 2027 date isn''t on the pages read. They give no minimum age or fee.', 'https://csub.edu/music/orchestra-auditions.shtml');
 insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('bc-csub-orchestra', 0, 'https://csub.edu/music/orchestra-auditions.shtml', 'BC/CSUB Orchestra fall 2026 chair placement auditions (Monday, August 24, CSUB Music Building Room 127; rehearsals Mondays at CSUB and Wednesdays at Bakersfield College; undated; read as a copy saved December 20, 2026)', '2026-12-31'::date);
 insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('bc-csub-orchestra', 1, 'https://csub.edu/music/orchestras.shtml', 'BC/CSUB Orchestra (who can join; the partnership since 2021; chair placement auditions each semester; instrument loans for students; undated, it mentions 2025)', '2026-12-31'::date);
+
+-- sgv-symphony — San Gabriel Valley Symphony
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'sgv-symphony', 'San Gabriel Valley Symphony', 'professional', 34.0984, -118.1083, 'San Gabriel (San Gabriel Mission Playhouse)', 'Greater Los Angeles', 'CA',
+  'https://sgsymphony.org/calendar', NULL, 'A professional orchestra for the San Gabriel Valley, which its pages say was created by working musicians and local leaders. It was founded in 2025 in memory of the victims of the Monterey Park mass shooting and is run by the San Gabriel Valley Performing Arts Association, a nonprofit in Alhambra; Henry Shin is its music director. It says it wants to show young people in the area that a career in the arts is possible. Most of its concerts have been at the San Gabriel Mission Playhouse: a Mid-Autumn Festival concert (October 2025), a Lunar New Year Festival concert (January 2026), a festival concert in April 2026, and Video Games Live concerts on September 11 and 12, 2026. Its calendar shows no upcoming concert yet, so check their site.',
+  '{"status":"verified","value":"Its calendar''s newest concerts are September 11 and 12, 2026 (it names no season and shows no upcoming concert yet)","source":"https://sgsymphony.org/calendar","asOf":"2027-01-01"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
+  '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
+  'Good fit if you''d like to take your family to a professional orchestra concert in the San Gabriel Valley. It isn''t a youth program.', NULL, '2027-01-01'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('sgv-symphony', 0, 'San Gabriel Valley Symphony', 'Professional', '{18,99}'::int[], 'The orchestra itself, led by music director Henry Shin. The pages read give no size, no minimum age and no audition information.');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('sgv-symphony', 0, 'https://sgsymphony.org/calendar', 'Calendar (past concerts from August 23, 2025 to September 11 and 12, 2026, and no upcoming concert; founded in 2025; run by the San Gabriel Valley Performing Arts Association, Alhambra; read as a copy saved December 31, 2026)', '2027-01-01'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('sgv-symphony', 1, 'https://www.sgsymphony.org/concerts/holiday-concert-a-san-gabriel-christmas', 'A San Gabriel Christmas (a family holiday concert marked "Coming Soon", with no date; "a professional orchestra created by working musicians and local leaders"; music director Henry Shin; an undated saved copy)', '2027-01-01'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('sgv-symphony', 2, 'https://sgsymphony.org/about/meet-the-orchestra', 'Meet the orchestra (a one-line mission statement only; an undated saved copy)', '2027-01-01'::date);
+
+-- sf-symphony — San Francisco Symphony
+insert into public.organizations (
+  id, name, type, lat, lng, area, metro, state, website, apply_url, blurb,
+  season, ages, instruments, rehearsal, commitment, financial_aid, tuition,
+  good_fit, reviews, last_verified, listing_status, provenance_type, submitted_by
+) values (
+  'sf-symphony', 'San Francisco Symphony', 'professional', 37.778, -122.4206, 'San Francisco (Davies Symphony Hall)', 'San Francisco Bay Area', 'CA',
+  'https://sfsymphony.org/YourVisit/For-Families', NULL, 'San Francisco''s symphony orchestra, which plays most of its concerts at Davies Symphony Hall and has its own chorus, the San Francisco Symphony Chorus. Its 2026–27 season calendar runs from September 2026 through June 2027; later in the season it lists a Lunar New Year concert and films with live orchestra, such as Disney and Pixar''s UP: In Concert. Its For Families page describes Music for Families concerts (recommended for ages 5–12, with younger children welcome), Día de los Muertos with family activities before the concert, the Deck the Hall holiday concert with sing-alongs, Peter and the Wolf played by its Youth Orchestra, and the yearly Lunar New Year event. Children must be at least 8 for regular concerts and at least 5 for family programs and some film showings; children under 3 can come only to Music for Families, Deck the Hall and Día de los Muertos. Everyone needs a ticket, and children under 12 sit with an adult. The pages read give no dates or prices for this season''s family concerts, so check their site. Its Youth Orchestra has its own listing.',
+  '{"status":"verified","value":"2026–27 season, September 2026 through June 2027","source":"https://www.sfsymphony.org/SanFrancisco/media/SanFrancisco/2026-27-Season-Calendar.pdf","asOf":"2027-01-01"}'::jsonb, '{18,99}'::int[], '{}'::public.instrument[],
+  '{"status":"unverified"}'::jsonb, '{"status":"unverified"}'::jsonb, '{"status":"not_applicable"}'::jsonb, '{"status":"not_applicable"}'::jsonb,
+  'Good fit if you''d like to take your family to a major orchestra''s family concerts at Davies Symphony Hall, or if your young musician would like to hear a full symphony orchestra.', NULL, '2027-01-01'::date,
+  'in_review', 'curated', NULL
+);
+insert into public.ensembles (org_id, position, name, level, ages, "desc") values ('sf-symphony', 0, 'San Francisco Symphony', 'Professional', '{18,99}'::int[], 'The orchestra itself, at Davies Symphony Hall, with the San Francisco Symphony Chorus (director Jenny Wong). The pages read give no size and no ages for players. Its Youth Orchestra is a separate group.');
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('sf-symphony', 0, 'https://www.sfsymphony.org/SanFrancisco/media/SanFrancisco/2026-27-Season-Calendar.pdf', '2026–27 season calendar (September 2026 through June 2027; the days in its grid are hard to read; an undated saved copy)', '2027-01-01'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('sf-symphony', 1, 'https://sfsymphony.org/YourVisit/For-Families', 'For Families (family programs and the age rules for concerts; undated, and the page may not have loaded in full)', '2027-01-01'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('sf-symphony', 2, 'https://www.sfsymphony.org/Subscribe/Series/Music-for-Families', 'Music for Families package (last season: October 11 and December 14, 2025 and February 14, 2026; recommended for ages 5–12; an undated saved copy)', '2027-01-01'::date);
+insert into public.org_sources (org_id, position, url, label, retrieved_at) values ('sf-symphony', 3, 'https://www.sfsymphony.org/Event/Lunar-New-Year-(1)', '26th Annual Lunar New Year Concert and Banquet (February 28, 2026, now past; an undated saved copy)', '2027-01-01'::date);
 
 -- bay-phil-youth-orchestra — Bay Philharmonic Youth Orchestra
 insert into public.organizations (
