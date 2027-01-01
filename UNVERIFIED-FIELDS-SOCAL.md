@@ -871,3 +871,30 @@ The trial compared 43 facts on four of these listings with 11 saved pages (8 fac
 - **Sweep for new names** (Orange, San Diego, Ventura and Kern counties and the Inland Empire ran out of `next` rows today): six searches, youth first, found nothing new. Southern California's queue now has one `next` row left.
 
 **How the run went.** 47 web look-ups of the 85 allowed (30 searches, 17 pages); no permission card came up. The pins took 15 of the look-ups again: no Mapcarta page came up in the three searches that asked for one, and two Wikipedia copies had no coordinates. Eight pages came back as saved copies: the four that the cards rest on (marked in their source lines) and four used only for pins. The sweep took 6 look-ups. The live database was healthy, with every migration applied. Next in line: the San Gabriel Valley Symphony (row 72); after it, Southern California's queue is empty and the runs move on to Stage 2's rows, checking `EXPANSION-200.md` first so no group is listed twice.
+
+### 2027-01-01 — 1 drafted, 0 on hold
+
+**San Gabriel Valley Symphony** (`sgv-symphony`), queue row 72, the last `next` row in Southern California. Typed professional: [its holiday concert page](https://www.sgsymphony.org/concerts/holiday-concert-a-san-gabriel-christmas) calls it "a professional orchestra created by working musicians and local leaders", with Henry Shin as music director. [Its own calendar](https://sgsymphony.org/calendar) (read as a copy saved December 31, 2026) shows concerts up to the Video Games Live concerts of September 11 and 12, 2026, at the San Gabriel Mission Playhouse, and no upcoming one yet, so the card is thin: no concerts, auditions or rehearsals. Its "meet the orchestra" page held only a one-line mission statement. `lastVerified` and every `asOf`: 2027-01-01. The day's other draft, the San Francisco Symphony, is logged in the Bay Area's new ledger, `UNVERIFIED-FIELDS-SAN-FRANCISCO-BAY-AREA.md`.
+
+**The second check.** A separate Claude compared 12 facts on the two drafts with 7 saved pages: 11 matched and 1 was overstated (the San Francisco Symphony's age line), and it was changed; its two side notes on that card were acted on too (see the Bay Area ledger). All 6 facts on this card matched. Its side note here, left as it is: the holiday concert page says "Coming Soon" with no date, so it isn't clear which year it is for; the card doesn't mention that concert. A second look at the changed card: 6 of 6 matched.
+
+**Pins — which address was used**
+
+| Listing | Pinned at | Coordinates from |
+|---|---|---|
+| `sgv-symphony` | The San Gabriel Mission Playhouse, 320 S. Mission Drive, San Gabriel, where most of its concerts have been. Its pages give no rehearsal place; its association's address (1721 S Ninth Street, Alhambra) isn't pinned, as with Tesserae Baroque's contact address. | aroundus.com's page for the San Gabriel Mission Playhouse (34.09837, -118.10829), which gives that street address. Wikipedia's article (a copy saved November 30, 2026) and an mdwiki copy had no coordinates. |
+
+**Judgment calls (Milai can flip any of these)**
+
+1. **Listed though no upcoming concert is posted.** Its own calendar proves it played this season (September 11 and 12, 2026), the queue's test for writing a group up, but shows nothing after that, and its holiday concert page still says "Coming Soon" with no date. Keep it, or hold it until it posts a concert? Her call.
+2. **Website** links to its calendar page, which was read, not its home page, which wasn't opened.
+3. **Ages 18–99 and no instruments:** its pages give no ages or sections; the group line says so.
+4. **The description names the Monterey Park mass shooting,** because its own calendar gives that as the reason it was founded.
+
+**Still needs confirmation** (shows as "Check their site")
+
+- **San Gabriel Valley Symphony** — rehearsals; commitment; ticket prices; how players join. Not posted yet: any concert after September 12, 2026.
+
+**Checked, not written up:** none in Southern California. With row 72 drafted, Stage 1 of the queue has no `next` rows left; its holds are re-checked in the late-February sweep.
+
+**How the run went.** 35 web look-ups of the 85 allowed (21 searches, 14 pages); no permission card came up. Two write-ups, not four: after row 72, every Stage 2 row still marked `next` had been looked at on 2026-12-29 (`EXPANSION-200.md`), so the run wrote up the one that could be read now (the San Francisco Symphony), re-checked four that had a reason to try again (South Valley Symphony, Yuba Sutter Symphony, Merced Symphony and the San Francisco Symphony itself; only the last passed), and set the rest to `hold` or `dropped` in the queue with the reasons given then. The pins took 6 look-ups and a sweep for new names 8: six searches, youth first (Contra Costa and Solano counties, San Benito and El Dorado counties, the San Joaquin Valley's smaller towns and the North State), one magazine page from those results, and one search to check the one new name it found, the Tulare County Youth Orchestras (now on hold). The live database was healthy, with every migration applied (268 published listings, matching `data.json`). Next in line: nothing marked `next` is left in Stages 1 and 2. Until Milai says otherwise, the runs have only the holds a person could settle (South Valley Symphony's site, the groups worth an email) and further sweeps, Oregon and Washington included; asked in the pull request whether she wants that, or a lighter level.

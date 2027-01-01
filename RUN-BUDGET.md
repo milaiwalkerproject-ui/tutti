@@ -42,3 +42,4 @@ four weeks.
 | 2026-12-29 | full (before this file) | 42, plus 2 after Milai's reply | 8 | 2 | Milai published 22 listings |
 | 2026-12-30 | full | 58 | 8 | 4 | no step-down: both earlier weekdays have a row |
 | 2026-12-31 | full | 47 | 6 | 4 | no step-down: all three earlier weekdays have a row; 6 of the look-ups were a sweep for new names (none found) |
+| 2027-01-01 | full | 35 | 6 | 2 | no step-down: all four earlier weekdays have a row; only 2 write-ups because no `next` rows were left after them; 8 of the look-ups were a sweep for new names (one found, on hold) |
